@@ -5,6 +5,9 @@ compiles (the `compile` workflow builds every one on each push), and each is reg
 from a pinned source commit, so a refresh arrives as a pull request whose diff is exactly what a
 pipeline change did.
 
+<p><a href="https://raw.githubusercontent.com/squid-protocol/gitgalaxy/main/docs/media/translation-flow.gif"><img src="https://raw.githubusercontent.com/squid-protocol/gitgalaxy/main/docs/media/translation-flow.gif" alt="Animation of one real run of the GitGalaxy CICS to Java pipeline on the CardDemo estate: its kinds of file funnel into the scan, then verified facts, the Spring Boot project and the Java runtime feed the deterministic Java, which keeps the COBOL as comments; a model rewrites one program into plain Java; the equivalence harness fills an evidence ladder from L1 to L4 per program, and the mutation loop is L5, with the run's real clock along the bottom"></a></p>
+<sub><strong>One estate, one real run: CardDemo, the first example below.</strong> Every count comes from that run (2026-12-11), and the bar is its real clock. The model rewrite is a recorded run, and the mutation loop is shown off the clock, because its length is set by how many mutants you sample. How it is made: <a href="https://github.com/squid-protocol/gitgalaxy/blob/main/docs/media/README.md#one-estate-cics-to-java">gitgalaxy docs/media</a>.</sub>
+
 > **Working document (2026-12-10): [`java-likeness/`](java-likeness/README.md).** The deterministic translator (det) now
 > translates PROCEDURE DIVISION logic too, proven equal to the COBOL on 313 / 313 equivalence cases in both its default and
 > its Java-like profile. That folder has the det Java, the cobolrt telemetry ("what fires") reports, the official evidence
