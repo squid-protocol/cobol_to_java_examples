@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Lgtestp2Service;
  * CICS program LGTESTP2 (base/src/lgtestp2.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: COMM-AREA (base/src/lgtestp2.cbl, 32500 bytes) -> Lgtestp2CommArea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgtestp2")

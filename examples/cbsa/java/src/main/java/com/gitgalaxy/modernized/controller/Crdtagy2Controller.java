@@ -18,8 +18,8 @@ import com.gitgalaxy.modernized.service.Crdtagy2Service;
  * CICS program CRDTAGY2 (src/base/cobol_src/CRDTAGY2.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * No COMMAREA: the program exchanges its data through its channel's containers.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/crdtagy2")

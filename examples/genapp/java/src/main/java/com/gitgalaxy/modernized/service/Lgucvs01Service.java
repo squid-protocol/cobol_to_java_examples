@@ -24,7 +24,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 69 tests NORMAL
  * REWRITE at line 85 tests NORMAL
  */
@@ -96,7 +96,7 @@ public class Lgucvs01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGV1) at base/src/lgucvs01.cbl:81 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgv1L81() {
@@ -105,7 +105,7 @@ public class Lgucvs01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGV2) at base/src/lgucvs01.cbl:94 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgv2L94() {

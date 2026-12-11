@@ -18,7 +18,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READQ at line 720 tests NORMAL
  * TODO: the RESP of QUERY at line 268 (paragraph MAINLINE) is never tested
  * TODO: the RESP of QUERY at line 281 (paragraph MAINLINE) is never tested
@@ -101,63 +101,63 @@ public class Lgwebst5Service {
 
     /** EXEC CICS READQ TS QUEUE(WS-TSQname) INTO(WS-OLDV) ITEM(1) at base/src/lgwebst5.cbl:720 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQname)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsL720(String queue) {
         return tempStorage.readItem(queue, 1);
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(WS-TSQNAME) at base/src/lgwebst5.cbl:729 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQNAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsL729(String queue) {
         tempStorage.delete(queue);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(WS-TSQNAME) FROM(WS-HHMMSS) at base/src/lgwebst5.cbl:734 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQNAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL734(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(WS-TSQNAME) FROM(WS-NEWV) at base/src/lgwebst5.cbl:756 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQNAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL756(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }
 
     /** EXEC CICS READQ TS QUEUE(WS-TSQname) INTO(WS-TSQDATA) ITEM(1) at base/src/lgwebst5.cbl:771 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQname)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsL771(String queue) {
         return tempStorage.readItem(queue, 1);
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(WS-TSQname) at base/src/lgwebst5.cbl:778 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQname)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsL778(String queue) {
         tempStorage.delete(queue);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(WS-TSQname) FROM(WS-TSQDATA) at base/src/lgwebst5.cbl:783 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQname)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL783(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(WS-TSQname) FROM(WS-TSQDATA) at base/src/lgwebst5.cbl:789 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQname)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL789(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(WS-TSQname) FROM(WS-TSQDATA) at base/src/lgwebst5.cbl:796 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(WS-TSQname)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL796(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }

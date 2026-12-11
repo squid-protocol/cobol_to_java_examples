@@ -19,7 +19,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * GET at line 84 tests NORMAL
  * READQ at line 101 tests QIDERR
  * TODO: the RESP of GET at line 79 (paragraph MAINLINE) is never tested
@@ -80,13 +80,13 @@ public class Lgastat1Service {
     }
 
     /** EXEC CICS READQ TS QUEUE(WS-Qname) INTO(WS-QAREA) at base/src/lgastat1.cbl:101 (#3620).
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsGenastrtL101() {
         return tempStorage.readNext("GENASTRT");
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(WS-Qname) FROM(WS-QAREA) at base/src/lgastat1.cbl:115 (#3620).
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenastrtL115(String record) {
         return tempStorage.writeItem("GENASTRT", record);
     }

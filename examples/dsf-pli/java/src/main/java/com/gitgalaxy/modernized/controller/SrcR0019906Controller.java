@@ -63,8 +63,8 @@ import com.gitgalaxy.modernized.service.SrcR0019906Service;
  * TODO: callers also pass FNR_REG (src/R001S001.pli, 16 bytes) at src/R001S001.pli:378.
  * TODO: callers also pass FNR_REG (src/R001S003.pli, 16 bytes) at src/R001S003.pli:390.
  * TODO: callers also pass FNR_REG (src/R001UC04.pli, 16 bytes) at src/R001UC04.pli:82.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/src-r0019906")

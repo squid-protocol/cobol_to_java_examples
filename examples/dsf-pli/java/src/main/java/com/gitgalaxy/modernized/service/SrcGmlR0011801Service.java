@@ -24,7 +24,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 83: PF14 -> PF14
  *   HANDLE AID at line 83: PF15 -> PF15
  *   HANDLE AID at line 83: PF12 -> PF12
@@ -105,7 +105,7 @@ public class SrcGmlR0011801Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0011801.pli:261 (paragraph UTGANG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL261() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0011801", "src/GML/R0011801.pli:261");
@@ -113,7 +113,7 @@ public class SrcGmlR0011801Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0011801.pli:81 (paragraph R00118) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL81(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 81", e);
@@ -122,7 +122,7 @@ public class SrcGmlR0011801Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0011801.pli:220 (paragraph UTGANG) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL220(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 220", e);
@@ -131,7 +131,7 @@ public class SrcGmlR0011801Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R0011801.pli:272 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL272() {

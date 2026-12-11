@@ -17,7 +17,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 109: PF2 -> PF2
  *
  * Screens (#3619): none resolved.
@@ -72,7 +72,7 @@ public class SrcGmlR0011831Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0011831.pli:363 (paragraph UTGANG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL363() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0011831", "src/GML/R0011831.pli:363");
@@ -80,7 +80,7 @@ public class SrcGmlR0011831Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0011831.pli:108 (paragraph R00118) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL108(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 108", e);
@@ -89,7 +89,7 @@ public class SrcGmlR0011831Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0011831.pli:332 (paragraph UTGANG) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL332(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 332", e);
@@ -98,7 +98,7 @@ public class SrcGmlR0011831Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R0011831.pli:373 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL373() {

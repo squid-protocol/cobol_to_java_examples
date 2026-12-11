@@ -181,7 +181,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/GML/R001NO10.pli:631 (paragraph R001NO1).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL631() {
@@ -191,7 +191,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R001NO10.pli:1537 (paragraph P080_FEIL_I_BEH): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1537() {
         throw new UnitOfWorkRollbackException("SRC__GML__R001NO10", "src/GML/R001NO10.pli:1537");
@@ -199,7 +199,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R001NO10.pli:1969 (paragraph P999_SLUTT): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1969() {
         throw new UnitOfWorkRollbackException("SRC__GML__R001NO10", "src/GML/R001NO10.pli:1969");
@@ -207,7 +207,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:418 (paragraph R001NO1) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL418(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 418", e);
@@ -216,7 +216,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:436 (paragraph R001NO1) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL436(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 436", e);
@@ -225,7 +225,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:539 (paragraph R001NO1) routes ENDFILE to ENDINP.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL539(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL ENDINP at line 539", e);
@@ -234,7 +234,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:541 (paragraph R001NO1) routes NOTFND to NOTFOUND2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL541(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFOUND2 at line 541", e);
@@ -243,7 +243,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:1091 (paragraph P020_LES_LOGG) routes NOTFND to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1091(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND at line 1091", e);
@@ -252,7 +252,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:1091 (paragraph P020_LES_LOGG) routes ENDFILE to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL1091(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND at line 1091", e);
@@ -261,7 +261,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:1132 (paragraph P020_LES_LOGG) routes NOTFND to NOTFND2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1132(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND2 at line 1132", e);
@@ -270,7 +270,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:1132 (paragraph P020_LES_LOGG) routes ENDFILE to NOTFND2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL1132(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND2 at line 1132", e);
@@ -279,7 +279,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:1423 (paragraph P060_INPUTKONTROLL_MAP) routes EXPIRED to EXPIRED.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionExpiredL1423(CicsConditionException e) {
         log.info("HANDLE CONDITION EXPIRED LABEL EXPIRED at line 1423", e);
@@ -288,7 +288,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001NO10.pli:1934 (paragraph P999_SLUTT) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1934(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1934", e);
@@ -297,7 +297,7 @@ public class SrcGmlR001no10Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001NO10.pli:2065 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL2065() {

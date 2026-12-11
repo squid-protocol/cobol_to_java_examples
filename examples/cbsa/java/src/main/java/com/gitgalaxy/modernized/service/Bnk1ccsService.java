@@ -20,7 +20,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * RETURN at line 276 tests NORMAL
  * SET at line 409 tests NORMAL
  * RECEIVE at line 500 tests NORMAL
@@ -96,7 +96,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL331(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -105,7 +105,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL462(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -114,7 +114,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL557(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -123,7 +123,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1031(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -132,7 +132,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1181(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -141,7 +141,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1264(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -150,7 +150,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1342(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -159,7 +159,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1420(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -168,7 +168,7 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1498(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -177,14 +177,14 @@ public class Bnk1ccsService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1578(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS HANDLE ABEND at src/base/cobol_src/BNK1CCS.cbl:161 (paragraph A010) routes abends to HANDLE-ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL161(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL HANDLE-ABEND at line 161", e);
@@ -193,7 +193,7 @@ public class Bnk1ccsService {
 
     /**
      * EXEC CICS ABEND ABCODE(HBNK) at src/base/cobol_src/BNK1CCS.cbl:1613 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHbnkL1613() {
@@ -202,7 +202,7 @@ public class Bnk1ccsService {
 
     /**
      * EXEC CICS ABEND ABCODE(WS-ABCODE) at src/base/cobol_src/BNK1CCS.cbl:1652 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendWsabcodeL1652() {

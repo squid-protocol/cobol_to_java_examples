@@ -55,7 +55,7 @@ public class SrcGmlR0010427Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010427.pli:55 (paragraph R0010427) routes ENDFILE to ENDFILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL55(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL ENDFILE at line 55", e);

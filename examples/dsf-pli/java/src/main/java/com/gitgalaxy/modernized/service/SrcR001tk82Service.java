@@ -69,7 +69,7 @@ public class SrcR001tk82Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL411(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -78,7 +78,7 @@ public class SrcR001tk82Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL924(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -87,7 +87,7 @@ public class SrcR001tk82Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL961(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -113,7 +113,7 @@ public class SrcR001tk82Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001TK82.pli:990 (paragraph SJEKK_UT): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL990() {
         throw new UnitOfWorkRollbackException("SRC__R001TK82", "src/R001TK82.pli:990");
@@ -121,7 +121,7 @@ public class SrcR001tk82Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK82.pli:154 (paragraph R01TK82) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL154(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 154", e);
@@ -130,7 +130,7 @@ public class SrcR001tk82Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK82.pli:216 (paragraph R01TK82) routes NOTFND to IKKE_FUNNET_NAVN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL216(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL IKKE_FUNNET_NAVN at line 216", e);
@@ -139,7 +139,7 @@ public class SrcR001tk82Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK82.pli:216 (paragraph R01TK82) routes DUPKEY to DUPLIKAT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDupkeyL216(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPKEY LABEL DUPLIKAT at line 216", e);
@@ -148,7 +148,7 @@ public class SrcR001tk82Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK82.pli:216 (paragraph R01TK82) routes ENDFILE to SLUTT_FIL.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL216(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SLUTT_FIL at line 216", e);
@@ -157,7 +157,7 @@ public class SrcR001tk82Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK82.pli:450 (paragraph BEHANDLE) routes NOTFND to IKKE_FUNNET.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL450(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL IKKE_FUNNET at line 450", e);
@@ -166,7 +166,7 @@ public class SrcR001tk82Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK82.pli:469 (paragraph BEHANDLE) routes NOTFND to IKKE_FUNNET_2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL469(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL IKKE_FUNNET_2 at line 469", e);

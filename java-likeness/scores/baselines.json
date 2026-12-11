@@ -1,0 +1,19 @@
+[
+ {
+  "profile": "java-fineract",
+  "dir": "fineract (apache/fineract @ e6e5a4b6ee)",
+  "exclude": [
+   "/test/",
+   "/integration-tests/",
+   "e2e"
+  ],
+  "repo": "https://github.com/apache/fineract",
+  "commit": "e6e5a4b6eec5a33d327546c640e6b7f281b5ae42"
+ },
+ {
+  "profile": "java-petclinic",
+  "dir": "fetched/petclinic/src/main",
+  "repo": "https://github.com/spring-projects/spring-petclinic",
+  "commit": "1a87d2987d2cb7bd4247859db286b068cad1c40c"
+ }
+]

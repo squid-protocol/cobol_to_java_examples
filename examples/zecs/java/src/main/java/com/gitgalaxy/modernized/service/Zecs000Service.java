@@ -28,7 +28,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 289 tests NORMAL,NOTFND
  * ENQ at line 312 tests ENQBUSY
  * WRITE at line 346 tests DUPREC
@@ -154,7 +154,7 @@ public class Zecs000Service {
 
     /**
      * EXEC CICS SYNCPOINT at Source/ZECS000.cbl:504 (paragraph 3110-REWRITE).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL504() {
@@ -164,7 +164,7 @@ public class Zecs000Service {
 
     /**
      * EXEC CICS SYNCPOINT at Source/ZECS000.cbl:560 (paragraph 3220-SYNCPOINT).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL560() {
@@ -174,7 +174,7 @@ public class Zecs000Service {
 
     /**
      * EXEC CICS HANDLE ABEND at Source/ZECS000.cbl:252 (paragraph 1000-RETRIEVE) routes abends to 9100-ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL252(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL 9100-ABEND at line 252", e);
@@ -184,7 +184,7 @@ public class Zecs000Service {
     /** EXEC CICS WRITEQ TD QUEUE(CSSL) FROM(TD-RECORD) at Source/ZECS000.cbl:780 (#3620).
      *  Route: symbol -- an installation symbol, not the queue's name.
      *  TODO: @tdq@ is an installation symbol: set the real queue name.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void writeqTdL780(String record) {
         transientData.write("@tdq@", record);
     }

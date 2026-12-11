@@ -27,7 +27,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * WEB at line 542 tests NORMAL
  * DOCUMENT at line 643 tests NORMAL
  * WEB at line 782 tests NORMAL
@@ -117,7 +117,7 @@ public class Zecs001Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchZecs003L753(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -126,13 +126,13 @@ public class Zecs001Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchZecs002L795(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /** CALL ZUIDSTCK at Source/ZECS001.cbl:1244: the target is data-driven. Candidates: ZUIDSTCK (value).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public Object dispatchZuidstckL1244(String program, Object... args) {
         switch (program.trim().toUpperCase(Locale.ROOT)) {
             case "ZUIDSTCK":
@@ -196,7 +196,7 @@ public class Zecs001Service {
 
     /**
      * EXEC CICS SYNCPOINT at Source/ZECS001.cbl:1444 (paragraph 4300-SEND-RESPONSE).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL1444() {
@@ -206,7 +206,7 @@ public class Zecs001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at Source/ZECS001.cbl:2160 (paragraph 9999-ROLLBACK): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL2160() {
         throw new UnitOfWorkRollbackException("ZECS001", "Source/ZECS001.cbl:2160");
@@ -215,7 +215,7 @@ public class Zecs001Service {
     /** EXEC CICS WRITEQ TD QUEUE(CSSL) FROM(TD-RECORD) at Source/ZECS001.cbl:2137 (#3620).
      *  Route: symbol -- an installation symbol, not the queue's name.
      *  TODO: @tdq@ is an installation symbol: set the real queue name.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void writeqTdL2137(String record) {
         transientData.write("@tdq@", record);
     }

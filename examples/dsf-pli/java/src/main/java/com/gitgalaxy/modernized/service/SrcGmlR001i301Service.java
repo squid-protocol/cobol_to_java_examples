@@ -24,7 +24,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 262: PF2 -> PF2
  *   HANDLE AID at line 263: PF1 -> PF2
  *
@@ -130,7 +130,7 @@ public class SrcGmlR001i301Service {
 
     /**
      * EXEC CICS ABEND ABCODE(ONK) at src/GML/R001I301.pli:257 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendOnkL257() {
@@ -139,7 +139,7 @@ public class SrcGmlR001i301Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I301.pli:260 (paragraph R001I30) routes ERROR to ERRBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL260(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ERRBEH at line 260", e);
@@ -148,7 +148,7 @@ public class SrcGmlR001i301Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I301.pli:1605 (paragraph SKRIV_INNT) routes ERROR to L105.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1605(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L105 at line 1605", e);
@@ -157,7 +157,7 @@ public class SrcGmlR001i301Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I301.pli:1606 (paragraph SKRIV_INNT) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL1606(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 1606", e);
@@ -166,7 +166,7 @@ public class SrcGmlR001i301Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001I301.pli:2054 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL2054() {
@@ -175,7 +175,7 @@ public class SrcGmlR001i301Service {
 
     /**
      * EXEC CICS ABEND ABCODE(STOP) at src/GML/R001I301.pli:2124 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendStopL2124() {

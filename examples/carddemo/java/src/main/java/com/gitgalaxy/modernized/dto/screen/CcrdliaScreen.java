@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map CCRDLIA of mapset COCRDLI (app/bms/COCRDLI.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COCRDLIC.cbl:939; RECEIVE at app/cbl/COCRDLIC.cbl:963.
  * One property per named field (symbolic map CCRDLIAI / CCRDLIAO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

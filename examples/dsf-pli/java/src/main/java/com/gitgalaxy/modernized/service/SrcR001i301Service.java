@@ -25,7 +25,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 238: PF2 -> PF2
  *   HANDLE AID at line 239: PF1 -> PF2
  *
@@ -131,7 +131,7 @@ public class SrcR001i301Service {
 
     /**
      * EXEC CICS ABEND ABCODE(ONKODE) at src/R001I301.pli:233 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendOnkodeL233() {
@@ -140,7 +140,7 @@ public class SrcR001i301Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I301.pli:236 (paragraph R001I30) routes ERROR to ERRBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL236(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ERRBEH at line 236", e);
@@ -149,7 +149,7 @@ public class SrcR001i301Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I301.pli:1656 (paragraph SKRIV_INNT) routes ERROR to L105.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1656(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L105 at line 1656", e);
@@ -158,7 +158,7 @@ public class SrcR001i301Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I301.pli:1657 (paragraph SKRIV_INNT) routes DUPREC to RETUR.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL1657(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL RETUR at line 1657", e);
@@ -167,7 +167,7 @@ public class SrcR001i301Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001I301.pli:2124 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL2124() {
@@ -176,7 +176,7 @@ public class SrcR001i301Service {
 
     /**
      * EXEC CICS ABEND ABCODE(STOP) at src/R001I301.pli:2194 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendStopL2194() {

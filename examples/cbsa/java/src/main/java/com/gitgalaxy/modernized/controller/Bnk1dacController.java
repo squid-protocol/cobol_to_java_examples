@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Bnk1dacService;
  * CICS program BNK1DAC (src/base/cobol_src/BNK1DAC.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: WS-COMM-AREA (src/base/cobol_src/BNK1DAC.cbl, 102 bytes) -> Bnk1dacWsCommArea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/bnk1dac")

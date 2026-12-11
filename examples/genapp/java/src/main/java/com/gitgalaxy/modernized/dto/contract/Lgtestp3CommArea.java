@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record COMM-AREA (base/src/lgtestp3.cbl), 32500 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Lgtestp3 receives, as passed by RETURN TRANSID at base/src/lgtestp3.cbl:239, RETURN TRANSID at base/src/lgtestp3.cbl:262.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

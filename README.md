@@ -5,6 +5,12 @@ compiles (the `compile` workflow builds every one on each push), and each is reg
 from a pinned source commit, so a refresh arrives as a pull request whose diff is exactly what a
 pipeline change did.
 
+> **Working document (2026-12-10): [`java-likeness/`](java-likeness/README.md).** The deterministic translator (det) now
+> translates PROCEDURE DIVISION logic too, proven equal to the COBOL on 313 / 313 equivalence cases in both its default and
+> its Java-like profile. That folder has the det Java, the cobolrt telemetry ("what fires") reports, the official evidence
+> reports, and how the Java compares with real Java and with other COBOL-to-Java methods. The text below describes the
+> Spring skeleton examples and is unchanged.
+
 ## What the pipeline produces, and what it does not
 
 **Generated from verified facts.** GitGalaxy scans the estate and extracts its facts: programs, calls,
@@ -32,11 +38,11 @@ per-program work, and the equivalence harness below is how it is proven.
 
 | example | estate | Java files | services | entities | DTOs | batch jobs generated / JCL jobs | worklist items | GitGalaxy |
 |---|---|---|---|---|---|---|---|---|
-| [carddemo](examples/carddemo) | AWS CardDemo: CICS online (BMS screens, COMMAREA), VSAM, DB2, IMS, MQ and a JCL batch cycle | 241 | 44 | 39 | 76 | 16 / 55 | 198 | [scan](examples/carddemo/scan_comparison.md) |
-| [cbsa](examples/cbsa) | IBM CICS Bank Sample Application: CICS / DB2 online banking and its DB2 install JCL | 178 | 31 | 15 | 75 | 1 / 46 | 173 | [scan](examples/cbsa/scan_comparison.md) |
-| [genapp](examples/genapp) | IBM CICS GenApp: the general insurance application (CICS, DB2, VSAM) | 167 | 31 | 10 | 68 | 0 / 29 | 335 | [scan](examples/genapp/scan_comparison.md) |
-| [zecs](examples/zecs) | Walmart zECS: an assembler + COBOL CICS key/value service | 43 | 6 | 10 | 5 | 0 / 10 | 93 | [scan](examples/zecs/scan_comparison.md) |
-| [zopeneditor](examples/zopeneditor) | IBM Z Open Editor sample: batch COBOL and PL/I with JCL | 37 | 9 | 7 | 5 | 2 / 8 | 19 | [scan](examples/zopeneditor/scan_comparison.md) |
+| [carddemo](examples/carddemo) | AWS CardDemo: CICS online (BMS screens, COMMAREA), VSAM, DB2, IMS, MQ and a JCL batch cycle | 326 | 48 | 39 | 76 | 16 / 55 | 196 | [scan](examples/carddemo/scan_comparison.md) |
+| [cbsa](examples/cbsa) | IBM CICS Bank Sample Application: CICS / DB2 online banking and its DB2 install JCL | 181 | 31 | 15 | 75 | 1 / 46 | 176 | [scan](examples/cbsa/scan_comparison.md) |
+| [genapp](examples/genapp) | IBM CICS GenApp: the general insurance application (CICS, DB2, VSAM) | 171 | 31 | 10 | 68 | 0 / 29 | 335 | [scan](examples/genapp/scan_comparison.md) |
+| [zecs](examples/zecs) | Walmart zECS: an assembler + COBOL CICS key/value service | 46 | 6 | 10 | 5 | 0 / 10 | 93 | [scan](examples/zecs/scan_comparison.md) |
+| [zopeneditor](examples/zopeneditor) | IBM Z Open Editor sample: batch COBOL and PL/I with JCL | 41 | 9 | 7 | 5 | 2 / 8 | 21 | [scan](examples/zopeneditor/scan_comparison.md) |
 | [dsf-pli](examples/dsf-pli) | NAV DSF: the Norwegian pension system, 431 PL/I programs under CICS / IMS | 1047 | 456 | 67 | 16 | 0 / 0 | 4657 | [scan](examples/dsf-pli/scan_comparison.md) |
 
 Each `examples/<name>/` has:
@@ -62,7 +68,41 @@ field, decimals exact.
 | [COCRDSLC](equivalence/carddemo-cardview) | aws-mainframe-modernization-carddemo | 0 / 65 | **65 / 65** |
 | [CBPAUP0C](equivalence/carddemo-cbpaup0c) | aws-mainframe-modernization-carddemo | 0 / 183 | **183 / 183** |
 | [CBSTM03A](equivalence/carddemo-cbstm03a) | aws-mainframe-modernization-carddemo | 0 / 4186 | **4186 / 4186** |
+| [COPAUA0C](equivalence/carddemo-copaua0c) | aws-mainframe-modernization-carddemo | 0 / 0 | **2246 / 2246** |
+| [COPAUS0C](equivalence/carddemo-copaus0c) | aws-mainframe-modernization-carddemo | 0 / 185 | **185 / 185** |
+| [COPAUS1C](equivalence/carddemo-copaus1c) | aws-mainframe-modernization-carddemo | 0 / 161 | **175 / 175** |
+| [CBTRN01C](equivalence/carddemo-dailyval) | aws-mainframe-modernization-carddemo | 0 / 0 | **0 / 0** |
+| [CSUTLDTC](equivalence/carddemo-dateutil) | aws-mainframe-modernization-carddemo | 0 / 36 | **36 / 36** |
 | [CBACT04C](equivalence/carddemo-intcalc) | aws-mainframe-modernization-carddemo | 5 / 105 | **105 / 105** |
+| [COMEN01C](equivalence/carddemo-menu) | aws-mainframe-modernization-carddemo | 0 / 36 | **36 / 36** |
+| [CBTRN02C](equivalence/carddemo-posttran) | aws-mainframe-modernization-carddemo | 0 / 455 | **455 / 455** |
+| [CBACT02C](equivalence/carddemo-readcard) | aws-mainframe-modernization-carddemo | 0 / 0 | **0 / 0** |
+| [CBCUS01C](equivalence/carddemo-readcust) | aws-mainframe-modernization-carddemo | 0 / 0 | **0 / 0** |
+| [CBACT03C](equivalence/carddemo-readxref) | aws-mainframe-modernization-carddemo | 0 / 0 | **0 / 0** |
+| [CORPT00C](equivalence/carddemo-report) | aws-mainframe-modernization-carddemo | 0 / 191 | **191 / 191** |
+| [COSGN00C](equivalence/carddemo-signon) | aws-mainframe-modernization-carddemo | 0 / 55 | **55 / 55** |
+| [DFSORTST](equivalence/carddemo-sort-combtran) | aws-mainframe-modernization-carddemo | 0 / 0 | **50 / 50** |
+| [DFSORTST](equivalence/carddemo-sort-creastmt) | aws-mainframe-modernization-carddemo | 0 / 0 | **100 / 100** |
+| [DFSORTST](equivalence/carddemo-sort-creastmt-padded) | aws-mainframe-modernization-carddemo | 0 / 0 | **100 / 100** |
+| [DFSORTST](equivalence/carddemo-sort-prtcatbl) | aws-mainframe-modernization-carddemo | 0 / 0 | **50 / 50** |
+| [DFSORTST](equivalence/carddemo-sort-sorttest) | aws-mainframe-modernization-carddemo | 0 / 0 | **20 / 20** |
+| [DFSORTST](equivalence/carddemo-sort-tranrept) | aws-mainframe-modernization-carddemo | 0 / 0 | **25 / 25** |
+| [COTRN02C](equivalence/carddemo-tranadd) | aws-mainframe-modernization-carddemo | 0 / 227 | **227 / 227** |
+| [COTRN00C](equivalence/carddemo-tranlist) | aws-mainframe-modernization-carddemo | 0 / 108 | **108 / 108** |
+| [COTRN01C](equivalence/carddemo-tranview) | aws-mainframe-modernization-carddemo | 0 / 66 | **66 / 66** |
+| [CBTRN03C](equivalence/carddemo-trnrpt) | aws-mainframe-modernization-carddemo | 0 / 447 | **447 / 447** |
+| [COUSR01C](equivalence/carddemo-useradd) | aws-mainframe-modernization-carddemo | 0 / 66 | **66 / 66** |
+| [COUSR03C](equivalence/carddemo-userdel) | aws-mainframe-modernization-carddemo | 0 / 97 | **97 / 97** |
+| [COUSR00C](equivalence/carddemo-userlist) | aws-mainframe-modernization-carddemo | 0 / 220 | **220 / 220** |
+| [COUSR02C](equivalence/carddemo-userupd) | aws-mainframe-modernization-carddemo | 0 / 107 | **107 / 107** |
+| [INQACC](equivalence/cbsa-inqacc) | cics-banking-sample-application-cbsa | 0 / 64 | **73 / 73** |
+| [UPDACC](equivalence/cbsa-updacc) | cics-banking-sample-application-cbsa | 0 / 54 | **54 / 54** |
+| [LGAPDB01](equivalence/genapp-lgapdb01) | cics-genapp | 0 / 39 | **98 / 98** |
+| [LGAPVS01](equivalence/genapp-lgapvs01) | cics-genapp | 0 / 66 | **66 / 66** |
+| [LGICDB01](equivalence/genapp-lgicdb01) | cics-genapp | 0 / 53 | **55 / 55** |
+| [LGSTSQ](equivalence/genapp-lgstsq) | cics-genapp | 0 / 47 | **47 / 47** |
+| [LGUPDB01](equivalence/genapp-lgupdb01) | cics-genapp | 0 / 89 | **158 / 158** |
+| [LGUPVS01](equivalence/genapp-lgupvs01) | cics-genapp | 0 / 66 | **66 / 66** |
 
 CardDemo's CBACT04C (the interest calculator) matches on every record. The harness also found a defect
 in the original: the last account's interest is never added to its balance, because the loop's
@@ -78,5 +118,5 @@ Apache-2.0 ([LICENSE](LICENSE)).
 
 IBM, CICS, DB2, IMS and z/OS are trademarks of International Business Machines Corporation; AWS and Amazon Web Services are trademarks of Amazon.com, Inc. or its affiliates; Walmart is a trademark of Walmart Apps, LLC; NAV is the Norwegian Labour and Welfare Administration. Their names are used only to identify the source code these examples are derived from. This repository is not affiliated with, sponsored or endorsed by any of them.
 
-Generated by GitGalaxy commit [`93847302510e`](https://github.com/squid-protocol/gitgalaxy/commit/93847302510ebc9ab3f03c756de0c0ee1578e361) with
+Generated by GitGalaxy commit [`ffa4d37e76d1`](https://github.com/squid-protocol/gitgalaxy/commit/ffa4d37e76d1f78d9d68eff2054c01a3736281ed) with
 `tests/tools/publish_examples.py`.

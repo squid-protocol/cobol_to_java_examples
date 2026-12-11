@@ -7,10 +7,10 @@
       "2": 0,
       "3": 0,
       "4": 0,
-      "none": 6
+      "none": 5
     },
     "mixed": 0,
-    "programs": 7,
+    "programs": 6,
     "tells": {
       "dli": 1
     }
@@ -18,50 +18,46 @@
   "features": {
     "compile_options": {
       "ARITH: COMPAT": {
-        "count": 7,
+        "count": 6,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "INTDATE: ANSI": {
-        "count": 7,
+        "count": 6,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "NUMPROC: NOPFD": {
-        "count": 7,
+        "count": 6,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "TRUNC: STD": {
-        "count": 7,
+        "count": 6,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       }
@@ -80,25 +76,23 @@
         ]
       },
       "PACKED": {
-        "count": 127,
+        "count": 125,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       }
     },
     "statements": {
       "ARITH": {
-        "count": 9,
+        "count": 8,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRREDIG.cobol",
-          "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol"
+          "src/GML/PLUKKFR.cobol"
         ]
       },
       "CALL": {
@@ -109,14 +103,13 @@
         ]
       },
       "CLOSE": {
-        "count": 8,
+        "count": 7,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
@@ -152,38 +145,35 @@
         ]
       },
       "GOTO": {
-        "count": 80,
+        "count": 69,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "IF": {
-        "count": 43,
+        "count": 40,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "MOVE": {
-        "count": 93,
+        "count": 88,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
@@ -194,14 +184,13 @@
         ]
       },
       "OPEN": {
-        "count": 12,
+        "count": 11,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
@@ -213,49 +202,45 @@
         ]
       },
       "READ": {
-        "count": 19,
+        "count": 14,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "STOP": {
-        "count": 9,
+        "count": 8,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "WRITE": {
-        "count": 26,
+        "count": 25,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       },
       "unknown": {
-        "count": 19,
+        "count": 18,
         "programs": [
           "src/GML/FO04D1X1.cobol",
           "src/GML/FO04F1X1.cobol",
           "src/GML/FRMERK.cobol",
           "src/GML/FRREDIG.cobol",
           "src/GML/PLUKKFR.cobol",
-          "src/GML/PLUKKFRN.cobol",
           "src/GML/R001BYDL.cobol"
         ]
       }
@@ -329,19 +314,6 @@
       "translation": "holes"
     },
     {
-      "earliest": null,
-      "era": null,
-      "holes": 9,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "src/GML/PLUKKFRN.cobol",
-      "statements": 25,
-      "status": "parsed",
-      "tells": [],
-      "translated_statements": 16,
-      "translation": "holes"
-    },
-    {
       "earliest": 1,
       "era": 1,
       "holes": 7,
@@ -370,41 +342,41 @@
         "only": 0,
         "only_by_era": {},
         "rule": "CLOSE: no batch package",
-        "touched": 7
-      },
-      {
-        "one_away": 0,
-        "only": 0,
-        "only_by_era": {},
-        "rule": "OPEN: no batch package",
-        "touched": 7
-      },
-      {
-        "one_away": 0,
-        "only": 0,
-        "only_by_era": {},
-        "rule": "READ: no batch package",
-        "touched": 7
-      },
-      {
-        "one_away": 0,
-        "only": 0,
-        "only_by_era": {},
-        "rule": "WRITE: no batch package",
         "touched": 6
       },
       {
         "one_away": 0,
         "only": 0,
         "only_by_era": {},
-        "rule": "HOLE: not modelled",
-        "touched": 4
+        "rule": "OPEN: no batch package",
+        "touched": 6
+      },
+      {
+        "one_away": 0,
+        "only": 0,
+        "only_by_era": {},
+        "rule": "READ: no batch package",
+        "touched": 6
+      },
+      {
+        "one_away": 0,
+        "only": 0,
+        "only_by_era": {},
+        "rule": "WRITE: no batch package",
+        "touched": 5
       },
       {
         "one_away": 0,
         "only": 0,
         "only_by_era": {},
         "rule": "HOLE",
+        "touched": 3
+      },
+      {
+        "one_away": 0,
+        "only": 0,
+        "only_by_era": {},
+        "rule": "HOLE: not modelled",
         "touched": 3
       },
       {
@@ -438,14 +410,14 @@
     ]
   },
   "schema": "gitgalaxy-assess/1",
-  "tool_version": "2.4.9.dev334+gacd547e89.d20260901",
+  "tool_version": "2.9.2.dev492+gfaea7488f",
   "totals": {
     "assembler_members": 0,
-    "parsed": 7,
-    "programs": 7,
+    "parsed": 6,
+    "programs": 6,
     "refused_by_family": 0,
     "translation": {
-      "holes": 7,
+      "holes": 6,
       "refused": 0,
       "whole": 0
     },

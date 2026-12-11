@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.CreaccService;
  * CICS program CREACC (src/base/cobol_src/CREACC.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: SUBPGM-PARMS (src/base/cobol_src/BNK1CAC.cbl, 100 bytes) -> CreaccDfhcommarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/creacc")

@@ -39,8 +39,8 @@ import com.gitgalaxy.modernized.service.AbndprocService;
  * TODO: callers also pass ABNDINFO-REC (src/base/cobol_src/CRDTAGY5.cbl, 681 bytes) at src/base/cobol_src/CRDTAGY5.cbl:179.
  * TODO: callers also pass ABNDINFO-REC (src/base/cobol_src/CRECUST.cbl, 681 bytes) at src/base/cobol_src/CRECUST.cbl:1250.
  * TODO: callers also pass ABNDINFO-REC (src/base/cobol_src/DELACC.cbl, 681 bytes) at src/base/cobol_src/DELACC.cbl:603.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/abndproc")

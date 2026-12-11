@@ -17,7 +17,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 128: PF1 -> PF1
  *   HANDLE AID at line 128: PF2 -> PF2
  *
@@ -84,7 +84,7 @@ public class SrcR001n501Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001N501.pli:392 (paragraph UTGANG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL392() {
         throw new UnitOfWorkRollbackException("SRC__R001N501", "src/R001N501.pli:392");
@@ -92,7 +92,7 @@ public class SrcR001n501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001N501.pli:130 (paragraph R001N5) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL130(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 130", e);
@@ -101,7 +101,7 @@ public class SrcR001n501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001N501.pli:363 (paragraph UTGANG) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL363(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 363", e);
@@ -110,7 +110,7 @@ public class SrcR001n501Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001N501.pli:402 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL402() {

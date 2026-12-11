@@ -29,7 +29,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL INSERT at app/app-transaction-type-db2/cbl/COBTUPDT.cbl:137 (COBTUPDT, insert access).
      *  Parameters: inputRecDesc = :INPUT-REC-DESC, inputRecNumber = :INPUT-REC-NUMBER.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int insertL137Cobtupdt(Map<String, ?> params) {
         return jdbc.update("""
             INSERT INTO CARDDEMO.TRANSACTION_TYPE ( TR_TYPE, TR_DESCRIPTION ) VALUES ( :inputRecNumber, :inputRecDesc )
@@ -38,7 +38,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL UPDATE at app/app-transaction-type-db2/cbl/COBTUPDT.cbl:171 (COBTUPDT, update access).
      *  Parameters: inputRecDesc = :INPUT-REC-DESC, inputRecNumber = :INPUT-REC-NUMBER.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int updateL171Cobtupdt(Map<String, ?> params) {
         return jdbc.update("""
             UPDATE CARDDEMO.TRANSACTION_TYPE SET TR_DESCRIPTION = :inputRecDesc WHERE TR_TYPE = :inputRecNumber
@@ -47,7 +47,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL DELETE at app/app-transaction-type-db2/cbl/COBTUPDT.cbl:201 (COBTUPDT, delete access).
      *  Parameters: inputRecNumber = :INPUT-REC-NUMBER.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int deleteL201Cobtupdt(Map<String, ?> params) {
         return jdbc.update("""
             DELETE FROM CARDDEMO.TRANSACTION_TYPE WHERE TR_TYPE = :inputRecNumber
@@ -57,7 +57,7 @@ public class TransactionTypeRepository {
     /** EXEC SQL DECLARE CURSOR at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:338 (COTRTLIC, read access).
      *  The cursor's FETCH at line 1626, FETCH at line 1661, OPEN at line 1943, CLOSE at line 1971.
      *  Parameters: wsEditDescFlag = :WS-EDIT-DESC-FLAG, wsEditTypeFlag = :WS-EDIT-TYPE-FLAG, wsStartKey = :WS-START-KEY, wsTypeCdFilter = :WS-TYPE-CD-FILTER, wsTypeDescFilter = :WS-TYPE-DESC-FILTER.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public List<Map<String, Object>> cursorCTrTypeForwardL338Cotrtlic(Map<String, ?> params) {
         return jdbc.queryForList("""
             SELECT TR_TYPE ,TR_DESCRIPTION FROM CARDDEMO.TRANSACTION_TYPE WHERE TR_TYPE >= :wsStartKey AND ((:wsEditTypeFlag = '1' AND TR_TYPE = :wsTypeCdFilter) OR (:wsEditTypeFlag <> '1')) AND ((:wsEditDescFlag = '1' AND TR_DESCRIPTION LIKE TRIM(:wsTypeDescFilter)) OR (:wsEditDescFlag <> '1')) ORDER BY TR_TYPE
@@ -67,7 +67,7 @@ public class TransactionTypeRepository {
     /** EXEC SQL DECLARE CURSOR at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:354 (COTRTLIC, read access).
      *  The cursor's FETCH at line 1753, OPEN at line 1998, CLOSE at line 2027.
      *  Parameters: wsEditDescFlag = :WS-EDIT-DESC-FLAG, wsEditTypeFlag = :WS-EDIT-TYPE-FLAG, wsStartKey = :WS-START-KEY, wsTypeCdFilter = :WS-TYPE-CD-FILTER, wsTypeDescFilter = :WS-TYPE-DESC-FILTER.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public List<Map<String, Object>> cursorCTrTypeBackwardL354Cotrtlic(Map<String, ?> params) {
         return jdbc.queryForList("""
             SELECT TR_TYPE ,TR_DESCRIPTION FROM CARDDEMO.TRANSACTION_TYPE WHERE TR_TYPE < :wsStartKey and ((:wsEditTypeFlag = '1' and TR_TYPE = :wsTypeCdFilter) OR (:wsEditTypeFlag <> '1')) AND ((:wsEditDescFlag = '1' AND TR_DESCRIPTION LIKE TRIM(:wsTypeDescFilter)) OR (:wsEditDescFlag <> '1')) ORDER BY TR_TYPE DESC
@@ -77,7 +77,7 @@ public class TransactionTypeRepository {
     /** EXEC SQL SELECT at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1803 (COTRTLIC, read access).
      *  Parameters: wsEditDescFlag = :WS-EDIT-DESC-FLAG, wsEditTypeFlag = :WS-EDIT-TYPE-FLAG, wsTypeCdFilter = :WS-TYPE-CD-FILTER, wsTypeDescFilter = :WS-TYPE-DESC-FILTER.
      *  The INTO host variables are the columns of the returned row.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public Map<String, Object> selectL1803Cotrtlic(Map<String, ?> params) {
         return jdbc.queryForMap("""
             SELECT COUNT(1) FROM CARDDEMO.TRANSACTION_TYPE WHERE ((:wsEditTypeFlag = '1' AND TR_TYPE = :wsTypeCdFilter) OR :wsEditTypeFlag <> '1') AND ((:wsEditDescFlag = '1' AND TR_DESCRIPTION LIKE TRIM(:wsTypeDescFilter)) OR :wsEditDescFlag <> '1')
@@ -86,7 +86,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL UPDATE at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1846 (COTRTLIC, update access).
      *  Parameters: dclTrDescription = :DCL-TR-DESCRIPTION, dclTrType = :DCL-TR-TYPE.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int updateL1846Cotrtlic(Map<String, ?> params) {
         return jdbc.update("""
             UPDATE CARDDEMO.TRANSACTION_TYPE SET TR_DESCRIPTION = :dclTrDescription WHERE TR_TYPE = :dclTrType
@@ -95,7 +95,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL DELETE at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1900 (COTRTLIC, delete access).
      *  Parameters: dclTrType = :DCL-TR-TYPE.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int deleteL1900Cotrtlic(Map<String, ?> params) {
         return jdbc.update("""
             DELETE FROM CARDDEMO.TRANSACTION_TYPE WHERE TR_TYPE = :dclTrType
@@ -105,7 +105,7 @@ public class TransactionTypeRepository {
     /** EXEC SQL SELECT at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1475 (COTRTUPC, read access).
      *  Parameters: dclTrType = :DCL-TR-TYPE.
      *  The INTO host variables are the columns of the returned row.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public Map<String, Object> selectL1475Cotrtupc(Map<String, ?> params) {
         return jdbc.queryForMap("""
             SELECT TR_TYPE ,TR_DESCRIPTION FROM CARDDEMO.TRANSACTION_TYPE WHERE TR_TYPE = :dclTrType
@@ -114,7 +114,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL UPDATE at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1544 (COTRTUPC, update access).
      *  Parameters: dclTrDescription = :DCL-TR-DESCRIPTION, dclTrType = :DCL-TR-TYPE.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int updateL1544Cotrtupc(Map<String, ?> params) {
         return jdbc.update("""
             UPDATE CARDDEMO.TRANSACTION_TYPE SET TR_DESCRIPTION = :dclTrDescription WHERE TR_TYPE = :dclTrType
@@ -123,7 +123,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL INSERT at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1597 (COTRTUPC, insert access).
      *  Parameters: dclTrDescription = :DCL-TR-DESCRIPTION, dclTrType = :DCL-TR-TYPE.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int insertL1597Cotrtupc(Map<String, ?> params) {
         return jdbc.update("""
             INSERT INTO CARDDEMO.TRANSACTION_TYPE (TR_TYPE, TR_DESCRIPTION) VALUES ( :dclTrType ,:dclTrDescription)
@@ -132,7 +132,7 @@ public class TransactionTypeRepository {
 
     /** EXEC SQL DELETE at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1627 (COTRTUPC, delete access).
      *  Parameters: dclTrType = :DCL-TR-TYPE.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public int deleteL1627Cotrtupc(Map<String, ?> params) {
         return jdbc.update("""
             DELETE FROM CARDDEMO.TRANSACTION_TYPE WHERE TR_TYPE = :dclTrType

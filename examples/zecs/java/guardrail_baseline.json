@@ -14,6 +14,70 @@
       "program": null,
       "sha256": "9c89b1e0690d8cc368637f50cbd300ff3c0cf11fa8127009ab996c4535656e48"
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/CobolAbend.java": {
+      "calls": [],
+      "classes": [
+        "CobolAbend"
+      ],
+      "endpoints": [],
+      "fields": [
+        "code"
+      ],
+      "kind": "other",
+      "methods": [
+        "CobolAbend",
+        "code",
+        "user"
+      ],
+      "program": null,
+      "sha256": "119f5be417c01187470ea234fe381c3d8c3133d7bdb6646cebb9c61748a8ead2",
+      "string_fields": [
+        "code"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/MainframeClock.java": {
+      "calls": [],
+      "classes": [
+        "MainframeClock"
+      ],
+      "endpoints": [],
+      "fields": [
+        "pinned",
+        "zone"
+      ],
+      "kind": "other",
+      "methods": [
+        "MainframeClock",
+        "currentDate",
+        "now",
+        "zonedNow"
+      ],
+      "program": null,
+      "sha256": "f9288718584c6d28bacc6b07a60989b0af4401414bce6459f1edbc02a5996e16",
+      "string_fields": [
+        "pinned"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/Sysout.java": {
+      "calls": [],
+      "classes": [
+        "Sysout"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Sysout",
+        "display",
+        "displayNoAdvancing",
+        "encode",
+        "join",
+        "number",
+        "write"
+      ],
+      "program": null,
+      "sha256": "cae0971352134c83ecbfca7223ebd85dc33b04a21adad66a0a552877cbd00051"
+    },
     "src/main/java/com/gitgalaxy/modernized/cics/CicsRegion.java": {
       "calls": [
         "Ecs001Service",
@@ -55,7 +119,7 @@
         "resp"
       ],
       "program": null,
-      "sha256": "37f05ebeb8f831362b95cab0532cd32e278f01d660f9fef12d5abe5c470cd3ad"
+      "sha256": "86cd065d27f5e85f4c37229a7807f1f13546e592fe20f7e802ed1bc3299f3820"
     },
     "src/main/java/com/gitgalaxy/modernized/cics/CicsTask.java": {
       "calls": [],
@@ -611,6 +675,7 @@
         "verifyPassword",
         "waitEvent",
         "waitExternal",
+        "waitedMillis",
         "webClose",
         "webConverse",
         "webEndBrowse",
@@ -688,7 +753,7 @@
         "xctlOfLinkage"
       ],
       "program": null,
-      "sha256": "e497e8de3b7752d7b548b7867810bea9c5e44384623b502186de8661d60507bb",
+      "sha256": "a2516d02c97410a205eda52c8008ad8af3fb0d5c45d5cb22ecaa3ed22c701ecf",
       "string_fields": [
         "abcode",
         "aid",
@@ -761,7 +826,7 @@
         "link"
       ],
       "program": "Source/ECS001.cbl",
-      "sha256": "aadad6aa98480c258c632620c5f4e1e1f3b818bbdc6815c19e25e15801afbb15"
+      "sha256": "6b53ca7796dc63e4eb97ca720eed1167ff2f1a13d3ea1543cfa460287a8f5c10"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Zecs000Controller.java": {
       "calls": [
@@ -781,7 +846,7 @@
         "transactionZXx40IDx40"
       ],
       "program": "Source/ZECS000.cbl",
-      "sha256": "837ed013108ff6928aeb3808687ad48c8e97773b23fcb1c6797efe0e9e3ec183"
+      "sha256": "7c7b9e82d7840bd373631912a55abc7c036aeb30ffc7fdb8c5ce928c6f33930c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Zecs001Controller.java": {
       "calls": [
@@ -805,7 +870,7 @@
         "transactionZRx40IDx40"
       ],
       "program": "Source/ZECS001.cbl",
-      "sha256": "c7edfb8696aa2d9ae7560bd4e2c07e443162f4c12ee414dcdb3faf6568a5ff70"
+      "sha256": "773fb949e42bd7a007f81bb493c5d5ae138ce39abfe4ebbc033553b14df02d2e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Zecs003Controller.java": {
       "calls": [
@@ -825,7 +890,7 @@
         "link"
       ],
       "program": "Source/ZECS003.cbl",
-      "sha256": "782e1cf24b401f40f33a652a8852f3c05d3a0867839f3b134132e23ef6d39ada"
+      "sha256": "c778fdadf9fe09cf03a50af2269424ba52bace0967fc20447d4cb8aa14fbb7e7"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/ZecspltController.java": {
       "calls": [
@@ -845,7 +910,7 @@
         "transactionZPLT"
       ],
       "program": "Source/ZECSPLT.cbl",
-      "sha256": "30820a74650beeb9fa096f0d4e98990d56d3284b306e836a4a8237c906f1a882"
+      "sha256": "8d3d5b9f13edaeae9bf60bb1616b32a04c19338b7a5e11dc97d57a385a4a143e"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/Zecs003DfhcommareaDto.java": {
       "calls": [],
@@ -955,7 +1020,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "2767baee2ba23eeb0de5c1261871b431b443ed7f1830dc58a55d9399e8c7f0d1",
+      "sha256": "09a7463f07cbcf76561162b5d4874f7292213f23ef4cdc83f408140468cd2b14",
       "string_fields": [
         "dfhcommarea"
       ]
@@ -972,7 +1037,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "e27bf0063e239d87b8284fd868aeb2b549501296e9531bbf31b82c11c145cfe0",
+      "sha256": "d9b1666c768d7d0cdb0e02bd6ff4e00a32abb01f0b666c70c3ece43261803d42",
       "string_fields": [
         "dfhcommarea"
       ]
@@ -990,7 +1055,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "b809b0b63d1422f4f8c109364df6e4e9fa80324f03856daebc616bb73143ebfe",
+      "sha256": "5b17249bf0da0eb31cdf6abdf79c391c343b95cb5071c376e6308cb130e5b304",
       "string_fields": [
         "caType",
         "caUriField01"
@@ -1008,7 +1073,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "ec1c5b5d2cc481d1d2e845976856e4e505be6240a90981897a3feba5b38f9128",
+      "sha256": "15465ef7cf6bc3b26023b2065c0a25efc08b5aa4b1ac8c390218ba34c0f46b7e",
       "string_fields": [
         "dfhcommarea"
       ]
@@ -1924,7 +1989,7 @@
         "runTask"
       ],
       "program": "Source/ECS001.cbl",
-      "sha256": "1ce6e34d649404ff936e7da3f8682f4e0eb130342e53ea5365a5492c4caedbc6"
+      "sha256": "aa72ea268e655bec886d1199a270db48055d98cbef603f8b7276691a6f923e73"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Zecs000Service.java": {
       "calls": [
@@ -1961,7 +2026,7 @@
         "writeqTdL780"
       ],
       "program": "Source/ZECS000.cbl",
-      "sha256": "c6e1cf30d7de04b36ccb4b4a5bceafa52f50893282e4e32fb0ad3f6ecf0df990"
+      "sha256": "a20aeb2a4ad9c47398936e732eb5ef1ac58bfba854be4891d3033e0aabe442b3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Zecs001Service.java": {
       "calls": [
@@ -2000,7 +2065,7 @@
         "writeqTdL2137"
       ],
       "program": "Source/ZECS001.cbl",
-      "sha256": "7c0149dbceb4fa88b81ce6985caae591f4d8c7f3c3a98e38a2c83ffff9798cdb"
+      "sha256": "5793c3af241231895f78f2d69a8ebc561d07333f0ea4acaf8d667fb704ca71b3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Zecs003Service.java": {
       "calls": [
@@ -2026,7 +2091,7 @@
         "runTask"
       ],
       "program": "Source/ZECS003.cbl",
-      "sha256": "54074b52fdc4502b8dbbf00cf43694a1c94122e2a2c6cb4b86c9c06950fe6b0c"
+      "sha256": "cdf3997b607c10853e7c6d095acbf4eb334ea69f7cc6918040ea5c93c4cad02a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/ZecspltService.java": {
       "calls": [],
@@ -2046,7 +2111,7 @@
         "writeqTdL135"
       ],
       "program": "Source/ZECSPLT.cbl",
-      "sha256": "3336ac0ac7142f1a5c2f0d37bbfd84025853c6573ad33d668377c492597cd573"
+      "sha256": "d8ab5a00ffbbb8d4d26dd86f9720bc7a3ccdf4ae9588b032602d2ca9f3289fe5"
     },
     "src/main/java/com/gitgalaxy/modernized/service/ZuidstckService.java": {
       "calls": [],

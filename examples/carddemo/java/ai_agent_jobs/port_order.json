@@ -1,6 +1,6 @@
 [
   {
-    "blast_radius": 6.804,
+    "blast_radius": 6.684,
     "callers": 3,
     "calls": 0,
     "file": "app/cbl/CSUTLDTC.cbl",
@@ -9,7 +9,7 @@
     "ticket": "CSUTLDTC_port_ticket.md"
   },
   {
-    "blast_radius": 4.007,
+    "blast_radius": 3.936,
     "callers": 3,
     "calls": 7,
     "file": "app/cbl/COMEN01C.cbl",
@@ -18,7 +18,7 @@
     "ticket": "COMEN01C_port_ticket.md"
   },
   {
-    "blast_radius": 8.649,
+    "blast_radius": 7.159,
     "callers": 2,
     "calls": 5,
     "file": "app/cbl/CBTRN03C.cbl",
@@ -27,7 +27,7 @@
     "ticket": "CBTRN03C_port_ticket.md"
   },
   {
-    "blast_radius": 4.863,
+    "blast_radius": 4.778,
     "callers": 2,
     "calls": 13,
     "file": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
@@ -36,7 +36,7 @@
     "ticket": "COTRTUPC_port_ticket.md"
   },
   {
-    "blast_radius": 4.251,
+    "blast_radius": 4.176,
     "callers": 2,
     "calls": 2,
     "file": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
@@ -45,7 +45,7 @@
     "ticket": "COPAUS2C_port_ticket.md"
   },
   {
-    "blast_radius": 3.721,
+    "blast_radius": 3.655,
     "callers": 2,
     "calls": 7,
     "file": "app/cbl/COADM01C.cbl",
@@ -54,7 +54,7 @@
     "ticket": "COADM01C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 3,
     "file": "app/cbl/CBACT01C.cbl",
@@ -63,7 +63,7 @@
     "ticket": "CBACT01C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 1,
     "file": "app/cbl/CBACT02C.cbl",
@@ -72,7 +72,7 @@
     "ticket": "CBACT02C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 1,
     "file": "app/cbl/CBACT03C.cbl",
@@ -81,7 +81,7 @@
     "ticket": "CBACT03C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 5,
     "file": "app/cbl/CBACT04C.cbl",
@@ -90,7 +90,7 @@
     "ticket": "CBACT04C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 1,
     "file": "app/cbl/CBCUS01C.cbl",
@@ -99,7 +99,7 @@
     "ticket": "CBCUS01C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/CBEXPORT.cbl",
@@ -108,7 +108,7 @@
     "ticket": "CBEXPORT_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/CBIMPORT.cbl",
@@ -117,7 +117,7 @@
     "ticket": "CBIMPORT_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 2,
     "file": "app/app-authorization-ims-db2-mq/cbl/CBPAUP0C.cbl",
@@ -126,7 +126,7 @@
     "ticket": "CBPAUP0C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 5,
     "file": "app/cbl/CBSTM03A.CBL",
@@ -135,7 +135,7 @@
     "ticket": "CBSTM03A_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 5,
     "file": "app/cbl/CBTRN02C.cbl",
@@ -144,7 +144,7 @@
     "ticket": "CBTRN02C_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 1,
     "file": "app/cbl/COBSWAIT.cbl",
@@ -153,7 +153,7 @@
     "ticket": "COBSWAIT_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 1,
     "file": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl",
@@ -162,7 +162,7 @@
     "ticket": "COBTUPDT_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 6,
     "file": "app/app-authorization-ims-db2-mq/cbl/DBUNLDGS.CBL",
@@ -171,7 +171,7 @@
     "ticket": "DBUNLDGS_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 4,
     "file": "app/app-authorization-ims-db2-mq/cbl/PAUDBLOD.CBL",
@@ -180,7 +180,7 @@
     "ticket": "PAUDBLOD_port_ticket.md"
   },
   {
-    "blast_radius": 5.926,
+    "blast_radius": 5.822,
     "callers": 1,
     "calls": 4,
     "file": "app/app-authorization-ims-db2-mq/cbl/PAUDBUNL.CBL",
@@ -189,7 +189,7 @@
     "ticket": "PAUDBUNL_port_ticket.md"
   },
   {
-    "blast_radius": 4.565,
+    "blast_radius": 4.484,
     "callers": 1,
     "calls": 1,
     "file": "app/app-vsam-mq/cbl/COACCT01.cbl",
@@ -198,7 +198,7 @@
     "ticket": "COACCT01_port_ticket.md"
   },
   {
-    "blast_radius": 4.565,
+    "blast_radius": 4.484,
     "callers": 1,
     "calls": 0,
     "file": "app/app-vsam-mq/cbl/CODATE01.cbl",
@@ -207,7 +207,7 @@
     "ticket": "CODATE01_port_ticket.md"
   },
   {
-    "blast_radius": 4.565,
+    "blast_radius": 4.484,
     "callers": 1,
     "calls": 13,
     "file": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
@@ -216,7 +216,7 @@
     "ticket": "COTRTLIC_port_ticket.md"
   },
   {
-    "blast_radius": 4.211,
+    "blast_radius": 4.137,
     "callers": 1,
     "calls": 0,
     "file": "app/cbl/CBSTM03B.CBL",
@@ -225,7 +225,7 @@
     "ticket": "CBSTM03B_port_ticket.md"
   },
   {
-    "blast_radius": 3.884,
+    "blast_radius": 3.816,
     "callers": 1,
     "calls": 8,
     "file": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -234,7 +234,7 @@
     "ticket": "COPAUA0C_port_ticket.md"
   },
   {
-    "blast_radius": 3.884,
+    "blast_radius": 3.816,
     "callers": 1,
     "calls": 12,
     "file": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl",
@@ -243,7 +243,7 @@
     "ticket": "COPAUS0C_port_ticket.md"
   },
   {
-    "blast_radius": 3.884,
+    "blast_radius": 3.816,
     "callers": 1,
     "calls": 9,
     "file": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl",
@@ -252,7 +252,7 @@
     "ticket": "COPAUS1C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 16,
     "file": "app/cbl/COACTUPC.cbl",
@@ -261,7 +261,7 @@
     "ticket": "COACTUPC_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 13,
     "file": "app/cbl/COACTVWC.cbl",
@@ -270,7 +270,7 @@
     "ticket": "COACTVWC_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 8,
     "file": "app/cbl/COBIL00C.cbl",
@@ -279,7 +279,7 @@
     "ticket": "COBIL00C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 10,
     "file": "app/cbl/COCRDLIC.cbl",
@@ -288,7 +288,7 @@
     "ticket": "COCRDLIC_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 11,
     "file": "app/cbl/COCRDSLC.cbl",
@@ -297,7 +297,7 @@
     "ticket": "COCRDSLC_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 11,
     "file": "app/cbl/COCRDUPC.cbl",
@@ -306,7 +306,7 @@
     "ticket": "COCRDUPC_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 7,
     "file": "app/cbl/CORPT00C.cbl",
@@ -315,7 +315,7 @@
     "ticket": "CORPT00C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 8,
     "file": "app/cbl/COSGN00C.cbl",
@@ -324,7 +324,7 @@
     "ticket": "COSGN00C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/COTRN00C.cbl",
@@ -333,7 +333,7 @@
     "ticket": "COTRN00C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/COTRN01C.cbl",
@@ -342,7 +342,7 @@
     "ticket": "COTRN01C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 9,
     "file": "app/cbl/COTRN02C.cbl",
@@ -351,7 +351,7 @@
     "ticket": "COTRN02C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/COUSR00C.cbl",
@@ -360,7 +360,7 @@
     "ticket": "COUSR00C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/COUSR01C.cbl",
@@ -369,7 +369,7 @@
     "ticket": "COUSR01C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/COUSR02C.cbl",
@@ -378,7 +378,7 @@
     "ticket": "COUSR02C_port_ticket.md"
   },
   {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 6,
     "file": "app/cbl/COUSR03C.cbl",
@@ -387,7 +387,7 @@
     "ticket": "COUSR03C_port_ticket.md"
   },
   {
-    "blast_radius": 3.203,
+    "blast_radius": 3.147,
     "callers": 0,
     "calls": 6,
     "file": "app/cbl/CBTRN01C.cbl",

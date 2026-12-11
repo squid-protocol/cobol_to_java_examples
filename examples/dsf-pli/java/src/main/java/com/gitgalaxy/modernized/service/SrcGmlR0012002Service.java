@@ -53,7 +53,7 @@ public class SrcGmlR0012002Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/GML/R0012002.pli:134 (paragraph R00120).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL134() {

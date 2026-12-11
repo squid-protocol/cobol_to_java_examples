@@ -54,7 +54,7 @@ public class SrcR0016101Service {
 
     /**
      * EXEC CICS ABEND ABCODE(TRY) at src/R0016101.pli:346 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendTryL346() {
@@ -63,7 +63,7 @@ public class SrcR0016101Service {
 
     /**
      * EXEC CICS ABEND ABCODE(TRY) at src/R0016101.pli:464 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendTryL464() {

@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map SSMAPC1 of mapset SSMAP (base/src/ssmap.bms): the screen as a view model (#3619).
  * SEND at base/src/lgtestc1.cbl:64, base/src/lgtestc1.cbl:107, base/src/lgtestc1.cbl:142, base/src/lgtestc1.cbl:168, base/src/lgtestc1.cbl:203, base/src/lgtestc1.cbl:215, base/src/lgtestc1.cbl:249, base/src/lgtestc1.cbl:272; RECEIVE at base/src/lgtestc1.cbl:79, base/src/lgtestc1.cbl:172.
  * One property per named field (symbolic map SSMAPC1I / SSMAPC1O); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

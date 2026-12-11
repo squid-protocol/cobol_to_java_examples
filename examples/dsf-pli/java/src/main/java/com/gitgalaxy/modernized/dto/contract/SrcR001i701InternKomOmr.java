@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * PL/I structure INTERN_KOM_OMR (src/R001I101.pli), 26 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA SrcR001i701 receives, as passed by LINK at src/R001I101.pli:324.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

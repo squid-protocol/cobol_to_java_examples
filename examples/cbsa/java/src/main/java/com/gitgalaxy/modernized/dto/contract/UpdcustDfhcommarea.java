@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record UPDCUST-COMMAREA (src/base/cobol_src/BNK1DCS.cbl), 261 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Updcust receives, as passed by LINK at src/base/cobol_src/BNK1DCS.cbl:1155.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

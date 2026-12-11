@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map CTRTLIA of mapset COTRTLI (app/app-transaction-type-db2/bms/COTRTLI.bms): the screen as a view model (#3619).
  * SEND at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1588; RECEIVE at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:931.
  * One property per named field (symbolic map CTRTLIAI / CTRTLIAO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

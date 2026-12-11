@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map COADM1A of mapset COADM01 (app/bms/COADM01.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COADM01C.cbl:182; RECEIVE at app/cbl/COADM01C.cbl:194.
  * One property per named field (symbolic map COADM1AI / COADM1AO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

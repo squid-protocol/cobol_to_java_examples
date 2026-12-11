@@ -29,7 +29,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * WRITE at line 1667 tests DISABLED,DUPREC,ILLOGIC,INVREQ,IOERR,ISCINVREQ,LENGERR,NORMAL,NOSPACE,NOTAUTH,NOTFND,NOTOPEN,SYSIDERR
  * Screens (#3619): none resolved.
  * TODO: SEND MAP S0019H (mapset S0019H3) at src/R0019H3A.pli:364: no single BMS source defines it (candidates: none in the repository)
@@ -152,7 +152,7 @@ public class R0019h3aService {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H3A.pli:279 (paragraph R0019H) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL279(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 279", e);
@@ -161,7 +161,7 @@ public class R0019h3aService {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H3A.pli:347 (paragraph R0019H) routes NOTFND to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL347(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND at line 347", e);
@@ -170,7 +170,7 @@ public class R0019h3aService {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H3A.pli:347 (paragraph R0019H) routes ENDFILE to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL347(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND at line 347", e);
@@ -179,7 +179,7 @@ public class R0019h3aService {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H3A.pli:534 (paragraph R0019H) routes EXPIRED to EXPIRED.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionExpiredL534(CicsConditionException e) {
         log.info("HANDLE CONDITION EXPIRED LABEL EXPIRED at line 534", e);
@@ -188,7 +188,7 @@ public class R0019h3aService {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H3A.pli:714 (paragraph R0019H) routes ERROR to F999.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL714(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL F999 at line 714", e);
@@ -197,7 +197,7 @@ public class R0019h3aService {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H3A.pli:1707 (paragraph P999_SLUTT) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1707(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1707", e);
@@ -206,7 +206,7 @@ public class R0019h3aService {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R0019H3A.pli:1823 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1823() {

@@ -146,7 +146,7 @@ public class R0019e01Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/R0019E01.pli:790 (paragraph R0019E).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL790() {
@@ -156,7 +156,7 @@ public class R0019e01Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0019E01.pli:897 (paragraph UTGANG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL897() {
         throw new UnitOfWorkRollbackException("R0019E01", "src/R0019E01.pli:897");
@@ -164,7 +164,7 @@ public class R0019e01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019E01.pli:597 (paragraph R0019E) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL597(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 597", e);
@@ -173,7 +173,7 @@ public class R0019e01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019E01.pli:855 (paragraph UTGANG) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL855(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 855", e);
@@ -182,7 +182,7 @@ public class R0019e01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R0019E01.pli:907 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL907() {
@@ -191,7 +191,7 @@ public class R0019e01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(STOP) at src/R0019E01.pli:4422 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendStopL4422() {

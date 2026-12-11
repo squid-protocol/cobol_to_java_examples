@@ -77,7 +77,7 @@ public class R0019a01Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0019A01.pli:284 (paragraph UTGANG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL284() {
         throw new UnitOfWorkRollbackException("R0019A01", "src/R0019A01.pli:284");
@@ -85,7 +85,7 @@ public class R0019a01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019A01.pli:96 (paragraph R0019A) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL96(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 96", e);
@@ -94,7 +94,7 @@ public class R0019a01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019A01.pli:242 (paragraph UTGANG) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL242(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 242", e);
@@ -103,7 +103,7 @@ public class R0019a01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R0019A01.pli:296 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL296() {

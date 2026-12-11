@@ -46,7 +46,7 @@ public class SrcGmlR001i901Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I901.pli:57 (paragraph R001I91) routes ERROR to FORTSETT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL57(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FORTSETT at line 57", e);

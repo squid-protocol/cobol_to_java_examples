@@ -220,7 +220,7 @@ public class SrcR0013520Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0013520.pli:458 (paragraph SKRIV_FEILMELDING): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL458() {
         throw new UnitOfWorkRollbackException("SRC__R0013520", "src/R0013520.pli:458");

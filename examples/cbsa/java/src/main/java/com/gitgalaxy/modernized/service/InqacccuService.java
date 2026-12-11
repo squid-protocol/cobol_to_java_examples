@@ -16,11 +16,12 @@ import com.gitgalaxy.modernized.dto.contract.InqacccuDfhcommarea;
 import com.gitgalaxy.modernized.dto.contract.InqcustDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.AccountRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * SYNCPOINT at line 266 tests NORMAL
  * SYNCPOINT at line 368 tests NORMAL
  * SYNCPOINT at line 507 tests NORMAL
@@ -86,7 +87,7 @@ public class InqacccuService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL321(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -95,7 +96,7 @@ public class InqacccuService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL424(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -104,7 +105,7 @@ public class InqacccuService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL563(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -113,14 +114,14 @@ public class InqacccuService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL794(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/INQACCCU.cbl:266 (paragraph RAD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL266() {
         throw new UnitOfWorkRollbackException("INQACCCU", "src/base/cobol_src/INQACCCU.cbl:266");
@@ -128,7 +129,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/INQACCCU.cbl:368 (paragraph RAD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL368() {
         throw new UnitOfWorkRollbackException("INQACCCU", "src/base/cobol_src/INQACCCU.cbl:368");
@@ -136,7 +137,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/INQACCCU.cbl:507 (paragraph FD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL507() {
         throw new UnitOfWorkRollbackException("INQACCCU", "src/base/cobol_src/INQACCCU.cbl:507");
@@ -144,7 +145,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/INQACCCU.cbl:738 (paragraph AH010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL738() {
         throw new UnitOfWorkRollbackException("INQACCCU", "src/base/cobol_src/INQACCCU.cbl:738");
@@ -152,7 +153,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS HANDLE ABEND at src/base/cobol_src/INQACCCU.cbl:199 (paragraph A010) routes abends to ABEND-HANDLING.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL199(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL ABEND-HANDLING at line 199", e);
@@ -161,7 +162,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/INQACCCU.cbl:331 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL331() {
@@ -170,7 +171,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/INQACCCU.cbl:439 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL439() {
@@ -179,7 +180,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/INQACCCU.cbl:573 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL573() {
@@ -188,7 +189,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/INQACCCU.cbl:803 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL803() {
@@ -197,7 +198,7 @@ public class InqacccuService {
 
     /**
      * EXEC CICS ABEND ABCODE(MY-ABEND-CODE) at src/base/cobol_src/INQACCCU.cbl:818 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendMyabendcodeL818() {

@@ -21,20 +21,21 @@ import org.springframework.transaction.PlatformTransactionManager;
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
  *  Dataset flow: produces AWS.M2.CARDDEMO.PAUTDB.CHILD.FILEO (step STEP01), read by app/app-authorization-ims-db2-mq/jcl/LOADPADB.JCL step STEP01.
  *  Dataset flow: produces AWS.M2.CARDDEMO.PAUTDB.ROOT.FILEO (step STEP01), read by app/app-authorization-ims-db2-mq/jcl/LOADPADB.JCL step STEP01.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class UnldpadbJobConfig {
 
-    static final List<Dd> DDS_STEP0 = List.of(new Dd("DD1", "AWS.M2.CARDDEMO.PAUTDB.ROOT.FILEO", "OLD", "DELETE", null), new Dd("DD2", "AWS.M2.CARDDEMO.PAUTDB.CHILD.FILEO", "OLD", "DELETE", null));
-    static final List<Dd> DDS_STEP01 = List.of(new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL.V151", "SHR", null, null), new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("DFSRESLB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.PSBLIB", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.DBDLIB", "SHR", null, null), new Dd("OUTFIL1", "AWS.M2.CARDDEMO.PAUTDB.ROOT.FILEO", "NEW", "CATLG", null), new Dd("OUTFIL2", "AWS.M2.CARDDEMO.PAUTDB.CHILD.FILEO", "NEW", "CATLG", null), new Dd("DDPAUTP0", "OEM.IMS.IMSP.PAUTHDB", "SHR", null, null), new Dd("DDPAUTX0", "OEM.IMS.IMSP.PAUTHDBX", "SHR", null, null), new Dd("DFSVSAMP", "OEMPP.IMS.V15R01MB.PROCLIB(DFSVSMDB)", "SHR", null, null));
+    static final List<Dd> DDS_STEP0 = List.of(Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSOUT", "*", null), Dd.spool("SYSDUMP", "*", null), new Dd("DD1", "AWS.M2.CARDDEMO.PAUTDB.ROOT.FILEO", "OLD", "DELETE", null).onAbend("DELETE"), new Dd("DD2", "AWS.M2.CARDDEMO.PAUTDB.CHILD.FILEO", "OLD", "DELETE", null).onAbend("DELETE"));
+    static final List<Dd> DDS_STEP01 = List.of(new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL.V151", "SHR", null, null), new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("DFSRESLB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.PSBLIB", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.DBDLIB", "SHR", null, null), new Dd("OUTFIL1", "AWS.M2.CARDDEMO.PAUTDB.ROOT.FILEO", "NEW", "CATLG", null).onAbend("DELETE"), new Dd("OUTFIL2", "AWS.M2.CARDDEMO.PAUTDB.CHILD.FILEO", "NEW", "CATLG", null).onAbend("DELETE"), new Dd("DDPAUTP0", "OEM.IMS.IMSP.PAUTHDB", "SHR", null, null), new Dd("DDPAUTX0", "OEM.IMS.IMSP.PAUTHDBX", "SHR", null, null), new Dd("DFSVSAMP", "OEMPP.IMS.V15R01MB.PROCLIB(DFSVSMDB)", "SHR", null, null), Dd.dummy("IMSLOGR"), Dd.dummy("IEFRDER"), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSUDUMP", "*", null), Dd.spool("IMSERR", "*", null));
 
     @Bean
     public Job unldpadbJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, PaudbunlService paudbunlService) {
         return new JobBuilder("UNLDPADB", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("STEP0", jobRepository)
                         .tasklet(steps.iefbr14("STEP0", "STEP0", null, null, null, DDS_STEP0), tx).build())
                 .next(new StepBuilder("STEP01", jobRepository)
-                        .tasklet(steps.utility("STEP01", "STEP01", null, null, null, "PAUDBUNL", "STEP01 runs PAUDBUNL through DFSRRC00, which uses the DFSRRC00 PARM position 14 ('N'), an IMS region option the oracle has no model of, which the DFSRRC00 model refuses -- not run: a utility step to port"), tx).build())
+                        .tasklet(steps.program("STEP01", "STEP01", null, null, null, () -> paudbunlService.runBatch(steps.bind(DDS_STEP01), null)), tx).build())
                 .build();
     }
 }

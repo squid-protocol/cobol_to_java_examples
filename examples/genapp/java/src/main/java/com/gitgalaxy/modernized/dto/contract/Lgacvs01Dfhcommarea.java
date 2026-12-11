@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record DFHCOMMAREA (base/src/lgacdb01.cbl), 32500 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Lgacvs01 receives, as passed by LINK at base/src/lgacdb01.cbl:174.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

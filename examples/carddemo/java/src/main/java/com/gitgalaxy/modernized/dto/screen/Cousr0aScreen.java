@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map COUSR0A of mapset COUSR00 (app/bms/COUSR00.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COUSR00C.cbl:529, app/cbl/COUSR00C.cbl:537; RECEIVE at app/cbl/COUSR00C.cbl:551.
  * One property per named field (symbolic map COUSR0AI / COUSR0AO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

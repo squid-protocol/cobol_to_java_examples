@@ -14,6 +14,7 @@ import org.slf4j.LoggerFactory;
 import com.gitgalaxy.modernized.cics.CicsTask;
 import com.gitgalaxy.modernized.dto.contract.AcctctrlDfhcommarea;
 import com.gitgalaxy.modernized.repository.db2.AccountRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 
 @Service
 @RequiredArgsConstructor

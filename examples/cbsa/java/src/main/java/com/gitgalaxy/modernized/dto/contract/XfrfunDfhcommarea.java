@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record SUBPGM-PARMS (src/base/cobol_src/BNK1TFN.cbl), 90 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Xfrfun receives, as passed by LINK at src/base/cobol_src/BNK1TFN.cbl:496.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

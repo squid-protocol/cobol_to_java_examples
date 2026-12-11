@@ -14,10 +14,11 @@ import org.slf4j.LoggerFactory;
 import com.gitgalaxy.modernized.cics.CicsTask;
 import com.gitgalaxy.modernized.dto.contract.Copaus2cDfhcommarea;
 import com.gitgalaxy.modernized.repository.db2.AuthfrdsRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of ASKTIME at line 91 (paragraph MAIN-PARA) is never tested
  * TODO: the RESP of FORMATTIME at line 95 (paragraph MAIN-PARA) is never tested
  */

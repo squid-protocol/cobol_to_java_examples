@@ -38,7 +38,7 @@ public class Cbact02cService {
      *  text its EXEC PARM= passes (null without one) -- a PROCEDURE DIVISION USING area's data.
      *  DD CARDFILE (INPUT) -> AWS.M2.CARDDEMO.CARDDATA.VSAM.KSDS.
      *  TODO: port the PROCEDURE DIVISION main line; return its RETURN-CODE.
-     *  JCL job flow field testing: open (5 public / 0 private estates). */
+     *  JCL job flow field testing: open (7 public / 0 private estates). */
     public int runBatch(List<Dd> dds, String parm) {
         return 0;
     }

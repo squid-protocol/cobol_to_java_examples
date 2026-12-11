@@ -77,7 +77,7 @@ public class SrcR0019906Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019906.pli:59 (paragraph R00199) routes NOTFND to NOT_FOUND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL59(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOT_FOUND at line 59", e);

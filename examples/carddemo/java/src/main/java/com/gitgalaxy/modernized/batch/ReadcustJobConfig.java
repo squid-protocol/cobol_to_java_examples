@@ -19,15 +19,16 @@ import org.springframework.transaction.PlatformTransactionManager;
 
 /** JCL job READCUST (app/jcl/READCUST.jcl) as a Spring Batch job (#3622): its steps in JCL order,
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class ReadcustJobConfig {
 
-    static final List<Dd> DDS_STEP05 = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("CUSTFILE", "AWS.M2.CARDDEMO.CUSTDATA.VSAM.KSDS", "SHR", null, null));
+    static final List<Dd> DDS_STEP05 = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("CUSTFILE", "AWS.M2.CARDDEMO.CUSTDATA.VSAM.KSDS", "SHR", null, null), Dd.spool("SYSOUT", "*", null), Dd.spool("SYSPRINT", "*", null));
 
     @Bean
     public Job readcustJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, Cbcus01cService cbcus01cService) {
         return new JobBuilder("READCUST", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("STEP05", jobRepository)
                         .tasklet(steps.program("STEP05", "STEP05", null, null, null, () -> cbcus01cService.runBatch(DDS_STEP05, null)), tx).build())
                 .build();

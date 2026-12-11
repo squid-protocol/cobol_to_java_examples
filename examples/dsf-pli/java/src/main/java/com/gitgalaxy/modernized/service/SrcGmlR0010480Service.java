@@ -125,7 +125,7 @@ public class SrcGmlR0010480Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0010480.pli:3883 (paragraph VELG_BEHANDLINGSKODE): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL3883() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0010480", "src/GML/R0010480.pli:3883");
@@ -133,7 +133,7 @@ public class SrcGmlR0010480Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010480.pli:271 (paragraph R001048) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL271(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 271", e);

@@ -4,8 +4,8 @@
     "file": "JCL/ALLOCATE.jcl",
     "kind": "utility",
     "reason": "data utilities only (IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "ZdeallcJobConfig",
+    "spring_job": "ZDEALLC#ALLOCATE",
     "steps": [
       {
         "step": "DELETE",
@@ -22,8 +22,8 @@
     "file": "JCL/ASMALLOC.jcl",
     "kind": "utility",
     "reason": "data utilities only (IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "WaziasmaJobConfig",
+    "spring_job": "WAZIASMA",
     "steps": [
       {
         "step": "DELETE",
@@ -54,8 +54,8 @@
     "file": "JCL/PLIALLOC.jcl",
     "kind": "utility",
     "reason": "data utilities only (IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "ZdepliaJobConfig",
+    "spring_job": "ZDEPLIA",
     "steps": [
       {
         "step": "DELETE",
@@ -72,8 +72,8 @@
     "file": "JCL/REXALLOC.jcl",
     "kind": "utility",
     "reason": "data utilities only (IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "Zdeallc2JobConfig",
+    "spring_job": "ZDEALLC#REXALLOC",
     "steps": [
       {
         "step": "DELETE",

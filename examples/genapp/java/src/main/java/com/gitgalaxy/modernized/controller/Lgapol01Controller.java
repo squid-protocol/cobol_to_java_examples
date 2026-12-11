@@ -20,8 +20,8 @@ import com.gitgalaxy.modernized.service.Lgapol01Service;
  * TODO: callers also pass COMM-AREA (base/src/lgtestp2.cbl, 32500 bytes) at base/src/lgtestp2.cbl:105.
  * TODO: callers also pass COMM-AREA (base/src/lgtestp3.cbl, 32500 bytes) at base/src/lgtestp3.cbl:106.
  * TODO: callers also pass COMM-AREA (base/src/lgtestp4.cbl, 32500 bytes) at base/src/lgtestp4.cbl:178.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgapol01")

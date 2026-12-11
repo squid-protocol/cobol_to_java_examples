@@ -481,568 +481,568 @@ _Resolution:_ For each caller, confirm which layout the callee reads (the COBOL 
 **`src/GML/R0019906.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019906_port_ticket.md`](ai_agent_jobs/src__GML__R0019906_port_ticket.md)
 
 - [ ] **WL-0001** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:20` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011303.pli, 16 bytes) at src/GML/R0011303.pli:74, src/GML/R0011303.pli:206, src/GML/R0011303.pli:339, src/GML/R0011303.pli:441, src/GML/R0011303.pli:556
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0002** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:21` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010803.pli, 16 bytes) at src/GML/R0010803.pli:114, src/GML/R0010803.pli:312, src/GML/R0010803.pli:1049, src/GML/R0010803.pli:1086
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0003** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:22` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001N803.pli, 16 bytes) at src/GML/R001N803.pli:115, src/GML/R001N803.pli:251, src/GML/R001N803.pli:910, src/GML/R001N803.pli:947
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0004** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:23` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001U803.pli, 16 bytes) at src/GML/R001U803.pli:110, src/GML/R001U803.pli:267, src/GML/R001U803.pli:888, src/GML/R001U803.pli:925
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0005** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:24` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001I101.pli, 16 bytes) at src/GML/R001I101.pli:494, src/GML/R001I101.pli:625, src/GML/R001I101.pli:757
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0006** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:25` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010503.pli, 16 bytes) at src/GML/R0010503.pli:182, src/GML/R0010503.pli:332
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0007** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:26` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010603.pli, 16 bytes) at src/GML/R0010603.pli:270, src/GML/R0010603.pli:623
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0008** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:27` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011103.pli, 16 bytes) at src/GML/R0011103.pli:119, src/GML/R0011103.pli:196
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0009** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:28` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011203.pli, 16 bytes) at src/GML/R0011203.pli:128, src/GML/R0011203.pli:205
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0010** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:29` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011403.pli, 16 bytes) at src/GML/R0011403.pli:172, src/GML/R0011403.pli:346
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0011** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:30` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011603.pli, 16 bytes) at src/GML/R0011603.pli:103, src/GML/R0011603.pli:159
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0012** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:31` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011703.pli, 16 bytes) at src/GML/R0011703.pli:93, src/GML/R0011703.pli:156
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0013** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:32` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011903.pli, 16 bytes) at src/GML/R0011903.pli:205, src/GML/R0011903.pli:384
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0014** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:33` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001IA03.pli, 16 bytes) at src/GML/R001IA03.pli:58, src/GML/R001IA03.pli:76
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0015** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:34` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001N503.pli, 16 bytes) at src/GML/R001N503.pli:158, src/GML/R001N503.pli:398
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0016** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:35` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001N603.pli, 16 bytes) at src/GML/R001N603.pli:249, src/GML/R001N603.pli:607
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0017** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:36` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001NB03.pli, 16 bytes) at src/GML/R001NB03.pli:110, src/GML/R001NB03.pli:217
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0018** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:37` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001NC03.pli, 16 bytes) at src/GML/R001NC03.pli:109, src/GML/R001NC03.pli:214
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0019** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:38` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001U603.pli, 16 bytes) at src/GML/R001U603.pli:255, src/GML/R001U603.pli:872
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0020** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:39` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001UC03.pli, 16 bytes) at src/GML/R001UC03.pli:94, src/GML/R001UC03.pli:194
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0021** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:40` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001UE03.pli, 16 bytes) at src/GML/R001UE03.pli:140, src/GML/R001UE03.pli:376
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0022** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:41` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001UJ03.pli, 16 bytes) at src/GML/R001UJ03.pli:184, src/GML/R001UJ03.pli:346
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0023** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:42` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010410.pli, 16 bytes) at src/GML/R0010410.pli:3312
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0024** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:43` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010430.pli, 16 bytes) at src/GML/R0010430.pli:1432
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0025** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:44` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010450.pli, 16 bytes) at src/GML/R0010450.pli:415
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0026** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:45` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010480.pli, 16 bytes) at src/GML/R0010480.pli:672
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0027** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:46` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010504.pli, 16 bytes) at src/GML/R0010504.pli:137
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0028** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:47` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010604.pli, 16 bytes) at src/GML/R0010604.pli:138
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0029** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:48` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010703.pli, 16 bytes) at src/GML/R0010703.pli:165
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0030** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:49` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0010903.pli, 16 bytes) at src/GML/R0010903.pli:107
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0031** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:50` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011204.pli, 16 bytes) at src/GML/R0011204.pli:95
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0032** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:51` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011503.pli, 16 bytes) at src/GML/R0011503.pli:73
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0033** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:52` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011803.pli, 16 bytes) at src/GML/R0011803.pli:61
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0034** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:53` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R0011833.pli, 16 bytes) at src/GML/R0011833.pli:109
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0035** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:54` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001B001.pli, 16 bytes) at src/GML/R001B001.pli:490
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0036** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:55` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001I402.pli, 16 bytes) at src/GML/R001I402.pli:219
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0037** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:56` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001I801.pli, 16 bytes) at src/GML/R001I801.pli:355
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0038** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:57` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001I903.pli, 16 bytes) at src/GML/R001I903.pli:1332
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0039** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:58` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001N504.pli, 16 bytes) at src/GML/R001N504.pli:116
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0040** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:59` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001N604.pli, 16 bytes) at src/GML/R001N604.pli:129
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0041** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:60` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001N903.pli, 16 bytes) at src/GML/R001N903.pli:108
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0042** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:61` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001NC04.pli, 16 bytes) at src/GML/R001NC04.pli:88
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0043** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:62` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001S001.pli, 16 bytes) at src/GML/R001S001.pli:385
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0044** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:63` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001S003.pli, 16 bytes) at src/GML/R001S003.pli:386
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0045** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019906Controller.java:64` (`SrcGmlR0019906Controller#link`): callers also pass FNR_REG (src/GML/R001UC04.pli, 16 bytes) at src/GML/R001UC04.pli:90
-  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3312`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:415`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0019921.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019921_port_ticket.md`](ai_agent_jobs/src__GML__R0019921_port_ticket.md)
 
 - [ ] **WL-0046** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:20` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0010450.pli, 89 bytes) at src/GML/R0010450.pli:660
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0047** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:21` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0011820.pli, 85 bytes) at src/GML/R0011820.pli:440
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0048** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:22` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019944.pli, 85 bytes) at src/GML/R0019944.pli:59
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0049** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:23` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019963.pli, 85 bytes) at src/GML/R0019963.pli:50
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0050** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:24` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019969.pli, 85 bytes) at src/GML/R0019969.pli:51
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0051** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:25` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019D70.pli, 85 bytes) at src/GML/R0019D70.pli:535
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0052** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:26` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019E04.pli, 85 bytes) at src/GML/R0019E04.pli:4372
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0053** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:27` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019F01.pli, 85 bytes) at src/GML/R0019F01.pli:1076
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0054** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:28` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019F02.pli, 85 bytes) at src/GML/R0019F02.pli:1413
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0055** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:29` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019F03.pli, 85 bytes) at src/GML/R0019F03.pli:1041
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0056** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:30` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019F05.pli, 85 bytes) at src/GML/R0019F05.pli:1433
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0057** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:31` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019H01.pli, 85 bytes) at src/GML/R0019H01.pli:1063
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0058** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:32` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R0019H60.pli, 85 bytes) at src/GML/R0019H60.pli:1021
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0059** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:33` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001I201.pli, 85 bytes) at src/GML/R001I201.pli:2593
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0060** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:34` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001I301.pli, 85 bytes) at src/GML/R001I301.pli:2086
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0061** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:35` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001I501.pli, 85 bytes) at src/GML/R001I501.pli:1938
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0062** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:36` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001I701.pli, 85 bytes) at src/GML/R001I701.pli:661
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0063** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:37` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001I903.pli, 85 bytes) at src/GML/R001I903.pli:3860
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0064** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:38` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001NO10.pli, 85 bytes) at src/GML/R001NO10.pli:1771
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0065** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:39` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001O301.pli, 85 bytes) at src/GML/R001O301.pli:2003
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0066** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:40` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001TK44.pli, 85 bytes) at src/GML/R001TK44.pli:38
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0067** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019921Controller.java:41` (`SrcGmlR0019921Controller#link`): callers also pass FEIL_STRUC (src/GML/R001TK46.pli, 85 bytes) at src/GML/R001TK46.pli:38
-  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:660`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:520`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011306.pli:558`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001I301.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001I301_port_ticket.md`](ai_agent_jobs/src__GML__R001I301_port_ticket.md)
 
 - [ ] **WL-0068** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001i301Controller.java:20` (`SrcGmlR001i301Controller#link`): callers also pass INTERN_KOM_OMR (src/GML/R001O301.pli, 26 bytes) at src/GML/R001O301.pli:658
-  - fact: `src/GML/R001I101.pli:311`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001O301.pli:658`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001I101.pli:311`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001O301.pli:658`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0019906.pli`** -- porting ticket [`ai_agent_jobs/src__R0019906_port_ticket.md`](ai_agent_jobs/src__R0019906_port_ticket.md)
 
 - [ ] **WL-0069** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:20` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011303.pli, 16 bytes) at src/R0011303.pli:78, src/R0011303.pli:226, src/R0011303.pli:359, src/R0011303.pli:461, src/R0011303.pli:576
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0070** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:21` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010803.pli, 16 bytes) at src/R0010803.pli:108, src/R0010803.pli:314, src/R0010803.pli:1007, src/R0010803.pli:1044
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0071** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:22` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001N803.pli, 16 bytes) at src/R001N803.pli:118, src/R001N803.pli:261, src/R001N803.pli:909, src/R001N803.pli:946
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0072** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:23` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001U803.pli, 16 bytes) at src/R001U803.pli:113, src/R001U803.pli:316, src/R001U803.pli:755, src/R001U803.pli:792
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0073** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:24` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001I101.pli, 16 bytes) at src/R001I101.pli:490, src/R001I101.pli:621, src/R001I101.pli:754
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0074** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:25` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010503.pli, 16 bytes) at src/R0010503.pli:136, src/R0010503.pli:296
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0075** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:26` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010603.pli, 16 bytes) at src/R0010603.pli:236, src/R0010603.pli:585
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0076** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:27` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011103.pli, 16 bytes) at src/R0011103.pli:106, src/R0011103.pli:201
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0077** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:28` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011203.pli, 16 bytes) at src/R0011203.pli:90, src/R0011203.pli:172
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0078** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:29` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011403.pli, 16 bytes) at src/R0011403.pli:150, src/R0011403.pli:326
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0079** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:30` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011603.pli, 16 bytes) at src/R0011603.pli:106, src/R0011603.pli:179
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0080** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:31` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011703.pli, 16 bytes) at src/R0011703.pli:68, src/R0011703.pli:136
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0081** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:32` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011903.pli, 16 bytes) at src/R0011903.pli:179, src/R0011903.pli:347
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0082** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:33` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001IA03.pli, 16 bytes) at src/R001IA03.pli:79, src/R001IA03.pli:97
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0083** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:34` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001N503.pli, 16 bytes) at src/R001N503.pli:128, src/R001N503.pli:438
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0084** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:35` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001N603.pli, 16 bytes) at src/R001N603.pli:221, src/R001N603.pli:586
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0085** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:36` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001NB03.pli, 16 bytes) at src/R001NB03.pli:96, src/R001NB03.pli:222
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0086** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:37` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001NC03.pli, 16 bytes) at src/R001NC03.pli:87, src/R001NC03.pli:195
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0087** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:38` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001U603.pli, 16 bytes) at src/R001U603.pli:263, src/R001U603.pli:926
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0088** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:39` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001UC03.pli, 16 bytes) at src/R001UC03.pli:81, src/R001UC03.pli:222
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0089** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:40` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001UE03.pli, 16 bytes) at src/R001UE03.pli:130, src/R001UE03.pli:404
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0090** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:41` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001UJ03.pli, 16 bytes) at src/R001UJ03.pli:130, src/R001UJ03.pli:352
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0091** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:42` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010410.pli, 16 bytes) at src/R0010410.pli:5092
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0092** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:43` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010430.pli, 16 bytes) at src/R0010430.pli:1434
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0093** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:44` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010450.pli, 16 bytes) at src/R0010450.pli:428
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0094** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:45` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010480.pli, 16 bytes) at src/R0010480.pli:643
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0095** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:46` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010504.pli, 16 bytes) at src/R0010504.pli:130
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0096** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:47` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0010604.pli, 16 bytes) at src/R0010604.pli:130
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0097** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:48` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011204.pli, 16 bytes) at src/R0011204.pli:84
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0098** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:49` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011503.pli, 16 bytes) at src/R0011503.pli:70
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0099** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:50` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011803.pli, 16 bytes) at src/R0011803.pli:65
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0100** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:51` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0011833.pli, 16 bytes) at src/R0011833.pli:109
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0101** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:52` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0012101.pli, 16 bytes) at src/R0012101.pli:399
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0102** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:53` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0012301.pli, 16 bytes) at src/R0012301.pli:421
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0103** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:54` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R0019A02.pli, 16 bytes) at src/R0019A02.pli:100
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0104** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:55` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001B001.pli, 16 bytes) at src/R001B001.pli:481
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0105** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:56` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001I402.pli, 16 bytes) at src/R001I402.pli:219
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0106** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:57` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001I801.pli, 16 bytes) at src/R001I801.pli:356
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0107** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:58` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001I903.pli, 16 bytes) at src/R001I903.pli:1335
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0108** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:59` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001N504.pli, 16 bytes) at src/R001N504.pli:117
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0109** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:60` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001N604.pli, 16 bytes) at src/R001N604.pli:131
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0110** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:61` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001N903.pli, 16 bytes) at src/R001N903.pli:109
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0111** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:62` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001NC04.pli, 16 bytes) at src/R001NC04.pli:79
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0112** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:63` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001S001.pli, 16 bytes) at src/R001S001.pli:378
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0113** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:64` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001S003.pli, 16 bytes) at src/R001S003.pli:390
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0114** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019906Controller.java:65` (`SrcR0019906Controller#link`): callers also pass FNR_REG (src/R001UC04.pli, 16 bytes) at src/R001UC04.pli:82
-  - fact: `src/R0010410.pli:5092`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1434`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:428`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5092`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1434`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:428`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0019921.pli`** -- porting ticket [`ai_agent_jobs/src__R0019921_port_ticket.md`](ai_agent_jobs/src__R0019921_port_ticket.md)
 
 - [ ] **WL-0115** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:20` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0010450.pli, 89 bytes) at src/R0010450.pli:715
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0116** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:21` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0011820.pli, 85 bytes) at src/R0011820.pli:438
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0117** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:22` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019944.pli, 85 bytes) at src/R0019944.pli:60
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0118** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:23` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019963.pli, 85 bytes) at src/R0019963.pli:50
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0119** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:24` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019969.pli, 85 bytes) at src/R0019969.pli:51
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0120** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:25` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019971.pli, 85 bytes) at src/R0019971.pli:44
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0121** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:26` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019D70.pli, 85 bytes) at src/R0019D70.pli:533
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0122** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:27` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019E04.pli, 85 bytes) at src/R0019E04.pli:4516
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0123** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:28` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019F01.pli, 85 bytes) at src/R0019F01.pli:1294
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0124** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:29` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019H01.pli, 81 bytes) at src/R0019H01.pli:1304
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0125** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:30` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019H21.pli, 81 bytes) at src/R0019H21.pli:1065
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0126** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:31` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019H31.pli, 85 bytes) at src/R0019H31.pli:1024
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0127** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:32` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019H3A.pli, 85 bytes) at src/R0019H3A.pli:978
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0128** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:33` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019H41.pli, 81 bytes) at src/R0019H41.pli:969
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0129** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:34` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R0019H60.pli, 85 bytes) at src/R0019H60.pli:1021
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0130** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:35` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001HL21.pli, 81 bytes) at src/R001HL21.pli:1023
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0131** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:36` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001I201.pli, 85 bytes) at src/R001I201.pli:2728
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0132** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:37` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001I301.pli, 85 bytes) at src/R001I301.pli:2156
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0133** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:38` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001I501.pli, 85 bytes) at src/R001I501.pli:1942
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0134** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:39` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001I701.pli, 85 bytes) at src/R001I701.pli:699
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0135** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:40` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001I903.pli, 85 bytes) at src/R001I903.pli:3868
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0136** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:41` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001NO10.pli, 85 bytes) at src/R001NO10.pli:1781
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0137** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:42` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001TK44.pli, 85 bytes) at src/R001TK44.pli:38
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0138** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019921Controller.java:43` (`SrcR0019921Controller#link`): callers also pass FEIL_STRUC (src/R001TK46.pli, 85 bytes) at src/R001TK46.pli:38
-  - fact: `src/R0010450.pli:715`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:521`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011306.pli:559`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:715`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:521`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011306.pli:559`, CICS resources (open (8 public / 0 private estates))
 
 <a id="record-variant"></a>
 ## Programs reading another record layout (conflict)
@@ -1333,9 +1333,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010301.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010301_port_ticket.md`](ai_agent_jobs/src__GML__R0010301_port_ticket.md)
 
 - [ ] **WL-0214** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010301Controller.java:18` (`SrcGmlR0010301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019959, S00101, S0010R, S001I1, S001S1, S001S3, S001V1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010410.pli:3288`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010421.pli:60`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010422.pli:88`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3288`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010421.pli:60`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010422.pli:88`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0215** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010301Service.java:21`: RECEIVE MAP S001013 (mapset S001013) at src/GML/R0010301.pli:214: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0216** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010301Service.java:22`: SEND MAP S001013 (mapset S001013) at src/GML/R0010301.pli:256: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0217** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010301Service.java:23`: SEND MAP S001013 (mapset S001013) at src/GML/R0010301.pli:267: no single BMS source defines it (candidates: none in the repository)
@@ -1360,9 +1360,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010401_port_ticket.md`](ai_agent_jobs/src__GML__R0010401_port_ticket.md)
 
 - [ ] **WL-0235** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010401Controller.java:18` (`SrcGmlR0010401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019959, S00101; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:160`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010501.pli:190`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010501.pli:392`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:160`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010501.pli:190`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010501.pli:392`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0236** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010401Service.java:21`: RECEIVE MAP S001014 (mapset S001013) at src/GML/R0010401.pli:137: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0237** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010401Service.java:22`: SEND MAP S001013 (mapset S001013) at src/GML/R0010401.pli:175: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0238** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010401Service.java:23`: SEND MAP S001014 (mapset S001013) at src/GML/R0010401.pli:184: no single BMS source defines it (candidates: none in the repository)
@@ -1413,23 +1413,23 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010411.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010411_port_ticket.md`](ai_agent_jobs/src__GML__R0010411_port_ticket.md)
 
 - [ ] **WL-0279** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010411Controller.java:18` (`SrcGmlR0010411Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010701, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011501, P0011601, P0011701, P0011831, P0011901, P0019906, P0019908, P0019910, P0019912, P0019913, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, P001U601, P001U801, P001UC01, P001UE01, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010410.pli:3611`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010451.pli:166`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010451.pli:279`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3611`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:166`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:279`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010412.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010412_port_ticket.md`](ai_agent_jobs/src__GML__R0010412_port_ticket.md)
 
 - [ ] **WL-0280** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010412Controller.java:18` (`SrcGmlR0010412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010410.pli:3650`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010451.pli:596`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010452.pli:476`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3650`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:596`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:476`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010420.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010420_port_ticket.md`](ai_agent_jobs/src__GML__R0010420_port_ticket.md)
 
 - [ ] **WL-0281** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010420Controller.java:18` (`SrcGmlR0010420Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P0019959, S00101, S001A0; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010301.pli:290`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010421.pli:68`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010422.pli:95`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010301.pli:290`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010421.pli:68`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010422.pli:95`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0282** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010420Service.java:20`: SEND MAP S001A0 (mapset S001A03) at src/GML/R0010420.pli:75: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0283** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010420Service.java:21`: RECEIVE MAP S001A0 (mapset S001A03) at src/GML/R0010420.pli:82: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0284** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010420Service.java:22`: SEND MAP S001A0 (mapset S001A03) at src/GML/R0010420.pli:141: no single BMS source defines it (candidates: none in the repository)
@@ -1447,7 +1447,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010422.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010422_port_ticket.md`](ai_agent_jobs/src__GML__R0010422_port_ticket.md)
 
 - [ ] **WL-0292** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010422Controller.java:18` (`SrcGmlR0010422Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:97`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:97`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0293** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010422Service.java:26`: SEND MAP S001A2 (mapset S001A23) at src/GML/R0010422.pli:66: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0294** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010422Service.java:27`: RECEIVE MAP S001A2 (mapset S001A23) at src/GML/R0010422.pli:74: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0295** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010422Service.java:28`: SEND MAP S001A2 (mapset S001A23) at src/GML/R0010422.pli:183: no single BMS source defines it (candidates: none in the repository)
@@ -1455,7 +1455,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010423.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010423_port_ticket.md`](ai_agent_jobs/src__GML__R0010423_port_ticket.md)
 
 - [ ] **WL-0296** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010423Controller.java:18` (`SrcGmlR0010423Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:100`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:100`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0297** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010423Service.java:26`: SEND MAP S001A3 (mapset S001A33) at src/GML/R0010423.pli:61: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0298** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010423Service.java:27`: RECEIVE MAP S001A3 (mapset S001A33) at src/GML/R0010423.pli:69: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0299** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010423Service.java:28`: SEND MAP S001A3 (mapset S001A33) at src/GML/R0010423.pli:257: no single BMS source defines it (candidates: none in the repository)
@@ -1463,7 +1463,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010424.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010424_port_ticket.md`](ai_agent_jobs/src__GML__R0010424_port_ticket.md)
 
 - [ ] **WL-0300** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010424Controller.java:18` (`SrcGmlR0010424Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A4; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:103`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:103`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0301** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010424Service.java:26`: SEND MAP S001A4 (mapset S001A43) at src/GML/R0010424.pli:60: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0302** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010424Service.java:27`: RECEIVE MAP S001A4 (mapset S001A43) at src/GML/R0010424.pli:68: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0303** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010424Service.java:28`: SEND MAP S001A4 (mapset S001A43) at src/GML/R0010424.pli:258: no single BMS source defines it (candidates: none in the repository)
@@ -1471,7 +1471,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010425.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010425_port_ticket.md`](ai_agent_jobs/src__GML__R0010425_port_ticket.md)
 
 - [ ] **WL-0304** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010425Controller.java:18` (`SrcGmlR0010425Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A5; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:106`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:106`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0305** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010425Service.java:26`: SEND MAP S001A5 (mapset S001A53) at src/GML/R0010425.pli:63: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0306** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010425Service.java:27`: RECEIVE MAP S001A5 (mapset S001A53) at src/GML/R0010425.pli:71: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0307** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010425Service.java:28`: SEND MAP S001A5 (mapset S001A53) at src/GML/R0010425.pli:270: no single BMS source defines it (candidates: none in the repository)
@@ -1479,7 +1479,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010426.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010426_port_ticket.md`](ai_agent_jobs/src__GML__R0010426_port_ticket.md)
 
 - [ ] **WL-0308** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010426Controller.java:18` (`SrcGmlR0010426Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A6; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:127`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:127`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0309** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010426Service.java:20`: SEND MAP S001A6 (mapset S001A63) at src/GML/R0010426.pli:57: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0310** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010426Service.java:21`: RECEIVE MAP S001A6 (mapset S001A63) at src/GML/R0010426.pli:65: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0311** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010426Service.java:22`: SEND MAP S001A6 (mapset S001A63) at src/GML/R0010426.pli:149: no single BMS source defines it (candidates: none in the repository)
@@ -1487,7 +1487,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010427.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010427_port_ticket.md`](ai_agent_jobs/src__GML__R0010427_port_ticket.md)
 
 - [ ] **WL-0312** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010427Controller.java:18` (`SrcGmlR0010427Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A0, S001A7; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:149`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:149`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0313** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010427Service.java:25`: SEND MAP S001A7 (mapset S001A73) at src/GML/R0010427.pli:77: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0314** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010427Service.java:26`: SEND MAP S001A7 (mapset S001A73) at src/GML/R0010427.pli:96: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0315** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010427Service.java:27`: SEND MAP S001A0 (mapset S001A03) at src/GML/R0010427.pli:101: no single BMS source defines it (candidates: none in the repository)
@@ -1495,7 +1495,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010430.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010430_port_ticket.md`](ai_agent_jobs/src__GML__R0010430_port_ticket.md)
 
 - [ ] **WL-0316** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010430Controller.java:18` (`SrcGmlR0010430Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, S001A4; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010420.pli:152`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010420.pli:152`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0317** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010430Service.java:31`: SEND MAP S001A43 (mapset S001A43) at src/GML/R0010430.pli:1082: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0318** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010430Service.java:32`: RECEIVE MAP S001A43 (mapset S001A43) at src/GML/R0010430.pli:1097: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0319** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010430Service.java:33`: SEND MAP S001A43 (mapset S001A43) at src/GML/R0010430.pli:1252: no single BMS source defines it (candidates: none in the repository)
@@ -1524,19 +1524,19 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010460.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010460_port_ticket.md`](ai_agent_jobs/src__GML__R0010460_port_ticket.md)
 
 - [ ] **WL-0335** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010460Controller.java:18` (`SrcGmlR0010460Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013001.pli:644`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:644`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010470.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010470_port_ticket.md`](ai_agent_jobs/src__GML__R0010470_port_ticket.md)
 
 - [ ] **WL-0336** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010470Controller.java:18` (`SrcGmlR0010470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010480.pli:3742`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010480.pli:3840`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:657`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010480.pli:3742`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010480.pli:3840`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:657`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010480.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010480_port_ticket.md`](ai_agent_jobs/src__GML__R0010480_port_ticket.md)
 
 - [ ] **WL-0337** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010480Controller.java:18` (`SrcGmlR0010480Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P0019959, S00101, S001V1, S001V2, S001V3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:244`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:244`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0338** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010480Service.java:22`: RECEIVE MAP S001481 (mapset S001V13) at src/GML/R0010480.pli:322: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0339** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010480Service.java:23`: SEND MAP S001481 (mapset S001V13) at src/GML/R0010480.pli:441: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0340** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010480Service.java:24`: SEND MAP S001482 (mapset S001V23) at src/GML/R0010480.pli:600: no single BMS source defines it (candidates: none in the repository)
@@ -1586,141 +1586,141 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010490.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010490_port_ticket.md`](ai_agent_jobs/src__GML__R0010490_port_ticket.md)
 
 - [ ] **WL-0383** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010490Controller.java:18` (`SrcGmlR0010490Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010701, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011601, P0011701, P0011831, P0011901, P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019911, P0019912, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, P001U601, P001U801, P001UC01, P001UE01, P001UJ01, S00101; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010450.pli:524`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010450.pli:609`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010501.pli:481`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:524`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010450.pli:609`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010501.pli:481`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0384** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010490Service.java:20`: SEND MAP S001014 (mapset S001013) at src/GML/R0010490.pli:1812: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0385** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010490Service.java:21`: SEND MAP S001014 (mapset S001013) at src/GML/R0010490.pli:1825: no single BMS source defines it (candidates: none in the repository)
 
 **`src/GML/R00104A1.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104A1_port_ticket.md`](ai_agent_jobs/src__GML__R00104A1_port_ticket.md)
 
 - [ ] **WL-0386** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104a1Controller.java:18` (`SrcGmlR00104a1Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N501, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001B412.pli:170`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001B412.pli:170`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104AF.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104AF_port_ticket.md`](ai_agent_jobs/src__GML__R00104AF_port_ticket.md)
 
 - [ ] **WL-0387** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104afController.java:18` (`SrcGmlR00104afController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011901, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:178`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:178`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104AP.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104AP_port_ticket.md`](ai_agent_jobs/src__GML__R00104AP_port_ticket.md)
 
 - [ ] **WL-0388** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104apController.java:18` (`SrcGmlR00104apController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:170`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:170`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104B6.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104B6_port_ticket.md`](ai_agent_jobs/src__GML__R00104B6_port_ticket.md)
 
 - [ ] **WL-0389** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104b6Controller.java:18` (`SrcGmlR00104b6Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001NB01, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001B412.pli:212`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001B412.pli:212`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104BP.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104BP_port_ticket.md`](ai_agent_jobs/src__GML__R00104BP_port_ticket.md)
 
 - [ ] **WL-0390** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104bpController.java:18` (`SrcGmlR00104bpController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:249`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:249`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104E1.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104E1_port_ticket.md`](ai_agent_jobs/src__GML__R00104E1_port_ticket.md)
 
 - [ ] **WL-0391** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104e1Controller.java:18` (`SrcGmlR00104e1Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:264`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:264`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104E2.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104E2_port_ticket.md`](ai_agent_jobs/src__GML__R00104E2_port_ticket.md)
 
 - [ ] **WL-0392** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104e2Controller.java:18` (`SrcGmlR00104e2Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011501, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:271`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:271`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104E3.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104E3_port_ticket.md`](ai_agent_jobs/src__GML__R00104E3_port_ticket.md)
 
 - [ ] **WL-0393** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104e3Controller.java:18` (`SrcGmlR00104e3Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N801, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001B412.pli:191`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001B412.pli:191`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104E4.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104E4_port_ticket.md`](ai_agent_jobs/src__GML__R00104E4_port_ticket.md)
 
 - [ ] **WL-0394** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104e4Controller.java:18` (`SrcGmlR00104e4Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N901, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001B412.pli:204`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001B412.pli:204`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104EE.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104EE_port_ticket.md`](ai_agent_jobs/src__GML__R00104EE_port_ticket.md)
 
 - [ ] **WL-0395** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104eeController.java:18` (`SrcGmlR00104eeController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001U801, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001C412.pli:175`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001C412.pli:175`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104EF.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104EF_port_ticket.md`](ai_agent_jobs/src__GML__R00104EF_port_ticket.md)
 
 - [ ] **WL-0396** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104efController.java:18` (`SrcGmlR00104efController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010901, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:229`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:229`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104EN.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104EN_port_ticket.md`](ai_agent_jobs/src__GML__R00104EN_port_ticket.md)
 
 - [ ] **WL-0397** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104enController.java:18` (`SrcGmlR00104enController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001UE01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001C412.pli:202`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001C412.pli:202`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104EP.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104EP_port_ticket.md`](ai_agent_jobs/src__GML__R00104EP_port_ticket.md)
 
 - [ ] **WL-0398** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104epController.java:18` (`SrcGmlR00104epController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:214`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:214`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104F7.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104F7_port_ticket.md`](ai_agent_jobs/src__GML__R00104F7_port_ticket.md)
 
 - [ ] **WL-0399** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104f7Controller.java:18` (`SrcGmlR00104f7Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001NC01, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001B412.pli:219`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001B412.pli:219`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104FB.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104FB_port_ticket.md`](ai_agent_jobs/src__GML__R00104FB_port_ticket.md)
 
 - [ ] **WL-0400** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104fbController.java:18` (`SrcGmlR00104fbController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:236`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:236`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104FO.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104FO_port_ticket.md`](ai_agent_jobs/src__GML__R00104FO_port_ticket.md)
 
 - [ ] **WL-0401** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104foController.java:18` (`SrcGmlR00104foController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001UC01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001C412.pli:194`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001C412.pli:194`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104FT.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104FT_port_ticket.md`](ai_agent_jobs/src__GML__R00104FT_port_ticket.md)
 
 - [ ] **WL-0402** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104ftController.java:18` (`SrcGmlR00104ftController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011201, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:256`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:256`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104KF.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104KF_port_ticket.md`](ai_agent_jobs/src__GML__R00104KF_port_ticket.md)
 
 - [ ] **WL-0403** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104kfController.java:18` (`SrcGmlR00104kfController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001UJ01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001C412.pli:148`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001C412.pli:148`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104O1.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104O1_port_ticket.md`](ai_agent_jobs/src__GML__R00104O1_port_ticket.md)
 
 - [ ] **WL-0404** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104o1Controller.java:18` (`SrcGmlR00104o1Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011601, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:278`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:278`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104O2.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104O2_port_ticket.md`](ai_agent_jobs/src__GML__R00104O2_port_ticket.md)
 
 - [ ] **WL-0405** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104o2Controller.java:18` (`SrcGmlR00104o2Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:286`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:286`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104U2.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104U2_port_ticket.md`](ai_agent_jobs/src__GML__R00104U2_port_ticket.md)
 
 - [ ] **WL-0406** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104u2Controller.java:18` (`SrcGmlR00104u2Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N601, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001B412.pli:177`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001B412.pli:177`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104U3.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104U3_port_ticket.md`](ai_agent_jobs/src__GML__R00104U3_port_ticket.md)
 
 - [ ] **WL-0407** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104u3Controller.java:18` (`SrcGmlR00104u3Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001U601, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001C412.pli:156`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001C412.pli:156`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104UF.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104UF_port_ticket.md`](ai_agent_jobs/src__GML__R00104UF_port_ticket.md)
 
 - [ ] **WL-0408** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104ufController.java:18` (`SrcGmlR00104ufController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011831, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:186`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:186`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104UP.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104UP_port_ticket.md`](ai_agent_jobs/src__GML__R00104UP_port_ticket.md)
 
 - [ ] **WL-0409** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104upController.java:18` (`SrcGmlR00104upController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:194`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:194`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00104US.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R00104US_port_ticket.md`](ai_agent_jobs/src__GML__R00104US_port_ticket.md)
 
 - [ ] **WL-0410** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR00104usController.java:18` (`SrcGmlR00104usController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010701, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001A412.pli:207`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001A412.pli:207`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010501_port_ticket.md`](ai_agent_jobs/src__GML__R0010501_port_ticket.md)
 
 - [ ] **WL-0411** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010501Controller.java:18` (`SrcGmlR0010501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0019906, P0019908, P0019910, P0019912, S00105; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:44`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:44`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0412** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010501Service.java:25`: SEND MAP S001051 (mapset S001053) at src/GML/R0010501.pli:163: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0413** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010501Service.java:26`: RECEIVE MAP S001051 (mapset S001053) at src/GML/R0010501.pli:174: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0414** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010501Service.java:27`: SEND MAP S001051 (mapset S001053) at src/GML/R0010501.pli:356: no single BMS source defines it (candidates: none in the repository)
@@ -1737,12 +1737,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010520.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010520_port_ticket.md`](ai_agent_jobs/src__GML__R0010520_port_ticket.md)
 
 - [ ] **WL-0424** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010520Controller.java:18` (`SrcGmlR0010520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:75`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:75`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010601_port_ticket.md`](ai_agent_jobs/src__GML__R0010601_port_ticket.md)
 
 - [ ] **WL-0425** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010601Controller.java:18` (`SrcGmlR0010601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0019906, P0019908, P0019910, P0019912, S00106, S00120; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:54`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:54`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0426** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010601Service.java:25`: SEND MAP S001061 (mapset S001063) at src/GML/R0010601.pli:170: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0427** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010601Service.java:26`: RECEIVE MAP S001061 (mapset S001063) at src/GML/R0010601.pli:181: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0428** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010601Service.java:27`: RECEIVE MAP S001201 (mapset S001203) at src/GML/R0010601.pli:184: no single BMS source defines it (candidates: none in the repository)
@@ -1769,13 +1769,13 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010620.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010620_port_ticket.md`](ai_agent_jobs/src__GML__R0010620_port_ticket.md)
 
 - [ ] **WL-0448** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010620Controller.java:18` (`SrcGmlR0010620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0019906, P0019908, P0019910, P0019912, P0019913, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:105`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:105`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010701.pli`** -- porting ticket [`ai_agent_jobs/R0010701_port_ticket.md`](ai_agent_jobs/R0010701_port_ticket.md)
 
 - [ ] **WL-0449** `src/main/java/com/gitgalaxy/modernized/controller/R0010701Controller.java:18` (`R0010701Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010701, P0019906, P0019908, P0019910, P0019912, S00107; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:60`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013301.pli:50`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:60`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013301.pli:50`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0450** `src/main/java/com/gitgalaxy/modernized/service/R0010701Service.java:25`: SEND MAP S001071 (mapset S001073) at src/GML/R0010701.pli:130: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0451** `src/main/java/com/gitgalaxy/modernized/service/R0010701Service.java:26`: RECEIVE MAP S001071 (mapset S001073) at src/GML/R0010701.pli:139: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0452** `src/main/java/com/gitgalaxy/modernized/service/R0010701Service.java:27`: SEND MAP S001071 (mapset S001073) at src/GML/R0010701.pli:191: no single BMS source defines it (candidates: none in the repository)
@@ -1792,7 +1792,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010801.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010801_port_ticket.md`](ai_agent_jobs/src__GML__R0010801_port_ticket.md)
 
 - [ ] **WL-0462** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010801Controller.java:18` (`SrcGmlR0010801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0019903, P0019906, P0019908, P0019910, P0019912, S00108, S00120; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:62`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:62`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0463** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010801Service.java:25`: SEND MAP S001081 (mapset S001083) at src/GML/R0010801.pli:89: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0464** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010801Service.java:26`: RECEIVE MAP S001081 (mapset S001083) at src/GML/R0010801.pli:101: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0465** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010801Service.java:27`: RECEIVE MAP S001201 (mapset S001203) at src/GML/R0010801.pli:104: no single BMS source defines it (candidates: none in the repository)
@@ -1819,13 +1819,13 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010820.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010820_port_ticket.md`](ai_agent_jobs/src__GML__R0010820_port_ticket.md)
 
 - [ ] **WL-0485** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0010820Controller.java:18` (`SrcGmlR0010820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:122`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:122`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010901.pli`** -- porting ticket [`ai_agent_jobs/R0010901_port_ticket.md`](ai_agent_jobs/R0010901_port_ticket.md)
 
 - [ ] **WL-0486** `src/main/java/com/gitgalaxy/modernized/controller/R0010901Controller.java:18` (`R0010901Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010901, P0019906, P0019908, P0019910, P0019912, S00109; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:68`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013301.pli:58`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:68`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013301.pli:58`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0487** `src/main/java/com/gitgalaxy/modernized/service/R0010901Service.java:25`: SEND MAP S001091 (mapset S001093) at src/GML/R0010901.pli:63: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0488** `src/main/java/com/gitgalaxy/modernized/service/R0010901Service.java:26`: RECEIVE MAP S001091 (mapset S001093) at src/GML/R0010901.pli:72: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0489** `src/main/java/com/gitgalaxy/modernized/service/R0010901Service.java:27`: SEND MAP S001091 (mapset S001093) at src/GML/R0010901.pli:161: no single BMS source defines it (candidates: none in the repository)
@@ -1842,13 +1842,13 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0010920.pli`** -- porting ticket [`ai_agent_jobs/R0010920_port_ticket.md`](ai_agent_jobs/R0010920_port_ticket.md)
 
 - [ ] **WL-0499** `src/main/java/com/gitgalaxy/modernized/controller/R0010920Controller.java:18` (`R0010920Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010901, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:130`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013520.pli:121`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:130`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013520.pli:121`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011001.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011001_port_ticket.md`](ai_agent_jobs/src__GML__R0011001_port_ticket.md)
 
 - [ ] **WL-0500** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011001Controller.java:18` (`SrcGmlR0011001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0019906, P0019908, P0019910, P0019912, S00110, S00120; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:72`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:72`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0501** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011001Service.java:25`: SEND MAP S001101 (mapset S001103) at src/GML/R0011001.pli:87: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0502** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011001Service.java:26`: RECEIVE MAP S001101 (mapset S001103) at src/GML/R0011001.pli:99: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0503** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011001Service.java:27`: RECEIVE MAP S001201 (mapset S001203) at src/GML/R0011001.pli:102: no single BMS source defines it (candidates: none in the repository)
@@ -1880,12 +1880,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011020.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011020_port_ticket.md`](ai_agent_jobs/src__GML__R0011020_port_ticket.md)
 
 - [ ] **WL-0528** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011020Controller.java:18` (`SrcGmlR0011020Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:138`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:138`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011101.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011101_port_ticket.md`](ai_agent_jobs/src__GML__R0011101_port_ticket.md)
 
 - [ ] **WL-0529** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011101Controller.java:18` (`SrcGmlR0011101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, S00111; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:74`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:74`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0530** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011101Service.java:25`: SEND MAP S001111 (mapset S001113) at src/GML/R0011101.pli:65: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0531** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011101Service.java:26`: RECEIVE MAP S001111 (mapset S001113) at src/GML/R0011101.pli:76: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0532** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011101Service.java:27`: SEND MAP S001111 (mapset S001113) at src/GML/R0011101.pli:129: no single BMS source defines it (candidates: none in the repository)
@@ -1903,12 +1903,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011120.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011120_port_ticket.md`](ai_agent_jobs/src__GML__R0011120_port_ticket.md)
 
 - [ ] **WL-0543** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011120Controller.java:18` (`SrcGmlR0011120Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:145`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:145`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011201.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011201_port_ticket.md`](ai_agent_jobs/src__GML__R0011201_port_ticket.md)
 
 - [ ] **WL-0544** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011201Controller.java:18` (`SrcGmlR0011201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011201, P0019906, P0019908, P0019910, P0019912, S00112; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:78`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:78`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0545** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011201Service.java:25`: SEND MAP S001121 (mapset S001123) at src/GML/R0011201.pli:77: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0546** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011201Service.java:26`: RECEIVE MAP S001121 (mapset S001123) at src/GML/R0011201.pli:88: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0547** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011201Service.java:27`: SEND MAP S001121 (mapset S001123) at src/GML/R0011201.pli:176: no single BMS source defines it (candidates: none in the repository)
@@ -1925,12 +1925,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011220.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011220_port_ticket.md`](ai_agent_jobs/src__GML__R0011220_port_ticket.md)
 
 - [ ] **WL-0557** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011220Controller.java:18` (`SrcGmlR0011220Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011201, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:159`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:159`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011301.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011301_port_ticket.md`](ai_agent_jobs/src__GML__R0011301_port_ticket.md)
 
 - [ ] **WL-0558** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011301Controller.java:18` (`SrcGmlR0011301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011301, P0019903, P0019906, P0019908, P0019910, P0019912, S00113; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:86`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:86`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0559** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011301Service.java:25`: RECEIVE MAP S001132 (mapset S001133) at src/GML/R0011301.pli:133: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0560** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011301Service.java:26`: RECEIVE MAP S001133 (mapset S001133) at src/GML/R0011301.pli:152: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0561** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011301Service.java:27`: RECEIVE MAP S001134 (mapset S001133) at src/GML/R0011301.pli:171: no single BMS source defines it (candidates: none in the repository)
@@ -1957,7 +1957,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011401_port_ticket.md`](ai_agent_jobs/src__GML__R0011401_port_ticket.md)
 
 - [ ] **WL-0578** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011401Controller.java:18` (`SrcGmlR0011401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0019906, P0019908, P0019910, P0019912, S00114; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:88`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:88`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0579** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011401Service.java:25`: SEND MAP S001141 (mapset S001143) at src/GML/R0011401.pli:68: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0580** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011401Service.java:26`: RECEIVE MAP S001141 (mapset S001143) at src/GML/R0011401.pli:78: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0581** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011401Service.java:27`: SEND MAP S001141 (mapset S001143) at src/GML/R0011401.pli:160: no single BMS source defines it (candidates: none in the repository)
@@ -1974,12 +1974,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011420.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011420_port_ticket.md`](ai_agent_jobs/src__GML__R0011420_port_ticket.md)
 
 - [ ] **WL-0591** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011420Controller.java:18` (`SrcGmlR0011420Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:180`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:180`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011501_port_ticket.md`](ai_agent_jobs/src__GML__R0011501_port_ticket.md)
 
 - [ ] **WL-0592** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011501Controller.java:18` (`SrcGmlR0011501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011501, P0019906, P0019908, P0019910, P0019912, S00115; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:92`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:92`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0593** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011501Service.java:25`: SEND MAP S001151 (mapset S001153) at src/GML/R0011501.pli:66: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0594** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011501Service.java:26`: RECEIVE MAP S001151 (mapset S001153) at src/GML/R0011501.pli:75: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0595** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011501Service.java:27`: SEND MAP S001151 (mapset S001153) at src/GML/R0011501.pli:139: no single BMS source defines it (candidates: none in the repository)
@@ -1996,13 +1996,13 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011520.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011520_port_ticket.md`](ai_agent_jobs/src__GML__R0011520_port_ticket.md)
 
 - [ ] **WL-0605** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011520Controller.java:18` (`SrcGmlR0011520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011301, P0011501, P0012002, P0012003, P0019906, P0019908, P0019912, P0019927, P0019929, P0019940; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:157`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001NO10.pli:867`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:157`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001NO10.pli:867`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011601_port_ticket.md`](ai_agent_jobs/src__GML__R0011601_port_ticket.md)
 
 - [ ] **WL-0606** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011601Controller.java:18` (`SrcGmlR0011601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011601, P0019906, P0019908, P0019910, P0019912, S00116; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:94`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:94`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0607** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011601Service.java:25`: RECEIVE MAP S001161 (mapset S001163) at src/GML/R0011601.pli:74: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0608** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011601Service.java:26`: SEND MAP S001161 (mapset S001163) at src/GML/R0011601.pli:128: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0609** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011601Service.java:27`: SEND MAP S001161 (mapset S001163) at src/GML/R0011601.pli:130: no single BMS source defines it (candidates: none in the repository)
@@ -2018,12 +2018,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011620.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011620_port_ticket.md`](ai_agent_jobs/src__GML__R0011620_port_ticket.md)
 
 - [ ] **WL-0618** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011620Controller.java:18` (`SrcGmlR0011620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011601, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:190`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:190`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011701.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011701_port_ticket.md`](ai_agent_jobs/src__GML__R0011701_port_ticket.md)
 
 - [ ] **WL-0619** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011701Controller.java:18` (`SrcGmlR0011701Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0019906, P0019908, P0019910, P0019912, S00117; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:96`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:96`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0620** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011701Service.java:25`: SEND MAP S001171 (mapset S001173) at src/GML/R0011701.pli:61: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0621** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011701Service.java:26`: RECEIVE MAP S001171 (mapset S001173) at src/GML/R0011701.pli:73: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0622** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011701Service.java:27`: SEND MAP S001171 (mapset S001173) at src/GML/R0011701.pli:128: no single BMS source defines it (candidates: none in the repository)
@@ -2040,7 +2040,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011720.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011720_port_ticket.md`](ai_agent_jobs/src__GML__R0011720_port_ticket.md)
 
 - [ ] **WL-0632** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011720Controller.java:18` (`SrcGmlR0011720Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:196`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:196`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011801.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011801_port_ticket.md`](ai_agent_jobs/src__GML__R0011801_port_ticket.md)
 
@@ -2055,14 +2055,14 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011820.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011820_port_ticket.md`](ai_agent_jobs/src__GML__R0011820_port_ticket.md)
 
 - [ ] **WL-0640** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011820Controller.java:18` (`SrcGmlR0011820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011801, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:177`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0012002.pli:132`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001NO10.pli:916`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:177`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0012002.pli:132`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001NO10.pli:916`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011831.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011831_port_ticket.md`](ai_agent_jobs/src__GML__R0011831_port_ticket.md)
 
 - [ ] **WL-0641** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011831Controller.java:18` (`SrcGmlR0011831Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011831, P0019906, P0019908, P0019910, P0019912, S00183; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:52`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:52`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0642** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011831Service.java:24`: SEND MAP S001831 (mapset S001833) at src/GML/R0011831.pli:125: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0643** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011831Service.java:25`: RECEIVE MAP S001831 (mapset S001833) at src/GML/R0011831.pli:135: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0644** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011831Service.java:26`: SEND MAP S001831 (mapset S001833) at src/GML/R0011831.pli:208: no single BMS source defines it (candidates: none in the repository)
@@ -2075,12 +2075,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011840.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011840_port_ticket.md`](ai_agent_jobs/src__GML__R0011840_port_ticket.md)
 
 - [ ] **WL-0650** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011840Controller.java:18` (`SrcGmlR0011840Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011831, P0019906, P0019908, P0019910, P0019912, P0019913, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:128`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:128`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0011901.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011901_port_ticket.md`](ai_agent_jobs/src__GML__R0011901_port_ticket.md)
 
 - [ ] **WL-0651** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011901Controller.java:18` (`SrcGmlR0011901Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011901, P0019906, P0019908, P0019910, P0019912, S00119; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:48`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:48`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0652** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011901Service.java:25`: SEND MAP S001191 (mapset S001193) at src/GML/R0011901.pli:151: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0653** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011901Service.java:26`: RECEIVE MAP S001191 (mapset S001193) at src/GML/R0011901.pli:161: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0654** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0011901Service.java:27`: SEND MAP S001191 (mapset S001193) at src/GML/R0011901.pli:284: no single BMS source defines it (candidates: none in the repository)
@@ -2097,31 +2097,31 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0011920.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0011920_port_ticket.md`](ai_agent_jobs/src__GML__R0011920_port_ticket.md)
 
 - [ ] **WL-0664** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0011920Controller.java:18` (`SrcGmlR0011920Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011901, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:89`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:89`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0012001.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0012001_port_ticket.md`](ai_agent_jobs/src__GML__R0012001_port_ticket.md)
 
 - [ ] **WL-0665** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0012001Controller.java:18` (`SrcGmlR0012001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019906, P0019908, P0019910, P0019912, P0019924, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010401.pli:281`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010480.pli:3816`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010401.pli:281`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010480.pli:3816`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0012002.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0012002_port_ticket.md`](ai_agent_jobs/src__GML__R0012002_port_ticket.md)
 
 - [ ] **WL-0666** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0012002Controller.java:18` (`SrcGmlR0012002Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019906, P0019908, P0019910, P0019912, P0019924, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0011801.pli:363`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0011801.pli:363`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0012201.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0012201_port_ticket.md`](ai_agent_jobs/src__GML__R0012201_port_ticket.md)
 
 - [ ] **WL-0667** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0012201Controller.java:18` (`SrcGmlR0012201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0011001, P0011101, P0011601, P0019906, P0019908, P0019910, P0019912, P001N801, P001NB01, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:165`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001NO10.pli:873`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:165`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001NO10.pli:873`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0013001.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0013001_port_ticket.md`](ai_agent_jobs/src__GML__R0013001_port_ticket.md)
 
 - [ ] **WL-0668** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0013001Controller.java:18` (`SrcGmlR0013001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, S00101; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:207`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0012201.pli:284`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0012201.pli:319`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:207`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0012201.pli:284`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0012201.pli:319`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0669** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0013001Service.java:21`: SEND MAP S001014 (mapset S001013) at src/GML/R0013001.pli:758: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0670** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0013001Service.java:22`: SEND MAP S001014 (mapset S001013) at src/GML/R0013001.pli:768: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0671** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0013001Service.java:23`: SEND MAP S001014 (mapset S001013) at src/GML/R0013001.pli:968: no single BMS source defines it (candidates: none in the repository)
@@ -2131,123 +2131,123 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0013101.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0013101_port_ticket.md`](ai_agent_jobs/src__GML__R0013101_port_ticket.md)
 
 - [ ] **WL-0674** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0013101Controller.java:18` (`SrcGmlR0013101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0011901, P0012002, P0012003, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P001N501, P001N601, P001U601, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010451.pli:127`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010451.pli:239`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011720.pli:538`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:127`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:239`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011720.pli:538`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0013110.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0013110_port_ticket.md`](ai_agent_jobs/src__GML__R0013110_port_ticket.md)
 
 - [ ] **WL-0675** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0013110Controller.java:18` (`SrcGmlR0013110Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921, P0019928, P0019930; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010410.pli:3748`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010410.pli:3771`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010430.pli:1369`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3748`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3771`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010430.pli:1369`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0013301.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0013301_port_ticket.md`](ai_agent_jobs/src__GML__R0013301_port_ticket.md)
 
 - [ ] **WL-0676** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0013301Controller.java:18` (`SrcGmlR0013301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010480.pli:3783`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011520.pli:650`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:252`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010480.pli:3783`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011520.pli:650`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:252`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0013501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0013501_port_ticket.md`](ai_agent_jobs/src__GML__R0013501_port_ticket.md)
 
 - [ ] **WL-0677** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0013501Controller.java:18` (`SrcGmlR0013501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013001.pli:304`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:304`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0013520.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0013520_port_ticket.md`](ai_agent_jobs/src__GML__R0013520_port_ticket.md)
 
 - [ ] **WL-0678** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0013520Controller.java:18` (`SrcGmlR0013520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0011001, P0011101, P0011201, P0011401, P0011701, P0011901, P0019906, P0019908, P0019910, P0019912, P0019921, P001N501, P001N601, P001NB01, P001NC01, P001U601, P001UC01, P001UE01, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013501.pli:67`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013601.pli:61`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013501.pli:67`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013601.pli:61`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0013601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0013601_port_ticket.md`](ai_agent_jobs/src__GML__R0013601_port_ticket.md)
 
 - [ ] **WL-0679** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0013601Controller.java:18` (`SrcGmlR0013601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019902, P0019908, P0019910, P0019911, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013001.pli:311`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:311`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014001.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014001_port_ticket.md`](ai_agent_jobs/src__GML__R0014001_port_ticket.md)
 
 - [ ] **WL-0680** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014001Controller.java:18` (`SrcGmlR0014001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0011820.pli:357`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:346`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:1035`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0011820.pli:357`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:346`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:1035`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014101.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014101_port_ticket.md`](ai_agent_jobs/src__GML__R0014101_port_ticket.md)
 
 - [ ] **WL-0681** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014101Controller.java:18` (`SrcGmlR0014101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010801, P0011401, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001N501, P001N801, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:229`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:229`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014141.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014141_port_ticket.md`](ai_agent_jobs/src__GML__R0014141_port_ticket.md)
 
 - [ ] **WL-0682** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014141Controller.java:18` (`SrcGmlR0014141Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014131.pli:182`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014131.pli:385`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014231.pli:88`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014131.pli:182`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014131.pli:385`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014231.pli:88`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014201.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014201_port_ticket.md`](ai_agent_jobs/src__GML__R0014201_port_ticket.md)
 
 - [ ] **WL-0683** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014201Controller.java:18` (`SrcGmlR0014201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0011401, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P001N501; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:238`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:275`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:402`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:238`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:275`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:402`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014251.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014251_port_ticket.md`](ai_agent_jobs/src__GML__R0014251_port_ticket.md)
 
 - [ ] **WL-0684** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014251Controller.java:18` (`SrcGmlR0014251Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0011901, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:285`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:412`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:438`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:285`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:412`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:438`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014301.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014301_port_ticket.md`](ai_agent_jobs/src__GML__R0014301_port_ticket.md)
 
 - [ ] **WL-0685** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014301Controller.java:18` (`SrcGmlR0014301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001N801, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:312`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:312`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014370.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014370_port_ticket.md`](ai_agent_jobs/src__GML__R0014370_port_ticket.md)
 
 - [ ] **WL-0686** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014370Controller.java:18` (`SrcGmlR0014370Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019939, P0019966; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:687`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:687`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014401_port_ticket.md`](ai_agent_jobs/src__GML__R0014401_port_ticket.md)
 
 - [ ] **WL-0687** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014401Controller.java:18` (`SrcGmlR0014401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001N601, P001U601; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:294`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:371`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:421`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:294`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:371`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:421`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014470.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014470_port_ticket.md`](ai_agent_jobs/src__GML__R0014470_port_ticket.md)
 
 - [ ] **WL-0688** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014470Controller.java:18` (`SrcGmlR0014470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019939, P0019966, P0019985; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:633`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:656`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:633`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:656`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014501_port_ticket.md`](ai_agent_jobs/src__GML__R0014501_port_ticket.md)
 
 - [ ] **WL-0689** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014501Controller.java:18` (`SrcGmlR0014501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0010801, P0014002, P0014003, P0014009, P0019906, P0019908, P0019912, P0019921, P0019924, P0019925, P001N601, P001N801, P001U601, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:363`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014001.pli:509`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:363`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:509`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014601_port_ticket.md`](ai_agent_jobs/src__GML__R0014601_port_ticket.md)
 
 - [ ] **WL-0690** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014601Controller.java:18` (`SrcGmlR0014601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019912, P0019921, P001N901; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:320`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:320`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014701.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014701_port_ticket.md`](ai_agent_jobs/src__GML__R0014701_port_ticket.md)
 
 - [ ] **WL-0691** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014701Controller.java:18` (`SrcGmlR0014701Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:336`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:336`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014801.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014801_port_ticket.md`](ai_agent_jobs/src__GML__R0014801_port_ticket.md)
 
 - [ ] **WL-0692** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014801Controller.java:18` (`SrcGmlR0014801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, P0019921, P001NB01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0014001.pli:352`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0014001.pli:352`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0014901.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0014901_port_ticket.md`](ai_agent_jobs/src__GML__R0014901_port_ticket.md)
 
 - [ ] **WL-0693** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0014901Controller.java:18` (`SrcGmlR0014901Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010451.pli:539`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011820.pli:377`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:588`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:539`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011820.pli:377`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:588`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R00149X1.pli`** -- porting ticket [`ai_agent_jobs/R00149X1_port_ticket.md`](ai_agent_jobs/R00149X1_port_ticket.md)
 
@@ -2256,132 +2256,132 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0015101.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015101_port_ticket.md`](ai_agent_jobs/src__GML__R0015101_port_ticket.md)
 
 - [ ] **WL-0695** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015101Controller.java:18` (`SrcGmlR0015101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001I601.pli:301`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001I601.pli:301`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015201.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015201_port_ticket.md`](ai_agent_jobs/src__GML__R0015201_port_ticket.md)
 
 - [ ] **WL-0696** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015201Controller.java:18` (`SrcGmlR0015201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010410.pli:3543`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010410.pli:3616`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010452.pli:94`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3543`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3616`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:94`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015301.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015301_port_ticket.md`](ai_agent_jobs/src__GML__R0015301_port_ticket.md)
 
 - [ ] **WL-0697** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015301Controller.java:18` (`SrcGmlR0015301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019911, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013001.pli:716`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0016101.pli:294`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0016101.pli:301`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:716`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0016101.pli:294`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0016101.pli:301`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015401_port_ticket.md`](ai_agent_jobs/src__GML__R0015401_port_ticket.md)
 
 - [ ] **WL-0698** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015401Controller.java:18` (`SrcGmlR0015401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921, P0019928, P0019931, P0019939; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010451.pli:565`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010452.pli:369`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0011820.pli:391`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:565`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:369`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0011820.pli:391`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015411.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015411_port_ticket.md`](ai_agent_jobs/src__GML__R0015411_port_ticket.md)
 
 - [ ] **WL-0699** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015411Controller.java:18` (`SrcGmlR0015411Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013001.pli:447`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:447`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015501_port_ticket.md`](ai_agent_jobs/src__GML__R0015501_port_ticket.md)
 
 - [ ] **WL-0700** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015501Controller.java:18` (`SrcGmlR0015501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019912, P0019913, P0019929, P0019931; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010451.pli:472`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010452.pli:397`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010622.pli:175`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:472`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:397`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010622.pli:175`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015502.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015502_port_ticket.md`](ai_agent_jobs/src__GML__R0015502_port_ticket.md)
 
 - [ ] **WL-0701** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015502Controller.java:18` (`SrcGmlR0015502Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019912, P0019913; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010452.pli:392`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:392`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015601_port_ticket.md`](ai_agent_jobs/src__GML__R0015601_port_ticket.md)
 
 - [ ] **WL-0702** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015601Controller.java:18` (`SrcGmlR0015601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013110.pli:231`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0015201.pli:282`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013110.pli:231`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0015201.pli:282`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0015602.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0015602_port_ticket.md`](ai_agent_jobs/src__GML__R0015602_port_ticket.md)
 
 - [ ] **WL-0703** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0015602Controller.java:18` (`SrcGmlR0015602Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0015601.pli:322`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001I501.pli:590`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0015601.pli:322`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001I501.pli:590`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0016001.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0016001_port_ticket.md`](ai_agent_jobs/src__GML__R0016001_port_ticket.md)
 
 - [ ] **WL-0704** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0016001Controller.java:18` (`SrcGmlR0016001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0016001, P0018201, P0018202, P0018203, P0018204, P0018205, P0018206, P0018207, P0018208, P0018209, P0018210, P0018211, P0018214, P0018215, P0018216, P0018217, P0018219, P0018220, P0019906, P0019908, P0019911, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013001.pli:483`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014901.pli:546`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0014901.pli:554`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:483`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014901.pli:546`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0014901.pli:554`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0016101.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0016101_port_ticket.md`](ai_agent_jobs/src__GML__R0016101_port_ticket.md)
 
 - [ ] **WL-0705** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0016101Controller.java:18` (`SrcGmlR0016101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010701, P0012002, P0012003, P0016001, P0018201, P0018202, P0018204, P0018212, P0018213, P0018216, P0019906, P0019908, P0019910, P0019911, P0019912, P0019927; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:170`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:170`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0016201.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0016201_port_ticket.md`](ai_agent_jobs/src__GML__R0016201_port_ticket.md)
 
 - [ ] **WL-0706** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0016201Controller.java:18` (`SrcGmlR0016201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0018201, P0018202, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010452.pli:440`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010452.pli:462`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:440`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:462`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0016301.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0016301_port_ticket.md`](ai_agent_jobs/src__GML__R0016301_port_ticket.md)
 
 - [ ] **WL-0707** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0016301Controller.java:18` (`SrcGmlR0016301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0018201, P0018202, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010451.pli:490`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010451.pli:490`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0016401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0016401_port_ticket.md`](ai_agent_jobs/src__GML__R0016401_port_ticket.md)
 
 - [ ] **WL-0708** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0016401Controller.java:18` (`SrcGmlR0016401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010452.pli:432`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010452.pli:454`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0019951.pli:341`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:432`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010452.pli:454`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0019951.pli:341`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0016501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0016501_port_ticket.md`](ai_agent_jobs/src__GML__R0016501_port_ticket.md)
 
 - [ ] **WL-0709** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0016501Controller.java:18` (`SrcGmlR0016501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0012002, P0012003, P0016001, P0018201, P0018202, P0018212, P0018213, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:196`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001NO10.pli:892`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:196`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001NO10.pli:892`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0016601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0016601_port_ticket.md`](ai_agent_jobs/src__GML__R0016601_port_ticket.md)
 
 - [ ] **WL-0710** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0016601Controller.java:18` (`SrcGmlR0016601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0018201, P0018202, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0016022.pli:433`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0016022.pli:2082`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0016023.pli:1019`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0016022.pli:433`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0016022.pli:2082`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0016023.pli:1019`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0017001.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0017001_port_ticket.md`](ai_agent_jobs/src__GML__R0017001_port_ticket.md)
 
 - [ ] **WL-0711** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0017001Controller.java:18` (`SrcGmlR0017001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014003, P0014009, P0019001, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0011820.pli:367`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:374`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:420`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0011820.pli:367`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:374`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:420`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0017101.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0017101_port_ticket.md`](ai_agent_jobs/src__GML__R0017101_port_ticket.md)
 
 - [ ] **WL-0712** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0017101Controller.java:18` (`SrcGmlR0017101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019001, P0019014, P0019906, P0019908, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0011820.pli:404`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0013001.pli:743`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0019951.pli:371`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0011820.pli:404`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0013001.pli:743`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0019951.pli:371`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0017102.pli`** -- porting ticket [`ai_agent_jobs/R0017102_port_ticket.md`](ai_agent_jobs/R0017102_port_ticket.md)
 
 - [ ] **WL-0713** `src/main/java/com/gitgalaxy/modernized/controller/R0017102Controller.java:18` (`R0017102Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019001, P0019014, P0019906, P0019908, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0019F05.pli:709`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0019F05.pli:709`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0019928.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019928_port_ticket.md`](ai_agent_jobs/src__GML__R0019928_port_ticket.md)
 
 - [ ] **WL-0714** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019928Controller.java:18` (`SrcGmlR0019928Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019911, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010520.pli:463`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010520.pli:570`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010620.pli:565`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010520.pli:463`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010520.pli:570`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010620.pli:565`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0019D70.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019D70_port_ticket.md`](ai_agent_jobs/src__GML__R0019D70_port_ticket.md)
 
 - [ ] **WL-0715** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019d70Controller.java:18` (`SrcGmlR0019d70Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925, S0019D; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010421.pli:77`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010426.pli:105`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010421.pli:77`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010426.pli:105`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0716** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019d70Service.java:29`: SEND MAP S0019D (mapset S0019D3) at src/GML/R0019D70.pli:225: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0717** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019d70Service.java:30`: RECEIVE MAP S0019D (mapset S0019D3) at src/GML/R0019D70.pli:231: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0718** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019d70Service.java:31`: SEND MAP S0019D (mapset S0019D3) at src/GML/R0019D70.pli:292: no single BMS source defines it (candidates: none in the repository)
@@ -2392,13 +2392,13 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0019E04.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019E04_port_ticket.md`](ai_agent_jobs/src__GML__R0019E04_port_ticket.md)
 
 - [ ] **WL-0722** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019e04Controller.java:18` (`SrcGmlR0019e04Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925, P0019940, P0019941, P0019942, P0019943, P0019944, P0019945, P0019946, P0019947, P0019948, P0019949, P0019950, P0019951, P0019952, P0019960, P0019N41, P0019N42, P0019N44, P0019N45, P0019N46, P0019N47, P0019N48; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010426.pli:116`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010426.pli:116`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0019F01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019F01_port_ticket.md`](ai_agent_jobs/src__GML__R0019F01_port_ticket.md)
 
 - [ ] **WL-0723** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019f01Controller.java:18` (`SrcGmlR0019f01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925, P0019930, P0019931, S0019F; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010421.pli:73`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010426.pli:101`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010421.pli:73`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010426.pli:101`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0724** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019f01Service.java:22`: SEND MAP S0019F (mapset S0019F3) at src/GML/R0019F01.pli:326: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0725** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019f01Service.java:23`: RECEIVE MAP S0019F (mapset S0019F3) at src/GML/R0019F01.pli:332: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0726** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019f01Service.java:24`: SEND MAP S0019F (mapset S0019F3) at src/GML/R0019F01.pli:440: no single BMS source defines it (candidates: none in the repository)
@@ -2409,7 +2409,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0019F02.pli`** -- porting ticket [`ai_agent_jobs/R0019F02_port_ticket.md`](ai_agent_jobs/R0019F02_port_ticket.md)
 
 - [ ] **WL-0730** `src/main/java/com/gitgalaxy/modernized/controller/R0019f02Controller.java:18` (`R0019f02Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925, P0019930, P0019931, P0019935, S0019F; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010426.pli:134`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010426.pli:134`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0731** `src/main/java/com/gitgalaxy/modernized/service/R0019f02Service.java:29`: SEND MAP S0019F (mapset S0019F3) at src/GML/R0019F02.pli:376: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0732** `src/main/java/com/gitgalaxy/modernized/service/R0019f02Service.java:30`: RECEIVE MAP S0019F (mapset S0019F3) at src/GML/R0019F02.pli:382: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0733** `src/main/java/com/gitgalaxy/modernized/service/R0019f02Service.java:31`: SEND MAP S0019F (mapset S0019F3) at src/GML/R0019F02.pli:490: no single BMS source defines it (candidates: none in the repository)
@@ -2443,8 +2443,8 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0019H01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019H01_port_ticket.md`](ai_agent_jobs/src__GML__R0019H01_port_ticket.md)
 
 - [ ] **WL-0754** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019h01Controller.java:18` (`SrcGmlR0019h01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P0019930, P0019H90, S0019H; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010421.pli:81`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010426.pli:109`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010421.pli:81`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010426.pli:109`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0755** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019h01Service.java:33`: SEND MAP S0019H (mapset S0019H3) at src/GML/R0019H01.pli:430: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0756** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019h01Service.java:34`: RECEIVE MAP S0019H (mapset S0019H3) at src/GML/R0019H01.pli:514: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0757** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0019h01Service.java:35`: SEND MAP S0019H (mapset S0019H3) at src/GML/R0019H01.pli:633: no single BMS source defines it (candidates: none in the repository)
@@ -2460,7 +2460,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R0019H50.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019H50_port_ticket.md`](ai_agent_jobs/src__GML__R0019H50_port_ticket.md)
 
 - [ ] **WL-0766** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR0019h50Controller.java:18` (`SrcGmlR0019h50Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0019H01.pli:923`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0019H01.pli:923`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0019H60.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0019H60_port_ticket.md`](ai_agent_jobs/src__GML__R0019H60_port_ticket.md)
 
@@ -2476,8 +2476,8 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001A401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001A401_port_ticket.md`](ai_agent_jobs/src__GML__R001A401_port_ticket.md)
 
 - [ ] **WL-0775** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001a401Controller.java:18` (`SrcGmlR001a401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019959, S00101, S00105, S00106, S00107, S00108, S00109, S00110, S00111, S00112, S00113, S00114, S00115, S00116, S00117, S00118, S00119, S00183, S001B0, S001I4; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010401.pli:163`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R0010401.pli:213`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010401.pli:163`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R0010401.pli:213`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0776** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a401Service.java:19`: SEND MAP S001051 (mapset S001053) at src/GML/R001A401.pli:180: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0777** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a401Service.java:20`: SEND MAP S001061 (mapset S001063) at src/GML/R001A401.pli:193: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0778** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a401Service.java:21`: SEND MAP S001071 (mapset S001073) at src/GML/R001A401.pli:206: no single BMS source defines it (candidates: none in the repository)
@@ -2503,7 +2503,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001A412.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001A412_port_ticket.md`](ai_agent_jobs/src__GML__R001A412_port_ticket.md)
 
 - [ ] **WL-0797** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001a412Controller.java:18` (`SrcGmlR001a412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010412.pli:217`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:217`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0798** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a412Service.java:21`: SEND MAP ÅTTELI (mapset S001F13) at src/GML/R001A412.pli:154: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0799** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a412Service.java:22`: SEND MAP S001051 (mapset S001F13) at src/GML/R001A412.pli:172: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0800** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a412Service.java:23`: SEND MAP S001191 (mapset S001F13) at src/GML/R001A412.pli:180: no single BMS source defines it (candidates: none in the repository)
@@ -2527,7 +2527,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001A470.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001A470_port_ticket.md`](ai_agent_jobs/src__GML__R001A470_port_ticket.md)
 
 - [ ] **WL-0817** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001a470Controller.java:18` (`SrcGmlR001a470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010701, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011501, P0011601, P0011701, P0011831, P0011901, P0019906, P0019908, P0019910, P0019912, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010470.pli:120`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010470.pli:120`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0818** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a470Service.java:20`: SEND MAP S001051 (mapset S001F13) at src/GML/R001A470.pli:316: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0819** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a470Service.java:21`: SEND MAP S001061 (mapset S001F13) at src/GML/R001A470.pli:352: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0820** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001a470Service.java:22`: SEND MAP S001201 (mapset S001F13) at src/GML/R001A470.pli:364: no single BMS source defines it (candidates: none in the repository)
@@ -2596,7 +2596,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001B401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001B401_port_ticket.md`](ai_agent_jobs/src__GML__R001B401_port_ticket.md)
 
 - [ ] **WL-0879** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001b401Controller.java:18` (`SrcGmlR001b401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019959, S00101, S001N5, S001N6, S001N8, S001N9, S001NB, S001NC; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010401.pli:219`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010401.pli:219`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0880** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b401Service.java:19`: SEND MAP S001N51 (mapset S001N53) at src/GML/R001B401.pli:119: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0881** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b401Service.java:20`: SEND MAP S001N61 (mapset S001N63) at src/GML/R001B401.pli:132: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0882** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b401Service.java:21`: SEND MAP S001N81 (mapset S001N83) at src/GML/R001B401.pli:145: no single BMS source defines it (candidates: none in the repository)
@@ -2607,7 +2607,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001B412.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001B412_port_ticket.md`](ai_agent_jobs/src__GML__R001B412_port_ticket.md)
 
 - [ ] **WL-0886** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001b412Controller.java:18` (`SrcGmlR001b412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010412.pli:223`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:223`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0887** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b412Service.java:21`: SEND MAP ÅTTELI (mapset S001F23) at src/GML/R001B412.pli:156: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0888** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b412Service.java:22`: SEND MAP S001N51 (mapset S001F23) at src/GML/R001B412.pli:172: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0889** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b412Service.java:23`: SEND MAP S001N61 (mapset S001F23) at src/GML/R001B412.pli:180: no single BMS source defines it (candidates: none in the repository)
@@ -2622,7 +2622,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001B470.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001B470_port_ticket.md`](ai_agent_jobs/src__GML__R001B470_port_ticket.md)
 
 - [ ] **WL-0897** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001b470Controller.java:18` (`SrcGmlR001b470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010470.pli:123`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010470.pli:123`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0898** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b470Service.java:20`: SEND MAP S001N51 (mapset S001F23) at src/GML/R001B470.pli:248: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0899** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b470Service.java:21`: SEND MAP S001N61 (mapset S001F23) at src/GML/R001B470.pli:284: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0900** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001b470Service.java:22`: SEND MAP S001201 (mapset S001F23) at src/GML/R001B470.pli:296: no single BMS source defines it (candidates: none in the repository)
@@ -2635,7 +2635,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001C401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001C401_port_ticket.md`](ai_agent_jobs/src__GML__R001C401_port_ticket.md)
 
 - [ ] **WL-0906** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001c401Controller.java:18` (`SrcGmlR001c401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019959, S00101, S001U6, S001U8, S001UC, S001UE, S001UJ; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010401.pli:226`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010401.pli:226`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0907** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c401Service.java:19`: SEND MAP S001U61 (mapset S001U63) at src/GML/R001C401.pli:111: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0908** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c401Service.java:20`: SEND MAP S001U81 (mapset S001U83) at src/GML/R001C401.pli:127: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0909** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c401Service.java:21`: SEND MAP S001UC1 (mapset S001UC3) at src/GML/R001C401.pli:142: no single BMS source defines it (candidates: none in the repository)
@@ -2645,7 +2645,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001C412.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001C412_port_ticket.md`](ai_agent_jobs/src__GML__R001C412_port_ticket.md)
 
 - [ ] **WL-0912** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001c412Controller.java:18` (`SrcGmlR001c412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010412.pli:228`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:228`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0913** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c412Service.java:21`: SEND MAP ÅTTELI (mapset S001F33) at src/GML/R001C412.pli:131: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0914** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c412Service.java:22`: SEND MAP S001UJ1 (mapset S001F33) at src/GML/R001C412.pli:150: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0915** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c412Service.java:23`: SEND MAP S001U61 (mapset S001F33) at src/GML/R001C412.pli:159: no single BMS source defines it (candidates: none in the repository)
@@ -2661,7 +2661,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001C470.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001C470_port_ticket.md`](ai_agent_jobs/src__GML__R001C470_port_ticket.md)
 
 - [ ] **WL-0924** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001c470Controller.java:18` (`SrcGmlR001c470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001U601, P001UC01, P001UE01, P001UJ01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010470.pli:127`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010470.pli:127`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0925** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c470Service.java:20`: SEND MAP S001U61 (mapset S001F33) at src/GML/R001C470.pli:207: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0926** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c470Service.java:21`: SEND MAP S001U62 (mapset S001F33) at src/GML/R001C470.pli:240: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0927** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001c470Service.java:22`: SEND MAP S001201 (mapset S001F33) at src/GML/R001C470.pli:253: no single BMS source defines it (candidates: none in the repository)
@@ -2672,9 +2672,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001I101.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001I101_port_ticket.md`](ai_agent_jobs/src__GML__R001I101_port_ticket.md)
 
 - [ ] **WL-0931** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001i101Controller.java:18` (`SrcGmlR001i101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, S001I1, S001IA; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001I301.pli:2047`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001I701.pli:360`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001I801.pli:485`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001I301.pli:2047`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001I701.pli:360`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001I801.pli:485`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0932** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i101Service.java:30`: RECEIVE MAP S001I01 (mapset S001I13) at src/GML/R001I101.pli:189: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0933** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i101Service.java:31`: SEND MAP S001I01 (mapset S001I13) at src/GML/R001I101.pli:241: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0934** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i101Service.java:32`: SEND MAP S001IA1 (mapset S001IA3) at src/GML/R001I101.pli:369: no single BMS source defines it (candidates: none in the repository)
@@ -2744,7 +2744,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001I401.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001I401_port_ticket.md`](ai_agent_jobs/src__GML__R001I401_port_ticket.md)
 
 - [ ] **WL-0991** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001i401Controller.java:18` (`SrcGmlR001i401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019924, P0019925, P001I401, S001I4; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:98`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:98`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-0992** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i401Service.java:25`: SEND MAP S001I04 (mapset S001I43) at src/GML/R001I401.pli:131: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0993** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i401Service.java:26`: RECEIVE MAP S001I04 (mapset S001I43) at src/GML/R001I401.pli:142: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-0994** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i401Service.java:27`: SEND MAP S001I04 (mapset S001I43) at src/GML/R001I401.pli:210: no single BMS source defines it (candidates: none in the repository)
@@ -2760,7 +2760,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001I501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001I501_port_ticket.md`](ai_agent_jobs/src__GML__R001I501_port_ticket.md)
 
 - [ ] **WL-1003** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001i501Controller.java:18` (`SrcGmlR001i501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019927, P0019928, P0019930, P001I401, S001I4; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0012001.pli:183`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0012001.pli:183`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1004** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i501Service.java:35`: SEND MAP S001I04 (mapset S001I43) at src/GML/R001I501.pli:756: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1005** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i501Service.java:36`: RECEIVE MAP S001I04 (mapset S001I43) at src/GML/R001I501.pli:761: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1006** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i501Service.java:37`: SEND MAP S001I04 (mapset S001I43) at src/GML/R001I501.pli:776: no single BMS source defines it (candidates: none in the repository)
@@ -2797,9 +2797,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001I601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001I601_port_ticket.md`](ai_agent_jobs/src__GML__R001I601_port_ticket.md)
 
 - [ ] **WL-1036** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001i601Controller.java:18` (`SrcGmlR001i601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P001I401, S001I4; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001I201.pli:409`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001I201.pli:431`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/GML/R001I301.pli:387`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001I201.pli:409`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001I201.pli:431`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/GML/R001I301.pli:387`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001I701.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001I701_port_ticket.md`](ai_agent_jobs/src__GML__R001I701_port_ticket.md)
 
@@ -2869,7 +2869,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001I904.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001I904_port_ticket.md`](ai_agent_jobs/src__GML__R001I904_port_ticket.md)
 
 - [ ] **WL-1087** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001i904Controller.java:18` (`SrcGmlR001i904Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001I9; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001I902.pli:188`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001I902.pli:188`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1088** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i904Service.java:26`: RECEIVE MAP S001I9B (mapset S001I93) at src/GML/R001I904.pli:290: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1089** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i904Service.java:27`: SEND MAP S001012 (mapset S001I93) at src/GML/R001I904.pli:302: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1090** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001i904Service.java:28`: SEND MAP S001I9B (mapset S001I93) at src/GML/R001I904.pli:320: no single BMS source defines it (candidates: none in the repository)
@@ -2886,7 +2886,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001IA01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001IA01_port_ticket.md`](ai_agent_jobs/src__GML__R001IA01_port_ticket.md)
 
 - [ ] **WL-1100** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001ia01Controller.java:18` (`SrcGmlR001ia01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019927, P001IA01, S001IA; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R001I101.pli:372`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R001I101.pli:372`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1101** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001ia01Service.java:21`: SEND MAP S001IA1 (mapset S001IA3) at src/GML/R001IA01.pli:201: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1102** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001ia01Service.java:22`: RECEIVE MAP S001IA1 (mapset S001IA3) at src/GML/R001IA01.pli:212: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1103** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001ia01Service.java:23`: SEND MAP S001IA1 (mapset S001IA3) at src/GML/R001IA01.pli:289: no single BMS source defines it (candidates: none in the repository)
@@ -2900,7 +2900,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001N501.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N501_port_ticket.md`](ai_agent_jobs/src__GML__R001N501_port_ticket.md)
 
 - [ ] **WL-1110** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n501Controller.java:18` (`SrcGmlR001n501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N501, S001N5; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:46`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:46`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1111** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n501Service.java:25`: SEND MAP S001N51 (mapset S001N53) at src/GML/R001N501.pli:145: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1112** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n501Service.java:26`: RECEIVE MAP S001N51 (mapset S001N53) at src/GML/R001N501.pli:156: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1113** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n501Service.java:27`: SEND MAP S001N51 (mapset S001N53) at src/GML/R001N501.pli:318: no single BMS source defines it (candidates: none in the repository)
@@ -2917,12 +2917,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001N520.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N520_port_ticket.md`](ai_agent_jobs/src__GML__R001N520_port_ticket.md)
 
 - [ ] **WL-1123** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n520Controller.java:18` (`SrcGmlR001n520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001N501; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:82`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:82`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001N601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N601_port_ticket.md`](ai_agent_jobs/src__GML__R001N601_port_ticket.md)
 
 - [ ] **WL-1124** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n601Controller.java:18` (`SrcGmlR001n601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N601, S00120, S001N6; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:56`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:56`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1125** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n601Service.java:25`: SEND MAP S001N61 (mapset S001N63) at src/GML/R001N601.pli:160: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1126** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n601Service.java:26`: RECEIVE MAP S001N61 (mapset S001N63) at src/GML/R001N601.pli:171: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1127** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n601Service.java:27`: RECEIVE MAP S001201 (mapset S001203) at src/GML/R001N601.pli:175: no single BMS source defines it (candidates: none in the repository)
@@ -2949,12 +2949,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001N620.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N620_port_ticket.md`](ai_agent_jobs/src__GML__R001N620_port_ticket.md)
 
 - [ ] **WL-1147** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n620Controller.java:18` (`SrcGmlR001n620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P0019921, P001N601; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:112`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:112`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001N801.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N801_port_ticket.md`](ai_agent_jobs/src__GML__R001N801_port_ticket.md)
 
 - [ ] **WL-1148** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n801Controller.java:18` (`SrcGmlR001n801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019903, P0019906, P0019908, P0019910, P0019912, P001N801, S00120, S001N8; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:64`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:64`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1149** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n801Service.java:35`: SEND MAP S001N81 (mapset S001N83) at src/GML/R001N801.pli:81: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1150** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n801Service.java:36`: RECEIVE MAP S001N81 (mapset S001N83) at src/GML/R001N801.pli:93: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1151** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n801Service.java:37`: RECEIVE MAP S001201 (mapset S001203) at src/GML/R001N801.pli:96: no single BMS source defines it (candidates: none in the repository)
@@ -2981,12 +2981,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001N820.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N820_port_ticket.md`](ai_agent_jobs/src__GML__R001N820_port_ticket.md)
 
 - [ ] **WL-1171** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n820Controller.java:18` (`SrcGmlR001n820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001N801; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:124`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:124`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001N901.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N901_port_ticket.md`](ai_agent_jobs/src__GML__R001N901_port_ticket.md)
 
 - [ ] **WL-1172** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n901Controller.java:18` (`SrcGmlR001n901Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N901, S001N9; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:70`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:70`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1173** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n901Service.java:25`: SEND MAP S001N91 (mapset S001N93) at src/GML/R001N901.pli:61: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1174** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n901Service.java:26`: RECEIVE MAP S001N91 (mapset S001N93) at src/GML/R001N901.pli:71: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1175** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001n901Service.java:27`: SEND MAP S001N91 (mapset S001N93) at src/GML/R001N901.pli:160: no single BMS source defines it (candidates: none in the repository)
@@ -3003,12 +3003,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001N920.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001N920_port_ticket.md`](ai_agent_jobs/src__GML__R001N920_port_ticket.md)
 
 - [ ] **WL-1185** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001n920Controller.java:18` (`SrcGmlR001n920Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001N901; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:132`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:132`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001NB01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001NB01_port_ticket.md`](ai_agent_jobs/src__GML__R001NB01_port_ticket.md)
 
 - [ ] **WL-1186** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001nb01Controller.java:18` (`SrcGmlR001nb01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001NB01, S001NB; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:76`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:76`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1187** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001nb01Service.java:25`: SEND MAP S001NB1 (mapset S001NB3) at src/GML/R001NB01.pli:66: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1188** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001nb01Service.java:26`: RECEIVE MAP S001NB1 (mapset S001NB3) at src/GML/R001NB01.pli:77: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1189** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001nb01Service.java:27`: SEND MAP S001NB1 (mapset S001NB3) at src/GML/R001NB01.pli:130: no single BMS source defines it (candidates: none in the repository)
@@ -3026,12 +3026,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001NB20.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001NB20_port_ticket.md`](ai_agent_jobs/src__GML__R001NB20_port_ticket.md)
 
 - [ ] **WL-1200** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001nb20Controller.java:18` (`SrcGmlR001nb20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001NB01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:152`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:152`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001NC01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001NC01_port_ticket.md`](ai_agent_jobs/src__GML__R001NC01_port_ticket.md)
 
 - [ ] **WL-1201** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001nc01Controller.java:18` (`SrcGmlR001nc01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001NC01, S001NC; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:80`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:80`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1202** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001nc01Service.java:25`: SEND MAP S001NC1 (mapset S001NC3) at src/GML/R001NC01.pli:97: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1203** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001nc01Service.java:26`: RECEIVE MAP S001NC1 (mapset S001NC3) at src/GML/R001NC01.pli:108: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1204** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001nc01Service.java:27`: SEND MAP S001NC1 (mapset S001NC3) at src/GML/R001NC01.pli:227: no single BMS source defines it (candidates: none in the repository)
@@ -3048,12 +3048,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001NC20.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001NC20_port_ticket.md`](ai_agent_jobs/src__GML__R001NC20_port_ticket.md)
 
 - [ ] **WL-1214** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001nc20Controller.java:18` (`SrcGmlR001nc20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001NC01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:166`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:166`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001NO10.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001NO10_port_ticket.md`](ai_agent_jobs/src__GML__R001NO10_port_ticket.md)
 
 - [ ] **WL-1215** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001no10Controller.java:18` (`SrcGmlR001no10Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012004, P0014009, P0019906, P0019908, P0019910, P0019912, P0019924, P0019925, P0019953, P001NO10, S001NO; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0010426.pli:128`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010426.pli:128`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1216** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001no10Service.java:35`: SEND MAP S001NO1 (mapset S001NO3) at src/GML/R001NO10.pli:451: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1217** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001no10Service.java:36`: RECEIVE MAP S001NO1 (mapset S001NO3) at src/GML/R001NO10.pli:464: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1218** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001no10Service.java:37`: SEND MAP S001NO1 (mapset S001NO3) at src/GML/R001NO10.pli:582: no single BMS source defines it (candidates: none in the repository)
@@ -3338,7 +3338,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001U601.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001U601_port_ticket.md`](ai_agent_jobs/src__GML__R001U601_port_ticket.md)
 
 - [ ] **WL-1436** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001u601Controller.java:18` (`SrcGmlR001u601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001U601, S00120, S001U6; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:58`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:58`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1437** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001u601Service.java:25`: SEND MAP S001U62 (mapset S001U63) at src/GML/R001U601.pli:169: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1438** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001u601Service.java:26`: SEND MAP S001201 (mapset S001203) at src/GML/R001U601.pli:177: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1439** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001u601Service.java:27`: SEND MAP S001U61 (mapset S001U63) at src/GML/R001U601.pli:185: no single BMS source defines it (candidates: none in the repository)
@@ -3371,12 +3371,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001U620.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001U620_port_ticket.md`](ai_agent_jobs/src__GML__R001U620_port_ticket.md)
 
 - [ ] **WL-1465** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001u620Controller.java:18` (`SrcGmlR001u620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P0019921, P001U601; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:119`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:119`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001U801.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001U801_port_ticket.md`](ai_agent_jobs/src__GML__R001U801_port_ticket.md)
 
 - [ ] **WL-1466** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001u801Controller.java:18` (`SrcGmlR001u801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001U801, S00120, S001U8; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:66`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:66`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1467** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001u801Service.java:25`: SEND MAP S001U82 (mapset S001U83) at src/GML/R001U801.pli:158: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1468** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001u801Service.java:26`: SEND MAP S001201 (mapset S001203) at src/GML/R001U801.pli:166: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1469** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001u801Service.java:27`: SEND MAP S001U81 (mapset S001U83) at src/GML/R001U801.pli:174: no single BMS source defines it (candidates: none in the repository)
@@ -3409,12 +3409,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001U820.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001U820_port_ticket.md`](ai_agent_jobs/src__GML__R001U820_port_ticket.md)
 
 - [ ] **WL-1495** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001u820Controller.java:18` (`SrcGmlR001u820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:126`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:126`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001UC01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001UC01_port_ticket.md`](ai_agent_jobs/src__GML__R001UC01_port_ticket.md)
 
 - [ ] **WL-1496** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001uc01Controller.java:18` (`SrcGmlR001uc01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001UC01, S001UC; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:83`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:83`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1497** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001uc01Service.java:25`: SEND MAP S001UC1 (mapset S001UC3) at src/GML/R001UC01.pli:92: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1498** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001uc01Service.java:26`: RECEIVE MAP S001UC1 (mapset S001UC3) at src/GML/R001UC01.pli:103: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1499** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001uc01Service.java:27`: SEND MAP S001UC1 (mapset S001UC3) at src/GML/R001UC01.pli:224: no single BMS source defines it (candidates: none in the repository)
@@ -3431,12 +3431,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001UC20.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001UC20_port_ticket.md`](ai_agent_jobs/src__GML__R001UC20_port_ticket.md)
 
 - [ ] **WL-1509** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001uc20Controller.java:18` (`SrcGmlR001uc20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001UC01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:173`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:173`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001UE01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001UE01_port_ticket.md`](ai_agent_jobs/src__GML__R001UE01_port_ticket.md)
 
 - [ ] **WL-1510** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001ue01Controller.java:18` (`SrcGmlR001ue01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001UE01, S001UE; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:90`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:90`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1511** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001ue01Service.java:25`: SEND MAP S001UE1 (mapset S001UE3) at src/GML/R001UE01.pli:78: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1512** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001ue01Service.java:26`: RECEIVE MAP S001UE1 (mapset S001UE3) at src/GML/R001UE01.pli:89: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1513** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001ue01Service.java:27`: SEND MAP S001UE1 (mapset S001UE3) at src/GML/R001UE01.pli:181: no single BMS source defines it (candidates: none in the repository)
@@ -3453,12 +3453,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001UE20.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001UE20_port_ticket.md`](ai_agent_jobs/src__GML__R001UE20_port_ticket.md)
 
 - [ ] **WL-1523** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001ue20Controller.java:18` (`SrcGmlR001ue20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001UE01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:187`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:187`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R001UJ01.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001UJ01_port_ticket.md`](ai_agent_jobs/src__GML__R001UJ01_port_ticket.md)
 
 - [ ] **WL-1524** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001uj01Controller.java:18` (`SrcGmlR001uj01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001UJ01, S001UJ; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013301.pli:50`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013301.pli:50`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1525** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001uj01Service.java:25`: SEND MAP S001UJ1 (mapset S001UJ3) at src/GML/R001UJ01.pli:143: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1526** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001uj01Service.java:26`: RECEIVE MAP S001UJ1 (mapset S001UJ3) at src/GML/R001UJ01.pli:153: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1527** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR001uj01Service.java:27`: SEND MAP S001UJ1 (mapset S001UJ3) at src/GML/R001UJ01.pli:276: no single BMS source defines it (candidates: none in the repository)
@@ -3475,12 +3475,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/GML/R001UJ20.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R001UJ20_port_ticket.md`](ai_agent_jobs/src__GML__R001UJ20_port_ticket.md)
 
 - [ ] **WL-1537** `src/main/java/com/gitgalaxy/modernized/controller/SrcGmlR001uj20Controller.java:18` (`SrcGmlR001uj20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/GML/R0013520.pli:97`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0013520.pli:97`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010101.pli`** -- porting ticket [`ai_agent_jobs/src__R0010101_port_ticket.md`](ai_agent_jobs/src__R0010101_port_ticket.md)
 
 - [ ] **WL-1538** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010101Controller.java:18` (`SrcR0010101Controller#link`): no COMMAREA layout: the main procedure takes no parameter, and no resolved caller passes this program a COMMAREA
-  - fact: `src/R0010301.pli:475`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010301.pli:475`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1539** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010101Service.java:20`: SEND MAP S001011 (mapset S001013) at src/R0010101.pli:102: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1540** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010101Service.java:21`: SEND MAP S001011 (mapset S001013) at src/R0010101.pli:123: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1541** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010101Service.java:22`: RECEIVE MAP S001011 (mapset S001013) at src/R0010101.pli:130: no single BMS source defines it (candidates: none in the repository)
@@ -3503,9 +3503,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010301.pli`** -- porting ticket [`ai_agent_jobs/src__R0010301_port_ticket.md`](ai_agent_jobs/src__R0010301_port_ticket.md)
 
 - [ ] **WL-1554** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010301Controller.java:18` (`SrcR0010301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019990, S00101, S0010R, S00115, S00118, S00123, S001A0, S001I1, S001I4, S001S1, S001S3, S001V0; no resolved caller passes a COMMAREA
-  - fact: `src/R0010410.pli:5065`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010421.pli:61`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010422.pli:86`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5065`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010421.pli:61`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010422.pli:86`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1555** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010301Service.java:21`: RECEIVE MAP S001013 (mapset S001013) at src/R0010301.pli:192: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1556** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010301Service.java:22`: SEND MAP S001013 (mapset S001013) at src/R0010301.pli:242: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1557** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010301Service.java:23`: SEND MAP S001013 (mapset S001013) at src/R0010301.pli:245: no single BMS source defines it (candidates: none in the repository)
@@ -3527,9 +3527,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010401.pli`** -- porting ticket [`ai_agent_jobs/src__R0010401_port_ticket.md`](ai_agent_jobs/src__R0010401_port_ticket.md)
 
 - [ ] **WL-1572** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010401Controller.java:18` (`SrcR0010401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019999, S00101; no resolved caller passes a COMMAREA
-  - fact: `src/R0010501.pli:186`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010501.pli:389`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010601.pli:208`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010501.pli:186`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010501.pli:389`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010601.pli:208`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1573** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010401Service.java:21`: RECEIVE MAP S001014 (mapset S001013) at src/R0010401.pli:139: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1574** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010401Service.java:22`: SEND MAP S001013 (mapset S001013) at src/R0010401.pli:195: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1575** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010401Service.java:23`: SEND MAP S001014 (mapset S001013) at src/R0010401.pli:203: no single BMS source defines it (candidates: none in the repository)
@@ -3583,23 +3583,23 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010411.pli`** -- porting ticket [`ai_agent_jobs/src__R0010411_port_ticket.md`](ai_agent_jobs/src__R0010411_port_ticket.md)
 
 - [ ] **WL-1619** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010411Controller.java:18` (`SrcR0010411Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010701, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011501, P0011601, P0011701, P0011831, P0011901, P0019906, P0019908, P0019910, P0019912, P0019913, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, P001U601, P001U801, P001UC01, P001UE01, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/R0010410.pli:5421`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010451.pli:163`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010451.pli:286`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5421`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010451.pli:163`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010451.pli:286`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010412.pli`** -- porting ticket [`ai_agent_jobs/src__R0010412_port_ticket.md`](ai_agent_jobs/src__R0010412_port_ticket.md)
 
 - [ ] **WL-1620** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010412Controller.java:18` (`SrcR0010412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913; no resolved caller passes a COMMAREA
-  - fact: `src/R0010410.pli:5461`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010451.pli:604`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010452.pli:461`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5461`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010451.pli:604`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010452.pli:461`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010420.pli`** -- porting ticket [`ai_agent_jobs/src__R0010420_port_ticket.md`](ai_agent_jobs/src__R0010420_port_ticket.md)
 
 - [ ] **WL-1621** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010420Controller.java:18` (`SrcR0010420Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, S00101, S001A0; no resolved caller passes a COMMAREA
-  - fact: `src/A0010301.pli:215`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010301.pli:258`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010421.pli:69`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/A0010301.pli:215`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010301.pli:258`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010421.pli:69`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1622** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010420Service.java:20`: SEND MAP S001A0 (mapset S001A03) at src/R0010420.pli:69: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1623** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010420Service.java:21`: RECEIVE MAP S001A0 (mapset S001A03) at src/R0010420.pli:76: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1624** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010420Service.java:22`: SEND MAP S001013 (mapset S001013) at src/R0010420.pli:129: no single BMS source defines it (candidates: none in the repository)
@@ -3616,7 +3616,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010422.pli`** -- porting ticket [`ai_agent_jobs/src__R0010422_port_ticket.md`](ai_agent_jobs/src__R0010422_port_ticket.md)
 
 - [ ] **WL-1631** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010422Controller.java:18` (`SrcR0010422Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A2; no resolved caller passes a COMMAREA
-  - fact: `src/R0010420.pli:99`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010420.pli:99`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1632** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010422Service.java:26`: SEND MAP S001A2 (mapset S001A23) at src/R0010422.pli:64: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1633** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010422Service.java:27`: RECEIVE MAP S001A2 (mapset S001A23) at src/R0010422.pli:72: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1634** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010422Service.java:28`: SEND MAP S001A2 (mapset S001A23) at src/R0010422.pli:181: no single BMS source defines it (candidates: none in the repository)
@@ -3624,7 +3624,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010423.pli`** -- porting ticket [`ai_agent_jobs/src__R0010423_port_ticket.md`](ai_agent_jobs/src__R0010423_port_ticket.md)
 
 - [ ] **WL-1635** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010423Controller.java:18` (`SrcR0010423Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A3; no resolved caller passes a COMMAREA
-  - fact: `src/R0010420.pli:102`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010420.pli:102`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1636** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010423Service.java:26`: SEND MAP S001A3 (mapset S001A33) at src/R0010423.pli:62: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1637** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010423Service.java:27`: RECEIVE MAP S001A3 (mapset S001A33) at src/R0010423.pli:70: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1638** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010423Service.java:28`: SEND MAP S001A3 (mapset S001A33) at src/R0010423.pli:258: no single BMS source defines it (candidates: none in the repository)
@@ -3632,7 +3632,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010424.pli`** -- porting ticket [`ai_agent_jobs/src__R0010424_port_ticket.md`](ai_agent_jobs/src__R0010424_port_ticket.md)
 
 - [ ] **WL-1639** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010424Controller.java:18` (`SrcR0010424Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A4; no resolved caller passes a COMMAREA
-  - fact: `src/R0010420.pli:105`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010420.pli:105`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1640** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010424Service.java:26`: SEND MAP S001A4 (mapset S001A43) at src/R0010424.pli:59: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1641** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010424Service.java:27`: RECEIVE MAP S001A4 (mapset S001A43) at src/R0010424.pli:67: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1642** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010424Service.java:28`: SEND MAP S001A4 (mapset S001A43) at src/R0010424.pli:257: no single BMS source defines it (candidates: none in the repository)
@@ -3640,7 +3640,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010425.pli`** -- porting ticket [`ai_agent_jobs/src__R0010425_port_ticket.md`](ai_agent_jobs/src__R0010425_port_ticket.md)
 
 - [ ] **WL-1643** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010425Controller.java:18` (`SrcR0010425Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A5; no resolved caller passes a COMMAREA
-  - fact: `src/R0010420.pli:108`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010420.pli:108`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1644** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010425Service.java:26`: SEND MAP S001A5 (mapset S001A53) at src/R0010425.pli:64: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1645** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010425Service.java:27`: RECEIVE MAP S001A5 (mapset S001A53) at src/R0010425.pli:74: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1646** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010425Service.java:28`: SEND MAP S001A5 (mapset S001A53) at src/R0010425.pli:269: no single BMS source defines it (candidates: none in the repository)
@@ -3648,9 +3648,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010426.pli`** -- porting ticket [`ai_agent_jobs/src__R0010426_port_ticket.md`](ai_agent_jobs/src__R0010426_port_ticket.md)
 
 - [ ] **WL-1647** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010426Controller.java:18` (`SrcR0010426Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S0019A, S001A6; no resolved caller passes a COMMAREA
-  - fact: `src/A0010301.pli:343`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010301.pli:424`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001NO10.pli:2050`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/A0010301.pli:343`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010301.pli:424`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001NO10.pli:2050`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1648** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010426Service.java:20`: SEND MAP S001A6 (mapset S001A63) at src/R0010426.pli:62: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1649** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010426Service.java:21`: RECEIVE MAP S001A6 (mapset S001A63) at src/R0010426.pli:67: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1650** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010426Service.java:22`: SEND MAP S0019A1 (mapset S0019A3) at src/R0010426.pli:119: no single BMS source defines it (candidates: none in the repository)
@@ -3659,7 +3659,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010427.pli`** -- porting ticket [`ai_agent_jobs/src__R0010427_port_ticket.md`](ai_agent_jobs/src__R0010427_port_ticket.md)
 
 - [ ] **WL-1652** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010427Controller.java:18` (`SrcR0010427Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001A0, S001A7; no resolved caller passes a COMMAREA
-  - fact: `src/R0010420.pli:114`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010420.pli:114`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1653** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010427Service.java:25`: SEND MAP S001A7 (mapset S001A73) at src/R0010427.pli:81: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1654** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010427Service.java:26`: SEND MAP S001A7 (mapset S001A73) at src/R0010427.pli:99: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1655** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010427Service.java:27`: SEND MAP S001A0 (mapset S001A03) at src/R0010427.pli:104: no single BMS source defines it (candidates: none in the repository)
@@ -3667,7 +3667,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010430.pli`** -- porting ticket [`ai_agent_jobs/src__R0010430_port_ticket.md`](ai_agent_jobs/src__R0010430_port_ticket.md)
 
 - [ ] **WL-1656** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010430Controller.java:18` (`SrcR0010430Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, S001A8; no resolved caller passes a COMMAREA
-  - fact: `src/R0010420.pli:117`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010420.pli:117`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1657** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010430Service.java:37`: SEND MAP S001A81 (mapset S001A83) at src/R0010430.pli:1072: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1658** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010430Service.java:38`: RECEIVE MAP S001A81 (mapset S001A83) at src/R0010430.pli:1086: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1659** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010430Service.java:39`: SEND MAP S001A81 (mapset S001A83) at src/R0010430.pli:1254: no single BMS source defines it (candidates: none in the repository)
@@ -3694,19 +3694,19 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010460.pli`** -- porting ticket [`ai_agent_jobs/src__R0010460_port_ticket.md`](ai_agent_jobs/src__R0010460_port_ticket.md)
 
 - [ ] **WL-1673** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010460Controller.java:18` (`SrcR0010460Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0013001.pli:599`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013001.pli:599`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010470.pli`** -- porting ticket [`ai_agent_jobs/src__R0010470_port_ticket.md`](ai_agent_jobs/src__R0010470_port_ticket.md)
 
 - [ ] **WL-1674** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010470Controller.java:18` (`SrcR0010470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0010480.pli:3148`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010480.pli:3248`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013001.pli:612`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010480.pli:3148`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010480.pli:3248`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013001.pli:612`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010480.pli`** -- porting ticket [`ai_agent_jobs/src__R0010480_port_ticket.md`](ai_agent_jobs/src__R0010480_port_ticket.md)
 
 - [ ] **WL-1675** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010480Controller.java:18` (`SrcR0010480Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, S00101, S001V0; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:309`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:309`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1676** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010480Service.java:23`: RECEIVE MAP S001481 (mapset S001V03) at src/R0010480.pli:285: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1677** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010480Service.java:24`: SEND MAP S001481 (mapset S001V03) at src/R0010480.pli:414: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1678** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010480Service.java:25`: SEND MAP S001482 (mapset S001V03) at src/R0010480.pli:571: no single BMS source defines it (candidates: none in the repository)
@@ -3746,160 +3746,160 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010490.pli`** -- porting ticket [`ai_agent_jobs/src__R0010490_port_ticket.md`](ai_agent_jobs/src__R0010490_port_ticket.md)
 
 - [ ] **WL-1711** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010490Controller.java:18` (`SrcR0010490Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010701, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011601, P0011701, P0011831, P0011901, P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019911, P0019912, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, P001U601, P001U801, P001UC01, P001UE01, P001UJ01, S00101; no resolved caller passes a COMMAREA
-  - fact: `src/R0010450.pli:554`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:663`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010501.pli:478`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:554`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:663`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010501.pli:478`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1712** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010490Service.java:20`: SEND MAP S001014 (mapset S001013) at src/R0010490.pli:1825: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1713** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010490Service.java:21`: SEND MAP S001014 (mapset S001013) at src/R0010490.pli:1838: no single BMS source defines it (candidates: none in the repository)
 
 **`src/R00104A1.pli`** -- porting ticket [`ai_agent_jobs/src__R00104A1_port_ticket.md`](ai_agent_jobs/src__R00104A1_port_ticket.md)
 
 - [ ] **WL-1714** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104a1Controller.java:18` (`SrcR00104a1Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N501, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0018B12.pli:167`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001B412.pli:172`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018B12.pli:167`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001B412.pli:172`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104AF.pli`** -- porting ticket [`ai_agent_jobs/src__R00104AF_port_ticket.md`](ai_agent_jobs/src__R00104AF_port_ticket.md)
 
 - [ ] **WL-1715** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104afController.java:18` (`SrcR00104afController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011901, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:175`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:181`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:175`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:181`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104AP.pli`** -- porting ticket [`ai_agent_jobs/src__R00104AP_port_ticket.md`](ai_agent_jobs/src__R00104AP_port_ticket.md)
 
 - [ ] **WL-1716** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104apController.java:18` (`SrcR00104apController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:167`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:173`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:167`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:173`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104B6.pli`** -- porting ticket [`ai_agent_jobs/src__R00104B6_port_ticket.md`](ai_agent_jobs/src__R00104B6_port_ticket.md)
 
 - [ ] **WL-1717** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104b6Controller.java:18` (`SrcR00104b6Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001NB01, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0018B12.pli:209`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001B412.pli:214`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018B12.pli:209`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001B412.pli:214`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104BP.pli`** -- porting ticket [`ai_agent_jobs/src__R00104BP_port_ticket.md`](ai_agent_jobs/src__R00104BP_port_ticket.md)
 
 - [ ] **WL-1718** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104bpController.java:18` (`SrcR00104bpController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:246`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:252`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:246`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:252`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104E1.pli`** -- porting ticket [`ai_agent_jobs/src__R00104E1_port_ticket.md`](ai_agent_jobs/src__R00104E1_port_ticket.md)
 
 - [ ] **WL-1719** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104e1Controller.java:18` (`SrcR00104e1Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:261`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:267`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:261`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:267`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104E3.pli`** -- porting ticket [`ai_agent_jobs/src__R00104E3_port_ticket.md`](ai_agent_jobs/src__R00104E3_port_ticket.md)
 
 - [ ] **WL-1720** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104e3Controller.java:18` (`SrcR00104e3Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N801, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0018B12.pli:188`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001B412.pli:193`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018B12.pli:188`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001B412.pli:193`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104E4.pli`** -- porting ticket [`ai_agent_jobs/src__R00104E4_port_ticket.md`](ai_agent_jobs/src__R00104E4_port_ticket.md)
 
 - [ ] **WL-1721** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104e4Controller.java:18` (`SrcR00104e4Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N901, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0018B12.pli:201`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001B412.pli:206`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018B12.pli:201`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001B412.pli:206`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104EE.pli`** -- porting ticket [`ai_agent_jobs/src__R00104EE_port_ticket.md`](ai_agent_jobs/src__R00104EE_port_ticket.md)
 
 - [ ] **WL-1722** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104eeController.java:18` (`SrcR00104eeController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001U801, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0018C12.pli:175`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001C412.pli:177`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018C12.pli:175`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001C412.pli:177`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104EF.pli`** -- porting ticket [`ai_agent_jobs/src__R00104EF_port_ticket.md`](ai_agent_jobs/src__R00104EF_port_ticket.md)
 
 - [ ] **WL-1723** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104efController.java:18` (`SrcR00104efController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010901, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:226`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:232`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:226`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:232`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104EN.pli`** -- porting ticket [`ai_agent_jobs/src__R00104EN_port_ticket.md`](ai_agent_jobs/src__R00104EN_port_ticket.md)
 
 - [ ] **WL-1724** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104enController.java:18` (`SrcR00104enController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001UE01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0018C12.pli:203`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001C412.pli:209`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018C12.pli:203`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001C412.pli:209`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104EP.pli`** -- porting ticket [`ai_agent_jobs/src__R00104EP_port_ticket.md`](ai_agent_jobs/src__R00104EP_port_ticket.md)
 
 - [ ] **WL-1725** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104epController.java:18` (`SrcR00104epController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:211`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:217`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:211`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:217`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104F7.pli`** -- porting ticket [`ai_agent_jobs/src__R00104F7_port_ticket.md`](ai_agent_jobs/src__R00104F7_port_ticket.md)
 
 - [ ] **WL-1726** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104f7Controller.java:18` (`SrcR00104f7Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001NC01, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0018B12.pli:216`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001B412.pli:221`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018B12.pli:216`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001B412.pli:221`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104FB.pli`** -- porting ticket [`ai_agent_jobs/src__R00104FB_port_ticket.md`](ai_agent_jobs/src__R00104FB_port_ticket.md)
 
 - [ ] **WL-1727** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104fbController.java:18` (`SrcR00104fbController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:233`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:239`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:233`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:239`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104FO.pli`** -- porting ticket [`ai_agent_jobs/src__R00104FO_port_ticket.md`](ai_agent_jobs/src__R00104FO_port_ticket.md)
 
 - [ ] **WL-1728** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104foController.java:18` (`SrcR00104foController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001UC01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0018C12.pli:195`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001C412.pli:201`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018C12.pli:195`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001C412.pli:201`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104FT.pli`** -- porting ticket [`ai_agent_jobs/src__R00104FT_port_ticket.md`](ai_agent_jobs/src__R00104FT_port_ticket.md)
 
 - [ ] **WL-1729** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104ftController.java:18` (`SrcR00104ftController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011201, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:253`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:259`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:253`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:259`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104KF.pli`** -- porting ticket [`ai_agent_jobs/src__R00104KF_port_ticket.md`](ai_agent_jobs/src__R00104KF_port_ticket.md)
 
 - [ ] **WL-1730** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104kfController.java:18` (`SrcR00104kfController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001UJ01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0018C12.pli:144`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001C412.pli:146`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018C12.pli:144`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001C412.pli:146`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104O1.pli`** -- porting ticket [`ai_agent_jobs/src__R00104O1_port_ticket.md`](ai_agent_jobs/src__R00104O1_port_ticket.md)
 
 - [ ] **WL-1731** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104o1Controller.java:18` (`SrcR00104o1Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011601, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:277`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:283`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:277`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:283`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104O2.pli`** -- porting ticket [`ai_agent_jobs/src__R00104O2_port_ticket.md`](ai_agent_jobs/src__R00104O2_port_ticket.md)
 
 - [ ] **WL-1732** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104o2Controller.java:18` (`SrcR00104o2Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:285`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:291`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:285`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:291`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104U2.pli`** -- porting ticket [`ai_agent_jobs/src__R00104U2_port_ticket.md`](ai_agent_jobs/src__R00104U2_port_ticket.md)
 
 - [ ] **WL-1733** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104u2Controller.java:18` (`SrcR00104u2Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001N601, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0018B12.pli:174`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001B412.pli:179`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018B12.pli:174`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001B412.pli:179`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104U3.pli`** -- porting ticket [`ai_agent_jobs/src__R00104U3_port_ticket.md`](ai_agent_jobs/src__R00104U3_port_ticket.md)
 
 - [ ] **WL-1734** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104u3Controller.java:18` (`SrcR00104u3Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P001U601, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0018C12.pli:152`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001C412.pli:154`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018C12.pli:152`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001C412.pli:154`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104UF.pli`** -- porting ticket [`ai_agent_jobs/src__R00104UF_port_ticket.md`](ai_agent_jobs/src__R00104UF_port_ticket.md)
 
 - [ ] **WL-1735** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104ufController.java:18` (`SrcR00104ufController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011831, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:183`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:189`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:183`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:189`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104UP.pli`** -- porting ticket [`ai_agent_jobs/src__R00104UP_port_ticket.md`](ai_agent_jobs/src__R00104UP_port_ticket.md)
 
 - [ ] **WL-1736** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104upController.java:18` (`SrcR00104upController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:191`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:197`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:191`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:197`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R00104US.pli`** -- porting ticket [`ai_agent_jobs/src__R00104US_port_ticket.md`](ai_agent_jobs/src__R00104US_port_ticket.md)
 
 - [ ] **WL-1737** `src/main/java/com/gitgalaxy/modernized/controller/SrcR00104usController.java:18` (`SrcR00104usController#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010701, P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018A12.pli:204`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001A412.pli:210`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018A12.pli:204`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001A412.pli:210`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010501.pli`** -- porting ticket [`ai_agent_jobs/src__R0010501_port_ticket.md`](ai_agent_jobs/src__R0010501_port_ticket.md)
 
 - [ ] **WL-1738** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010501Controller.java:18` (`SrcR0010501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0019906, P0019908, P0019910, P0019912, S00105; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:34`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:34`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1739** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010501Service.java:25`: SEND MAP S001051 (mapset S001053) at src/R0010501.pli:159: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1740** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010501Service.java:26`: RECEIVE MAP S001051 (mapset S001053) at src/R0010501.pli:170: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1741** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010501Service.java:27`: SEND MAP S001051 (mapset S001053) at src/R0010501.pli:352: no single BMS source defines it (candidates: none in the repository)
@@ -3916,12 +3916,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010520.pli`** -- porting ticket [`ai_agent_jobs/src__R0010520_port_ticket.md`](ai_agent_jobs/src__R0010520_port_ticket.md)
 
 - [ ] **WL-1751** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010520Controller.java:18` (`SrcR0010520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:66`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:66`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010601.pli`** -- porting ticket [`ai_agent_jobs/src__R0010601_port_ticket.md`](ai_agent_jobs/src__R0010601_port_ticket.md)
 
 - [ ] **WL-1752** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010601Controller.java:18` (`SrcR0010601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0019906, P0019908, P0019910, P0019912, S00106, S00120; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:44`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:44`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1753** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010601Service.java:27`: SEND MAP S001201 (mapset S001203) at src/R0010601.pli:160: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1754** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010601Service.java:28`: SEND MAP S001061 (mapset S001063) at src/R0010601.pli:168: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1755** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010601Service.java:29`: RECEIVE MAP S001061 (mapset S001063) at src/R0010601.pli:181: no single BMS source defines it (candidates: none in the repository)
@@ -3949,12 +3949,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010620.pli`** -- porting ticket [`ai_agent_jobs/src__R0010620_port_ticket.md`](ai_agent_jobs/src__R0010620_port_ticket.md)
 
 - [ ] **WL-1776** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010620Controller.java:18` (`SrcR0010620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0019906, P0019908, P0019910, P0019912, P0019913, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:96`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:96`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010801.pli`** -- porting ticket [`ai_agent_jobs/src__R0010801_port_ticket.md`](ai_agent_jobs/src__R0010801_port_ticket.md)
 
 - [ ] **WL-1777** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010801Controller.java:18` (`SrcR0010801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0019906, P0019908, P0019910, P0019912, S00108, S00120; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:52`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:52`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1778** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010801Service.java:27`: SEND MAP S001201 (mapset S001203) at src/R0010801.pli:91: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1779** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010801Service.java:28`: SEND MAP S001081 (mapset S001083) at src/R0010801.pli:98: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1780** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010801Service.java:29`: RECEIVE MAP S001081 (mapset S001083) at src/R0010801.pli:111: no single BMS source defines it (candidates: none in the repository)
@@ -3982,12 +3982,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0010820.pli`** -- porting ticket [`ai_agent_jobs/src__R0010820_port_ticket.md`](ai_agent_jobs/src__R0010820_port_ticket.md)
 
 - [ ] **WL-1801** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0010820Controller.java:18` (`SrcR0010820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:113`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:113`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011001.pli`** -- porting ticket [`ai_agent_jobs/src__R0011001_port_ticket.md`](ai_agent_jobs/src__R0011001_port_ticket.md)
 
 - [ ] **WL-1802** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011001Controller.java:18` (`SrcR0011001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0019906, P0019908, P0019910, P0019912, S00110, S00120; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:62`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:62`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1803** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011001Service.java:27`: SEND MAP S001201 (mapset S001203) at src/R0011001.pli:82: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1804** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011001Service.java:28`: SEND MAP S001101 (mapset S001103) at src/R0011001.pli:89: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1805** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011001Service.java:29`: RECEIVE MAP S001101 (mapset S001103) at src/R0011001.pli:102: no single BMS source defines it (candidates: none in the repository)
@@ -4020,12 +4020,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011020.pli`** -- porting ticket [`ai_agent_jobs/src__R0011020_port_ticket.md`](ai_agent_jobs/src__R0011020_port_ticket.md)
 
 - [ ] **WL-1831** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011020Controller.java:18` (`SrcR0011020Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:129`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:129`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011101.pli`** -- porting ticket [`ai_agent_jobs/src__R0011101_port_ticket.md`](ai_agent_jobs/src__R0011101_port_ticket.md)
 
 - [ ] **WL-1832** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011101Controller.java:18` (`SrcR0011101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, S00111; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:64`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:64`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1833** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011101Service.java:25`: SEND MAP S001111 (mapset S001113) at src/R0011101.pli:64: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1834** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011101Service.java:26`: RECEIVE MAP S001111 (mapset S001113) at src/R0011101.pli:75: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1835** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011101Service.java:27`: SEND MAP S001111 (mapset S001113) at src/R0011101.pli:128: no single BMS source defines it (candidates: none in the repository)
@@ -4043,12 +4043,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011120.pli`** -- porting ticket [`ai_agent_jobs/src__R0011120_port_ticket.md`](ai_agent_jobs/src__R0011120_port_ticket.md)
 
 - [ ] **WL-1846** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011120Controller.java:18` (`SrcR0011120Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:136`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:136`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011201.pli`** -- porting ticket [`ai_agent_jobs/src__R0011201_port_ticket.md`](ai_agent_jobs/src__R0011201_port_ticket.md)
 
 - [ ] **WL-1847** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011201Controller.java:18` (`SrcR0011201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011201, P0019906, P0019908, P0019910, P0019912, S00112; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:68`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:68`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1848** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011201Service.java:25`: SEND MAP S001121 (mapset S001123) at src/R0011201.pli:68: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1849** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011201Service.java:26`: RECEIVE MAP S001121 (mapset S001123) at src/R0011201.pli:79: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1850** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011201Service.java:27`: SEND MAP S001121 (mapset S001123) at src/R0011201.pli:167: no single BMS source defines it (candidates: none in the repository)
@@ -4065,12 +4065,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011220.pli`** -- porting ticket [`ai_agent_jobs/src__R0011220_port_ticket.md`](ai_agent_jobs/src__R0011220_port_ticket.md)
 
 - [ ] **WL-1860** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011220Controller.java:18` (`SrcR0011220Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011201, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:150`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:150`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011301.pli`** -- porting ticket [`ai_agent_jobs/src__R0011301_port_ticket.md`](ai_agent_jobs/src__R0011301_port_ticket.md)
 
 - [ ] **WL-1861** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011301Controller.java:18` (`SrcR0011301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011301, P0019906, P0019908, P0019910, P0019912, S00113; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:75`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:75`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1862** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011301Service.java:25`: RECEIVE MAP S001132 (mapset S001133) at src/R0011301.pli:129: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1863** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011301Service.java:26`: RECEIVE MAP S001133 (mapset S001133) at src/R0011301.pli:148: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1864** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011301Service.java:27`: RECEIVE MAP S001134 (mapset S001133) at src/R0011301.pli:167: no single BMS source defines it (candidates: none in the repository)
@@ -4097,7 +4097,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011401.pli`** -- porting ticket [`ai_agent_jobs/src__R0011401_port_ticket.md`](ai_agent_jobs/src__R0011401_port_ticket.md)
 
 - [ ] **WL-1881** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011401Controller.java:18` (`SrcR0011401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0019906, P0019908, P0019910, P0019912, S00114; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:77`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:77`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1882** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011401Service.java:25`: SEND MAP S001141 (mapset S001143) at src/R0011401.pli:64: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1883** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011401Service.java:26`: RECEIVE MAP S001141 (mapset S001143) at src/R0011401.pli:75: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1884** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011401Service.java:27`: SEND MAP S001141 (mapset S001143) at src/R0011401.pli:157: no single BMS source defines it (candidates: none in the repository)
@@ -4114,12 +4114,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011420.pli`** -- porting ticket [`ai_agent_jobs/src__R0011420_port_ticket.md`](ai_agent_jobs/src__R0011420_port_ticket.md)
 
 - [ ] **WL-1894** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011420Controller.java:18` (`SrcR0011420Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:171`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:171`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011501.pli`** -- porting ticket [`ai_agent_jobs/src__R0011501_port_ticket.md`](ai_agent_jobs/src__R0011501_port_ticket.md)
 
 - [ ] **WL-1895** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011501Controller.java:18` (`SrcR0011501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011501, P0019906, P0019908, P0019910, P0019912, S00115; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:81`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:81`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1896** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011501Service.java:21`: SEND MAP S001151 (mapset S001153) at src/R0011501.pli:75: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1897** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011501Service.java:22`: RECEIVE MAP S001151 (mapset S001153) at src/R0011501.pli:85: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1898** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011501Service.java:23`: SEND MAP S001151 (mapset S001153) at src/R0011501.pli:141: no single BMS source defines it (candidates: none in the repository)
@@ -4132,14 +4132,14 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011520.pli`** -- porting ticket [`ai_agent_jobs/src__R0011520_port_ticket.md`](ai_agent_jobs/src__R0011520_port_ticket.md)
 
 - [ ] **WL-1904** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011520Controller.java:18` (`SrcR0011520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011301, P0011501, P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019927, P0019929, P0019940, P0019952; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:192`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0012001.pli:198`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001NO10.pli:901`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:192`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0012001.pli:198`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001NO10.pli:901`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011601.pli`** -- porting ticket [`ai_agent_jobs/src__R0011601_port_ticket.md`](ai_agent_jobs/src__R0011601_port_ticket.md)
 
 - [ ] **WL-1905** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011601Controller.java:18` (`SrcR0011601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011601, P0019906, P0019908, P0019910, P0019912, S00116; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:83`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:83`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1906** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011601Service.java:25`: RECEIVE MAP S001161 (mapset S001163) at src/R0011601.pli:76: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1907** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011601Service.java:26`: SEND MAP S001161 (mapset S001163) at src/R0011601.pli:130: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1908** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011601Service.java:27`: SEND MAP S001161 (mapset S001163) at src/R0011601.pli:132: no single BMS source defines it (candidates: none in the repository)
@@ -4155,12 +4155,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011620.pli`** -- porting ticket [`ai_agent_jobs/src__R0011620_port_ticket.md`](ai_agent_jobs/src__R0011620_port_ticket.md)
 
 - [ ] **WL-1917** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011620Controller.java:18` (`SrcR0011620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011601, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:181`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:181`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011701.pli`** -- porting ticket [`ai_agent_jobs/src__R0011701_port_ticket.md`](ai_agent_jobs/src__R0011701_port_ticket.md)
 
 - [ ] **WL-1918** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011701Controller.java:18` (`SrcR0011701Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0019906, P0019908, P0019910, P0019912, S00117; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:85`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:85`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1919** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011701Service.java:25`: SEND MAP S001171 (mapset S001173) at src/R0011701.pli:64: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1920** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011701Service.java:26`: RECEIVE MAP S001171 (mapset S001173) at src/R0011701.pli:77: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1921** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011701Service.java:27`: SEND MAP S001171 (mapset S001173) at src/R0011701.pli:132: no single BMS source defines it (candidates: none in the repository)
@@ -4177,7 +4177,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011720.pli`** -- porting ticket [`ai_agent_jobs/src__R0011720_port_ticket.md`](ai_agent_jobs/src__R0011720_port_ticket.md)
 
 - [ ] **WL-1931** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011720Controller.java:18` (`SrcR0011720Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:187`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:187`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011801.pli`** -- porting ticket [`ai_agent_jobs/src__R0011801_port_ticket.md`](ai_agent_jobs/src__R0011801_port_ticket.md)
 
@@ -4192,13 +4192,13 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011820.pli`** -- porting ticket [`ai_agent_jobs/src__R0011820_port_ticket.md`](ai_agent_jobs/src__R0011820_port_ticket.md)
 
 - [ ] **WL-1939** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011820Controller.java:18` (`SrcR0011820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011801, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:217`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0012002.pli:133`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:217`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0012002.pli:133`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011831.pli`** -- porting ticket [`ai_agent_jobs/src__R0011831_port_ticket.md`](ai_agent_jobs/src__R0011831_port_ticket.md)
 
 - [ ] **WL-1940** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011831Controller.java:18` (`SrcR0011831Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011831, P0019906, P0019908, P0019910, P0019912, S00183; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:42`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:42`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1941** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011831Service.java:24`: SEND MAP S001831 (mapset S001833) at src/R0011831.pli:118: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1942** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011831Service.java:25`: RECEIVE MAP S001831 (mapset S001833) at src/R0011831.pli:128: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1943** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011831Service.java:26`: SEND MAP S001831 (mapset S001833) at src/R0011831.pli:197: no single BMS source defines it (candidates: none in the repository)
@@ -4211,12 +4211,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011840.pli`** -- porting ticket [`ai_agent_jobs/src__R0011840_port_ticket.md`](ai_agent_jobs/src__R0011840_port_ticket.md)
 
 - [ ] **WL-1949** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011840Controller.java:18` (`SrcR0011840Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011831, P0019906, P0019908, P0019910, P0019912, P0019913, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:119`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:119`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0011901.pli`** -- porting ticket [`ai_agent_jobs/src__R0011901_port_ticket.md`](ai_agent_jobs/src__R0011901_port_ticket.md)
 
 - [ ] **WL-1950** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011901Controller.java:18` (`SrcR0011901Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011901, P0019906, P0019908, P0019910, P0019912, S00119; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:38`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:38`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1951** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011901Service.java:25`: SEND MAP S001191 (mapset S001193) at src/R0011901.pli:147: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1952** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011901Service.java:26`: RECEIVE MAP S001191 (mapset S001193) at src/R0011901.pli:158: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1953** `src/main/java/com/gitgalaxy/modernized/service/SrcR0011901Service.java:27`: SEND MAP S001191 (mapset S001193) at src/R0011901.pli:281: no single BMS source defines it (candidates: none in the repository)
@@ -4233,28 +4233,28 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0011920.pli`** -- porting ticket [`ai_agent_jobs/src__R0011920_port_ticket.md`](ai_agent_jobs/src__R0011920_port_ticket.md)
 
 - [ ] **WL-1963** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0011920Controller.java:18` (`SrcR0011920Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011901, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:80`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:80`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0012001.pli`** -- porting ticket [`ai_agent_jobs/src__R0012001_port_ticket.md`](ai_agent_jobs/src__R0012001_port_ticket.md)
 
 - [ ] **WL-1964** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0012001Controller.java:18` (`SrcR0012001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019906, P0019908, P0019910, P0019912, P0019924, P0019925, S00118; no resolved caller passes a COMMAREA
-  - fact: `src/R0010401.pli:238`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010480.pli:3222`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011501.pli:176`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010401.pli:238`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010480.pli:3222`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011501.pli:176`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1965** `src/main/java/com/gitgalaxy/modernized/service/SrcR0012001Service.java:25`: SEND MAP S001181 (mapset S001183) at src/R0012001.pli:336: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1966** `src/main/java/com/gitgalaxy/modernized/service/SrcR0012001Service.java:26`: SEND MAP S001181 (mapset S001183) at src/R0012001.pli:341: no single BMS source defines it (candidates: none in the repository)
 
 **`src/R0012002.pli`** -- porting ticket [`ai_agent_jobs/src__R0012002_port_ticket.md`](ai_agent_jobs/src__R0012002_port_ticket.md)
 
 - [ ] **WL-1967** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0012002Controller.java:18` (`SrcR0012002Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019906, P0019908, P0019910, P0019912, P0019924, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/R0012301.pli:883`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0019A03.pli:76`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012301.pli:883`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0019A03.pli:76`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0012010.pli`** -- porting ticket [`ai_agent_jobs/R0012010_port_ticket.md`](ai_agent_jobs/R0012010_port_ticket.md)
 
 - [ ] **WL-1968** `src/main/java/com/gitgalaxy/modernized/controller/R0012010Controller.java:18` (`R0012010Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011601, P0011701, P0011901, P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019927, P0019929, P0019940, P0019952, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, P001U601, P001U801, P001UC01, P001UE01, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:182`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001NO10.pli:887`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:182`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001NO10.pli:887`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0012101.pli`** -- porting ticket [`ai_agent_jobs/R0012101_port_ticket.md`](ai_agent_jobs/R0012101_port_ticket.md)
 
@@ -4269,8 +4269,8 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0012201.pli`** -- porting ticket [`ai_agent_jobs/src__R0012201_port_ticket.md`](ai_agent_jobs/src__R0012201_port_ticket.md)
 
 - [ ] **WL-1976** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0012201Controller.java:18` (`SrcR0012201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0011001, P0011101, P0011601, P0019906, P0019908, P0019910, P0019912, P001N801, P001NB01, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:205`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001NO10.pli:907`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:205`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001NO10.pli:907`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0012301.pli`** -- porting ticket [`ai_agent_jobs/R0012301_port_ticket.md`](ai_agent_jobs/R0012301_port_ticket.md)
 
@@ -4285,9 +4285,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0013001.pli`** -- porting ticket [`ai_agent_jobs/src__R0013001_port_ticket.md`](ai_agent_jobs/src__R0013001_port_ticket.md)
 
 - [ ] **WL-1984** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0013001Controller.java:18` (`SrcR0013001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, S00101; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:248`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0012201.pli:299`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0012201.pli:341`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:248`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0012201.pli:299`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0012201.pli:341`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-1985** `src/main/java/com/gitgalaxy/modernized/service/SrcR0013001Service.java:22`: SEND MAP S001014 (mapset S001013) at src/R0013001.pli:711: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1986** `src/main/java/com/gitgalaxy/modernized/service/SrcR0013001Service.java:23`: SEND MAP S001014 (mapset S001013) at src/R0013001.pli:721: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-1987** `src/main/java/com/gitgalaxy/modernized/service/SrcR0013001Service.java:24`: SEND MAP S001014 (mapset S001013) at src/R0013001.pli:905: no single BMS source defines it (candidates: none in the repository)
@@ -4297,172 +4297,172 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0013101.pli`** -- porting ticket [`ai_agent_jobs/src__R0013101_port_ticket.md`](ai_agent_jobs/src__R0013101_port_ticket.md)
 
 - [ ] **WL-1990** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0013101Controller.java:18` (`SrcR0013101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0011901, P0012002, P0012003, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P001N501, P001N601, P001U601, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/R0010451.pli:124`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010451.pli:245`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011720.pli:647`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010451.pli:124`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010451.pli:245`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011720.pli:647`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0013110.pli`** -- porting ticket [`ai_agent_jobs/src__R0013110_port_ticket.md`](ai_agent_jobs/src__R0013110_port_ticket.md)
 
 - [ ] **WL-1991** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0013110Controller.java:18` (`SrcR0013110Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921, P0019928, P0019930; no resolved caller passes a COMMAREA
-  - fact: `src/R0010410.pli:5566`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010410.pli:5584`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010430.pli:1388`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5566`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010410.pli:5584`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010430.pli:1388`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0013501.pli`** -- porting ticket [`ai_agent_jobs/src__R0013501_port_ticket.md`](ai_agent_jobs/src__R0013501_port_ticket.md)
 
 - [ ] **WL-1992** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0013501Controller.java:18` (`SrcR0013501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013001.pli:267`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013001.pli:267`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0013520.pli`** -- porting ticket [`ai_agent_jobs/src__R0013520_port_ticket.md`](ai_agent_jobs/src__R0013520_port_ticket.md)
 
 - [ ] **WL-1993** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0013520Controller.java:18` (`SrcR0013520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0011001, P0011101, P0011201, P0011401, P0011701, P0011901, P0019906, P0019908, P0019910, P0019912, P0019921, P001N501, P001N601, P001NB01, P001NC01, P001U601, P001UC01, P001UE01, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/R0013501.pli:63`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013601.pli:56`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013501.pli:63`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013601.pli:56`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0013601.pli`** -- porting ticket [`ai_agent_jobs/src__R0013601_port_ticket.md`](ai_agent_jobs/src__R0013601_port_ticket.md)
 
 - [ ] **WL-1994** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0013601Controller.java:18` (`SrcR0013601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019908, P0019910, P0019911, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0013001.pli:274`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013001.pli:274`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014001.pli`** -- porting ticket [`ai_agent_jobs/src__R0014001_port_ticket.md`](ai_agent_jobs/src__R0014001_port_ticket.md)
 
 - [ ] **WL-1995** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014001Controller.java:18` (`SrcR0014001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/R0011820.pli:340`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013001.pli:311`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013001.pli:991`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0011820.pli:340`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013001.pli:311`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013001.pli:991`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014101.pli`** -- porting ticket [`ai_agent_jobs/src__R0014101_port_ticket.md`](ai_agent_jobs/src__R0014101_port_ticket.md)
 
 - [ ] **WL-1996** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014101Controller.java:18` (`SrcR0014101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010801, P0011401, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P0019980, P001N501, P001N801, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:260`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:260`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014141.pli`** -- porting ticket [`ai_agent_jobs/src__R0014141_port_ticket.md`](ai_agent_jobs/src__R0014141_port_ticket.md)
 
 - [ ] **WL-1997** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014141Controller.java:18` (`SrcR0014141Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924; no resolved caller passes a COMMAREA
-  - fact: `src/R0014131.pli:120`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014131.pli:221`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014231.pli:72`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014131.pli:120`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014131.pli:221`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014231.pli:72`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014201.pli`** -- porting ticket [`ai_agent_jobs/src__R0014201_port_ticket.md`](ai_agent_jobs/src__R0014201_port_ticket.md)
 
 - [ ] **WL-1998** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014201Controller.java:18` (`SrcR0014201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0011401, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019980, P001N501; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:270`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:309`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:438`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:270`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:309`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:438`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014251.pli`** -- porting ticket [`ai_agent_jobs/src__R0014251_port_ticket.md`](ai_agent_jobs/src__R0014251_port_ticket.md)
 
 - [ ] **WL-1999** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014251Controller.java:18` (`SrcR0014251Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011401, P0011901, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019980; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:321`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:450`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:478`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:321`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:450`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:478`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014270.pli`** -- porting ticket [`ai_agent_jobs/R0014270_port_ticket.md`](ai_agent_jobs/R0014270_port_ticket.md)
 
 - [ ] **WL-2000** `src/main/java/com/gitgalaxy/modernized/controller/R0014270Controller.java:18` (`R0014270Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P0019939, P0019966; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:834`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:859`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:834`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:859`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014301.pli`** -- porting ticket [`ai_agent_jobs/src__R0014301_port_ticket.md`](ai_agent_jobs/src__R0014301_port_ticket.md)
 
 - [ ] **WL-2001** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014301Controller.java:18` (`SrcR0014301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010801, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001N801, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:348`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:348`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014370.pli`** -- porting ticket [`ai_agent_jobs/src__R0014370_port_ticket.md`](ai_agent_jobs/src__R0014370_port_ticket.md)
 
 - [ ] **WL-2002** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014370Controller.java:18` (`SrcR0014370Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019980, P0019985; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:800`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:816`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:800`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:816`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014401.pli`** -- porting ticket [`ai_agent_jobs/src__R0014401_port_ticket.md`](ai_agent_jobs/src__R0014401_port_ticket.md)
 
 - [ ] **WL-2003** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014401Controller.java:18` (`SrcR0014401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001N601, P001U601; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:330`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:407`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:459`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:330`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:407`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:459`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014470.pli`** -- porting ticket [`ai_agent_jobs/src__R0014470_port_ticket.md`](ai_agent_jobs/src__R0014470_port_ticket.md)
 
 - [ ] **WL-2004** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014470Controller.java:18` (`SrcR0014470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019980, P0019985; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:718`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:753`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:718`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:753`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014501.pli`** -- porting ticket [`ai_agent_jobs/src__R0014501_port_ticket.md`](ai_agent_jobs/src__R0014501_port_ticket.md)
 
 - [ ] **WL-2005** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014501Controller.java:18` (`SrcR0014501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010601, P0010801, P0014002, P0014003, P0014009, P0019906, P0019908, P0019912, P0019921, P0019924, P0019925, P001N601, P001N801, P001U601, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:399`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014001.pli:551`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:399`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014001.pli:551`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014601.pli`** -- porting ticket [`ai_agent_jobs/src__R0014601_port_ticket.md`](ai_agent_jobs/src__R0014601_port_ticket.md)
 
 - [ ] **WL-2006** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014601Controller.java:18` (`SrcR0014601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019912, P0019921, P001N901; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:356`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:356`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014701.pli`** -- porting ticket [`ai_agent_jobs/src__R0014701_port_ticket.md`](ai_agent_jobs/src__R0014701_port_ticket.md)
 
 - [ ] **WL-2007** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014701Controller.java:18` (`SrcR0014701Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011001, P0014002, P0014003, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:372`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:372`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014801.pli`** -- porting ticket [`ai_agent_jobs/src__R0014801_port_ticket.md`](ai_agent_jobs/src__R0014801_port_ticket.md)
 
 - [ ] **WL-2008** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014801Controller.java:18` (`SrcR0014801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011101, P0019906, P0019908, P0019910, P0019912, P0019921, P001NB01; no resolved caller passes a COMMAREA
-  - fact: `src/R0014001.pli:388`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0014001.pli:388`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0014901.pli`** -- porting ticket [`ai_agent_jobs/src__R0014901_port_ticket.md`](ai_agent_jobs/src__R0014901_port_ticket.md)
 
 - [ ] **WL-2009** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0014901Controller.java:18` (`SrcR0014901Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0014003, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/R0010451.pli:547`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011820.pli:364`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013001.pli:539`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010451.pli:547`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011820.pli:364`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013001.pli:539`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015101.pli`** -- porting ticket [`ai_agent_jobs/src__R0015101_port_ticket.md`](ai_agent_jobs/src__R0015101_port_ticket.md)
 
 - [ ] **WL-2010** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015101Controller.java:18` (`SrcR0015101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R001I601.pli:307`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R001I601.pli:307`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015201.pli`** -- porting ticket [`ai_agent_jobs/src__R0015201_port_ticket.md`](ai_agent_jobs/src__R0015201_port_ticket.md)
 
 - [ ] **WL-2011** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015201Controller.java:18` (`SrcR0015201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0010410.pli:5353`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010410.pli:5427`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010452.pli:85`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5353`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010410.pli:5427`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010452.pli:85`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015301.pli`** -- porting ticket [`ai_agent_jobs/src__R0015301_port_ticket.md`](ai_agent_jobs/src__R0015301_port_ticket.md)
 
 - [ ] **WL-2012** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015301Controller.java:18` (`SrcR0015301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012001, P0012002, P0012003, P0019906, P0019908, P0019910, P0019911, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0013001.pli:671`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0016101.pli:279`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0016101.pli:286`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013001.pli:671`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0016101.pli:279`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0016101.pli:286`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015401.pli`** -- porting ticket [`ai_agent_jobs/src__R0015401_port_ticket.md`](ai_agent_jobs/src__R0015401_port_ticket.md)
 
 - [ ] **WL-2013** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015401Controller.java:18` (`SrcR0015401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921, P0019928, P0019931, P0019939; no resolved caller passes a COMMAREA
-  - fact: `src/R0010451.pli:573`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010452.pli:353`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0011820.pli:378`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010451.pli:573`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010452.pli:353`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0011820.pli:378`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015411.pli`** -- porting ticket [`ai_agent_jobs/src__R0015411_port_ticket.md`](ai_agent_jobs/src__R0015411_port_ticket.md)
 
 - [ ] **WL-2014** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015411Controller.java:18` (`SrcR0015411Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013001.pli:404`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013001.pli:404`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015501.pli`** -- porting ticket [`ai_agent_jobs/src__R0015501_port_ticket.md`](ai_agent_jobs/src__R0015501_port_ticket.md)
 
 - [ ] **WL-2015** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015501Controller.java:18` (`SrcR0015501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019912, P0019913, P0019929, P0019931; no resolved caller passes a COMMAREA
-  - fact: `src/R0010451.pli:480`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010452.pli:381`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010622.pli:155`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010451.pli:480`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010452.pli:381`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010622.pli:155`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015502.pli`** -- porting ticket [`ai_agent_jobs/src__R0015502_port_ticket.md`](ai_agent_jobs/src__R0015502_port_ticket.md)
 
 - [ ] **WL-2016** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015502Controller.java:18` (`SrcR0015502Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019912, P0019913; no resolved caller passes a COMMAREA
-  - fact: `src/R0010452.pli:376`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010452.pli:376`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015601.pli`** -- porting ticket [`ai_agent_jobs/src__R0015601_port_ticket.md`](ai_agent_jobs/src__R0015601_port_ticket.md)
 
 - [ ] **WL-2017** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0015601Controller.java:18` (`SrcR0015601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013110.pli:234`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0015201.pli:272`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013110.pli:234`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0015201.pli:272`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0015602.pli`** -- porting ticket [`ai_agent_jobs/src__R0015602_port_ticket.md`](ai_agent_jobs/src__R0015602_port_ticket.md)
 
@@ -4471,64 +4471,64 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0016001.pli`** -- porting ticket [`ai_agent_jobs/src__R0016001_port_ticket.md`](ai_agent_jobs/src__R0016001_port_ticket.md)
 
 - [ ] **WL-2019** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0016001Controller.java:18` (`SrcR0016001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0016001, P0016201, P0016202, P0016203, P0016204, P0016205, P0016206, P0016207, P0016208, P0016209, P0016210, P0016211, P0016214, P0016215, P0016216, P0016217, P0016219, P0016220, P0019906, P0019908, P0019911, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0013001.pli:444`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014901.pli:564`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0014901.pli:574`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013001.pli:444`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014901.pli:564`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0014901.pli:574`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0016101.pli`** -- porting ticket [`ai_agent_jobs/src__R0016101_port_ticket.md`](ai_agent_jobs/src__R0016101_port_ticket.md)
 
 - [ ] **WL-2020** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0016101Controller.java:18` (`SrcR0016101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010701, P0012002, P0012003, P0016001, P0016201, P0016202, P0016204, P0016212, P0016213, P0016216, P0019906, P0019908, P0019910, P0019911, P0019912, P0019927; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:210`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:210`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0016201.pli`** -- porting ticket [`ai_agent_jobs/src__R0016201_port_ticket.md`](ai_agent_jobs/src__R0016201_port_ticket.md)
 
 - [ ] **WL-2021** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0016201Controller.java:18` (`SrcR0016201Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0016201, P0016202, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0010452.pli:424`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010452.pli:447`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010452.pli:424`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010452.pli:447`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0016301.pli`** -- porting ticket [`ai_agent_jobs/src__R0016301_port_ticket.md`](ai_agent_jobs/src__R0016301_port_ticket.md)
 
 - [ ] **WL-2022** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0016301Controller.java:18` (`SrcR0016301Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0016201, P0016202, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0010451.pli:498`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010451.pli:498`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0016401.pli`** -- porting ticket [`ai_agent_jobs/src__R0016401_port_ticket.md`](ai_agent_jobs/src__R0016401_port_ticket.md)
 
 - [ ] **WL-2023** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0016401Controller.java:18` (`SrcR0016401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0010452.pli:416`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010452.pli:439`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0019951.pli:275`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010452.pli:416`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010452.pli:439`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0019951.pli:275`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0016501.pli`** -- porting ticket [`ai_agent_jobs/src__R0016501_port_ticket.md`](ai_agent_jobs/src__R0016501_port_ticket.md)
 
 - [ ] **WL-2024** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0016501Controller.java:18` (`SrcR0016501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0011701, P0012002, P0012003, P0016001, P0016201, P0016202, P0016212, P0016213, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:237`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001NO10.pli:922`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:237`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001NO10.pli:922`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0016601.pli`** -- porting ticket [`ai_agent_jobs/src__R0016601_port_ticket.md`](ai_agent_jobs/src__R0016601_port_ticket.md)
 
 - [ ] **WL-2025** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0016601Controller.java:18` (`SrcR0016601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0016201, P0016202, P0019906, P0019908, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0016022.pli:429`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0016022.pli:2187`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0016023.pli:1035`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0016022.pli:429`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0016022.pli:2187`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0016023.pli:1035`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0017001.pli`** -- porting ticket [`ai_agent_jobs/src__R0017001_port_ticket.md`](ai_agent_jobs/src__R0017001_port_ticket.md)
 
 - [ ] **WL-2026** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0017001Controller.java:18` (`SrcR0017001Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014003, P0014009, P0019001, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925; no resolved caller passes a COMMAREA
-  - fact: `src/R0011820.pli:351`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013001.pli:334`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013001.pli:377`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0011820.pli:351`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013001.pli:334`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013001.pli:377`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0017101.pli`** -- porting ticket [`ai_agent_jobs/src__R0017101_port_ticket.md`](ai_agent_jobs/src__R0017101_port_ticket.md)
 
 - [ ] **WL-2027** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0017101Controller.java:18` (`SrcR0017101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019001, P0019014, P0019906, P0019908, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0011820.pli:391`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0013001.pli:697`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0019951.pli:305`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0011820.pli:391`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0013001.pli:697`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0019951.pli:305`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0018010.pli`** -- porting ticket [`ai_agent_jobs/R0018010_port_ticket.md`](ai_agent_jobs/R0018010_port_ticket.md)
 
 - [ ] **WL-2028** `src/main/java/com/gitgalaxy/modernized/controller/R0018010Controller.java:18` (`R0018010Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0018011, P0018012, P0018013, P0018014, P0018015, P0019906, P0019908, P0019910, P0019912, P0019913, S001D8; no resolved caller passes a COMMAREA
-  - fact: `src/R0010420.pli:120`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010420.pli:120`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2029** `src/main/java/com/gitgalaxy/modernized/service/R0018010Service.java:31`: SEND MAP S001D81 (mapset S001D83) at src/R0018010.pli:389: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2030** `src/main/java/com/gitgalaxy/modernized/service/R0018010Service.java:32`: RECEIVE MAP S001D81 (mapset S001D83) at src/R0018010.pli:407: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2031** `src/main/java/com/gitgalaxy/modernized/service/R0018010Service.java:33`: SEND MAP S001D82 (mapset S001D83) at src/R0018010.pli:588: no single BMS source defines it (candidates: none in the repository)
@@ -4543,25 +4543,25 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0018012.pli`** -- porting ticket [`ai_agent_jobs/R0018012_port_ticket.md`](ai_agent_jobs/R0018012_port_ticket.md)
 
 - [ ] **WL-2039** `src/main/java/com/gitgalaxy/modernized/controller/R0018012Controller.java:18` (`R0018012Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913; no resolved caller passes a COMMAREA
-  - fact: `src/R0018010.pli:1249`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018010.pli:1249`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0018021.pli`** -- porting ticket [`ai_agent_jobs/R0018021_port_ticket.md`](ai_agent_jobs/R0018021_port_ticket.md)
 
 - [ ] **WL-2040** `src/main/java/com/gitgalaxy/modernized/controller/R0018021Controller.java:18` (`R0018021Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0018011, P0018201, P0019906, P0019908, P0019910, P0019912; no resolved caller passes a COMMAREA
-  - fact: `src/R0018010.pli:1158`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018010.pli:1158`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0018090.pli`** -- porting ticket [`ai_agent_jobs/R0018090_port_ticket.md`](ai_agent_jobs/R0018090_port_ticket.md)
 
 - [ ] **WL-2041** `src/main/java/com/gitgalaxy/modernized/controller/R0018090Controller.java:18` (`R0018090Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010701, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011601, P0011701, P0011831, P0011901, P0012002, P0012003, P0018201, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, P001U601, P001U801, P001UC01, P001UE01, P001UJ01, S00101; no resolved caller passes a COMMAREA
-  - fact: `src/R0010450.pli:540`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010450.pli:652`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010450.pli:540`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010450.pli:652`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2042** `src/main/java/com/gitgalaxy/modernized/service/R0018090Service.java:20`: SEND MAP S00101E (mapset S001013) at src/R0018090.pli:1804: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2043** `src/main/java/com/gitgalaxy/modernized/service/R0018090Service.java:21`: SEND MAP S00101E (mapset S001013) at src/R0018090.pli:1817: no single BMS source defines it (candidates: none in the repository)
 
 **`src/R0018A12.pli`** -- porting ticket [`ai_agent_jobs/R0018A12_port_ticket.md`](ai_agent_jobs/R0018A12_port_ticket.md)
 
 - [ ] **WL-2044** `src/main/java/com/gitgalaxy/modernized/controller/R0018a12Controller.java:18` (`R0018a12Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0018012.pli:196`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018012.pli:196`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2045** `src/main/java/com/gitgalaxy/modernized/service/R0018a12Service.java:21`: SEND MAP ÅTTELI (mapset S001F13) at src/R0018A12.pli:151: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2046** `src/main/java/com/gitgalaxy/modernized/service/R0018a12Service.java:22`: SEND MAP S001051 (mapset S001F13) at src/R0018A12.pli:169: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2047** `src/main/java/com/gitgalaxy/modernized/service/R0018a12Service.java:23`: SEND MAP S001191 (mapset S001F13) at src/R0018A12.pli:177: no single BMS source defines it (candidates: none in the repository)
@@ -4584,7 +4584,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0018B12.pli`** -- porting ticket [`ai_agent_jobs/R0018B12_port_ticket.md`](ai_agent_jobs/R0018B12_port_ticket.md)
 
 - [ ] **WL-2063** `src/main/java/com/gitgalaxy/modernized/controller/R0018b12Controller.java:18` (`R0018b12Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0018012.pli:202`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018012.pli:202`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2064** `src/main/java/com/gitgalaxy/modernized/service/R0018b12Service.java:21`: SEND MAP ÅTTELI (mapset S001F23) at src/R0018B12.pli:153: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2065** `src/main/java/com/gitgalaxy/modernized/service/R0018b12Service.java:22`: SEND MAP S001N51 (mapset S001F23) at src/R0018B12.pli:169: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2066** `src/main/java/com/gitgalaxy/modernized/service/R0018b12Service.java:23`: SEND MAP S001N61 (mapset S001F23) at src/R0018B12.pli:177: no single BMS source defines it (candidates: none in the repository)
@@ -4599,7 +4599,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0018C12.pli`** -- porting ticket [`ai_agent_jobs/R0018C12_port_ticket.md`](ai_agent_jobs/R0018C12_port_ticket.md)
 
 - [ ] **WL-2074** `src/main/java/com/gitgalaxy/modernized/controller/R0018c12Controller.java:18` (`R0018c12Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0018012.pli:207`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018012.pli:207`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2075** `src/main/java/com/gitgalaxy/modernized/service/R0018c12Service.java:21`: SEND MAP ÅTTELI (mapset S001F33) at src/R0018C12.pli:127: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2076** `src/main/java/com/gitgalaxy/modernized/service/R0018c12Service.java:22`: SEND MAP S001UJ1 (mapset S001F33) at src/R0018C12.pli:146: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2077** `src/main/java/com/gitgalaxy/modernized/service/R0018c12Service.java:23`: SEND MAP S001U61 (mapset S001F33) at src/R0018C12.pli:155: no single BMS source defines it (candidates: none in the repository)
@@ -4616,14 +4616,14 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019928.pli`** -- porting ticket [`ai_agent_jobs/src__R0019928_port_ticket.md`](ai_agent_jobs/src__R0019928_port_ticket.md)
 
 - [ ] **WL-2087** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019928Controller.java:18` (`SrcR0019928Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019911, P0019912, P0019921; no resolved caller passes a COMMAREA
-  - fact: `src/R0010520.pli:436`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010520.pli:542`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010620.pli:576`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010520.pli:436`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010520.pli:542`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010620.pli:576`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0019A01.pli`** -- porting ticket [`ai_agent_jobs/R0019A01_port_ticket.md`](ai_agent_jobs/R0019A01_port_ticket.md)
 
 - [ ] **WL-2088** `src/main/java/com/gitgalaxy/modernized/controller/R0019a01Controller.java:18` (`R0019a01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019A01, S0019A; no resolved caller passes a COMMAREA
-  - fact: `src/R0010426.pli:122`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010426.pli:122`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2089** `src/main/java/com/gitgalaxy/modernized/service/R0019a01Service.java:26`: SEND MAP S0019A1 (mapset S0019A3) at src/R0019A01.pli:112: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2090** `src/main/java/com/gitgalaxy/modernized/service/R0019a01Service.java:27`: RECEIVE MAP S0019A1 (mapset S0019A3) at src/R0019A01.pli:122: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2091** `src/main/java/com/gitgalaxy/modernized/service/R0019a01Service.java:28`: SEND MAP S0019A1 (mapset S0019A3) at src/R0019A01.pli:173: no single BMS source defines it (candidates: none in the repository)
@@ -4634,8 +4634,8 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019D70.pli`** -- porting ticket [`ai_agent_jobs/src__R0019D70_port_ticket.md`](ai_agent_jobs/src__R0019D70_port_ticket.md)
 
 - [ ] **WL-2095** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019d70Controller.java:18` (`SrcR0019d70Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925, S0019D; no resolved caller passes a COMMAREA
-  - fact: `src/R0010421.pli:78`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010426.pli:93`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010421.pli:78`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010426.pli:93`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2096** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019d70Service.java:29`: SEND MAP S0019D (mapset S0019D3) at src/R0019D70.pli:218: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2097** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019d70Service.java:30`: RECEIVE MAP S0019D (mapset S0019D3) at src/R0019D70.pli:224: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2098** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019d70Service.java:31`: SEND MAP S0019D (mapset S0019D3) at src/R0019D70.pli:291: no single BMS source defines it (candidates: none in the repository)
@@ -4646,7 +4646,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019E01.pli`** -- porting ticket [`ai_agent_jobs/R0019E01_port_ticket.md`](ai_agent_jobs/R0019E01_port_ticket.md)
 
 - [ ] **WL-2102** `src/main/java/com/gitgalaxy/modernized/controller/R0019e01Controller.java:18` (`R0019e01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925, P0019940, P0019941, P0019942, P0019943, P0019944, P0019945, P0019946, P0019947, P0019948, P0019949, P0019950, P0019951, P0019952, P0019960, P0019967, P0019968, P0019E01, P0019N41, P0019N42, P0019N44, P0019N45, P0019N46, P0019N47, P0019N48, P0019U42, P0019U45, P0019U49, P0019U67, S0019E; no resolved caller passes a COMMAREA
-  - fact: `src/R0010426.pli:101`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010426.pli:101`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2103** `src/main/java/com/gitgalaxy/modernized/service/R0019e01Service.java:32`: SEND MAP S0019E1 (mapset S0019E3) at src/R0019E01.pli:698: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2104** `src/main/java/com/gitgalaxy/modernized/service/R0019e01Service.java:33`: RECEIVE MAP S0019E1 (mapset S0019E3) at src/R0019E01.pli:706: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2105** `src/main/java/com/gitgalaxy/modernized/service/R0019e01Service.java:34`: SEND MAP S0019E1 (mapset S0019E3) at src/R0019E01.pli:823: no single BMS source defines it (candidates: none in the repository)
@@ -4662,8 +4662,8 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019F01.pli`** -- porting ticket [`ai_agent_jobs/src__R0019F01_port_ticket.md`](ai_agent_jobs/src__R0019F01_port_ticket.md)
 
 - [ ] **WL-2111** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019f01Controller.java:18` (`SrcR0019f01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019911, P0019912, P0019921, P0019924, P0019925, P001992G, P0019930, P0019931, S0019F; no resolved caller passes a COMMAREA
-  - fact: `src/R0010421.pli:74`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010426.pli:89`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010421.pli:74`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010426.pli:89`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2112** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019f01Service.java:33`: SEND MAP S0019F (mapset S0019F3) at src/R0019F01.pli:360: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2113** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019f01Service.java:34`: RECEIVE MAP S0019F (mapset S0019F3) at src/R0019F01.pli:366: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2114** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019f01Service.java:35`: SEND MAP S0019F (mapset S0019F3) at src/R0019F01.pli:473: no single BMS source defines it (candidates: none in the repository)
@@ -4674,8 +4674,8 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019H01.pli`** -- porting ticket [`ai_agent_jobs/src__R0019H01_port_ticket.md`](ai_agent_jobs/src__R0019H01_port_ticket.md)
 
 - [ ] **WL-2118** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019h01Controller.java:18` (`SrcR0019h01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001992G, P0019930, P0019H90, S0011H; no resolved caller passes a COMMAREA
-  - fact: `src/R0010421.pli:82`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R0010426.pli:97`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010421.pli:82`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R0010426.pli:97`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2119** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019h01Service.java:42`: SEND MAP S0011H (mapset S0011H3) at src/R0019H01.pli:503: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2120** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019h01Service.java:43`: RECEIVE MAP S0011H (mapset S0011H3) at src/R0019H01.pli:587: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2121** `src/main/java/com/gitgalaxy/modernized/service/SrcR0019h01Service.java:44`: SEND MAP S0011H (mapset S0011H3) at src/R0019H01.pli:699: no single BMS source defines it (candidates: none in the repository)
@@ -4691,7 +4691,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019H21.pli`** -- porting ticket [`ai_agent_jobs/R0019H21_port_ticket.md`](ai_agent_jobs/R0019H21_port_ticket.md)
 
 - [ ] **WL-2130** `src/main/java/com/gitgalaxy/modernized/controller/R0019h21Controller.java:18` (`R0019h21Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001992G, P0019930, S0019H; no resolved caller passes a COMMAREA
-  - fact: `src/R0010426.pli:130`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010426.pli:130`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2131** `src/main/java/com/gitgalaxy/modernized/service/R0019h21Service.java:33`: SEND MAP S0019H (mapset S0019H3) at src/R0019H21.pli:444: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2132** `src/main/java/com/gitgalaxy/modernized/service/R0019h21Service.java:34`: RECEIVE MAP S0019H (mapset S0019H3) at src/R0019H21.pli:532: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2133** `src/main/java/com/gitgalaxy/modernized/service/R0019h21Service.java:35`: SEND MAP S0019H (mapset S0019H3) at src/R0019H21.pli:645: no single BMS source defines it (candidates: none in the repository)
@@ -4705,7 +4705,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019H31.pli`** -- porting ticket [`ai_agent_jobs/R0019H31_port_ticket.md`](ai_agent_jobs/R0019H31_port_ticket.md)
 
 - [ ] **WL-2140** `src/main/java/com/gitgalaxy/modernized/controller/R0019h31Controller.java:18` (`R0019h31Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001992G, P0019930, P0019H31, S0013H; no resolved caller passes a COMMAREA
-  - fact: `src/R0010426.pli:133`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010426.pli:133`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2141** `src/main/java/com/gitgalaxy/modernized/service/R0019h31Service.java:35`: SEND MAP S0013H (mapset S0013H3) at src/R0019H31.pli:389: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2142** `src/main/java/com/gitgalaxy/modernized/service/R0019h31Service.java:36`: RECEIVE MAP S0013H (mapset S0013H3) at src/R0019H31.pli:472: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2143** `src/main/java/com/gitgalaxy/modernized/service/R0019h31Service.java:37`: SEND MAP S0013H (mapset S0013H3) at src/R0019H31.pli:590: no single BMS source defines it (candidates: none in the repository)
@@ -4735,7 +4735,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019H41.pli`** -- porting ticket [`ai_agent_jobs/R0019H41_port_ticket.md`](ai_agent_jobs/R0019H41_port_ticket.md)
 
 - [ ] **WL-2163** `src/main/java/com/gitgalaxy/modernized/controller/R0019h41Controller.java:18` (`R0019h41Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0014009, P0019014, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, P001992G, P0019930, S0019H; no resolved caller passes a COMMAREA
-  - fact: `src/R0010426.pli:137`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010426.pli:137`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2164** `src/main/java/com/gitgalaxy/modernized/service/R0019h41Service.java:31`: SEND MAP S0019H (mapset S0019H3) at src/R0019H41.pli:440: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2165** `src/main/java/com/gitgalaxy/modernized/service/R0019h41Service.java:32`: RECEIVE MAP S0019H (mapset S0019H3) at src/R0019H41.pli:528: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2166** `src/main/java/com/gitgalaxy/modernized/service/R0019h41Service.java:33`: SEND MAP S0019H (mapset S0019H3) at src/R0019H41.pli:641: no single BMS source defines it (candidates: none in the repository)
@@ -4749,7 +4749,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R0019H50.pli`** -- porting ticket [`ai_agent_jobs/src__R0019H50_port_ticket.md`](ai_agent_jobs/src__R0019H50_port_ticket.md)
 
 - [ ] **WL-2173** `src/main/java/com/gitgalaxy/modernized/controller/SrcR0019h50Controller.java:18` (`SrcR0019h50Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019908, P0019910, P0019912, P0019921, P0019971; no resolved caller passes a COMMAREA
-  - fact: `src/R0019H01.pli:998`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0019H01.pli:998`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0019H60.pli`** -- porting ticket [`ai_agent_jobs/src__R0019H60_port_ticket.md`](ai_agent_jobs/src__R0019H60_port_ticket.md)
 
@@ -4765,7 +4765,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001A401.pli`** -- porting ticket [`ai_agent_jobs/src__R001A401_port_ticket.md`](ai_agent_jobs/src__R001A401_port_ticket.md)
 
 - [ ] **WL-2182** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001a401Controller.java:18` (`SrcR001a401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S00101, S00105, S00106, S00107, S00108, S00109, S00110, S00111, S00112, S00113, S00114, S00116, S00117, S00118, S00119, S00121, S00183, S001B0, S001I4; no resolved caller passes a COMMAREA
-  - fact: `src/R0010401.pli:170`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010401.pli:170`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2183** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a401Service.java:19`: SEND MAP S001051 (mapset S001053) at src/R001A401.pli:170: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2184** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a401Service.java:20`: SEND MAP S001061 (mapset S001063) at src/R001A401.pli:183: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2185** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a401Service.java:21`: SEND MAP S001071 (mapset S001073) at src/R001A401.pli:196: no single BMS source defines it (candidates: none in the repository)
@@ -4787,7 +4787,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001A412.pli`** -- porting ticket [`ai_agent_jobs/src__R001A412_port_ticket.md`](ai_agent_jobs/src__R001A412_port_ticket.md)
 
 - [ ] **WL-2200** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001a412Controller.java:18` (`SrcR001a412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0010412.pli:200`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010412.pli:200`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2201** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a412Service.java:21`: SEND MAP ÅTTELI (mapset S001F13) at src/R001A412.pli:157: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2202** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a412Service.java:22`: SEND MAP S001051 (mapset S001F13) at src/R001A412.pli:175: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2203** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a412Service.java:23`: SEND MAP S001191 (mapset S001F13) at src/R001A412.pli:183: no single BMS source defines it (candidates: none in the repository)
@@ -4810,7 +4810,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001A470.pli`** -- porting ticket [`ai_agent_jobs/src__R001A470_port_ticket.md`](ai_agent_jobs/src__R001A470_port_ticket.md)
 
 - [ ] **WL-2219** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001a470Controller.java:18` (`SrcR001a470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0010501, P0010601, P0010701, P0010801, P0010901, P0011001, P0011101, P0011201, P0011401, P0011601, P0011701, P0011831, P0011901, P0019906, P0019908, P0019910, P0019912, S001F1; no resolved caller passes a COMMAREA
-  - fact: `src/R0010470.pli:102`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010470.pli:102`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2220** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a470Service.java:20`: SEND MAP S001051 (mapset S001F13) at src/R001A470.pli:309: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2221** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a470Service.java:21`: SEND MAP S001061 (mapset S001F13) at src/R001A470.pli:345: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2222** `src/main/java/com/gitgalaxy/modernized/service/SrcR001a470Service.java:22`: SEND MAP S001201 (mapset S001F13) at src/R001A470.pli:357: no single BMS source defines it (candidates: none in the repository)
@@ -4878,7 +4878,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001B401.pli`** -- porting ticket [`ai_agent_jobs/src__R001B401_port_ticket.md`](ai_agent_jobs/src__R001B401_port_ticket.md)
 
 - [ ] **WL-2280** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001b401Controller.java:18` (`SrcR001b401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S00101, S001N5, S001N6, S001N8, S001N9, S001NB, S001NC; no resolved caller passes a COMMAREA
-  - fact: `src/R0010401.pli:176`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010401.pli:176`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2281** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b401Service.java:19`: SEND MAP S001N51 (mapset S001N53) at src/R001B401.pli:111: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2282** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b401Service.java:20`: SEND MAP S001N61 (mapset S001N63) at src/R001B401.pli:124: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2283** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b401Service.java:21`: SEND MAP S001N81 (mapset S001N83) at src/R001B401.pli:137: no single BMS source defines it (candidates: none in the repository)
@@ -4889,7 +4889,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001B412.pli`** -- porting ticket [`ai_agent_jobs/src__R001B412_port_ticket.md`](ai_agent_jobs/src__R001B412_port_ticket.md)
 
 - [ ] **WL-2287** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001b412Controller.java:18` (`SrcR001b412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0010412.pli:206`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010412.pli:206`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2288** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b412Service.java:21`: SEND MAP ÅTTELI (mapset S001F23) at src/R001B412.pli:158: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2289** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b412Service.java:22`: SEND MAP S001N51 (mapset S001F23) at src/R001B412.pli:174: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2290** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b412Service.java:23`: SEND MAP S001N61 (mapset S001F23) at src/R001B412.pli:182: no single BMS source defines it (candidates: none in the repository)
@@ -4904,7 +4904,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001B470.pli`** -- porting ticket [`ai_agent_jobs/src__R001B470_port_ticket.md`](ai_agent_jobs/src__R001B470_port_ticket.md)
 
 - [ ] **WL-2298** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001b470Controller.java:18` (`SrcR001b470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N501, P001N601, P001N801, P001N901, P001NB01, P001NC01, S001F2; no resolved caller passes a COMMAREA
-  - fact: `src/R0010470.pli:105`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010470.pli:105`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2299** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b470Service.java:20`: SEND MAP S001N51 (mapset S001F23) at src/R001B470.pli:248: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2300** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b470Service.java:21`: SEND MAP S001N61 (mapset S001F23) at src/R001B470.pli:284: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2301** `src/main/java/com/gitgalaxy/modernized/service/SrcR001b470Service.java:22`: SEND MAP S001201 (mapset S001F23) at src/R001B470.pli:296: no single BMS source defines it (candidates: none in the repository)
@@ -4917,7 +4917,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001C401.pli`** -- porting ticket [`ai_agent_jobs/src__R001C401_port_ticket.md`](ai_agent_jobs/src__R001C401_port_ticket.md)
 
 - [ ] **WL-2307** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001c401Controller.java:18` (`SrcR001c401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S00101, S001U6, S001U8, S001UC, S001UE, S001UJ; no resolved caller passes a COMMAREA
-  - fact: `src/R0010401.pli:182`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010401.pli:182`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2308** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c401Service.java:19`: SEND MAP S001U61 (mapset S001U63) at src/R001C401.pli:101: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2309** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c401Service.java:20`: SEND MAP S001U81 (mapset S001U83) at src/R001C401.pli:117: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2310** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c401Service.java:21`: SEND MAP S001UC1 (mapset S001UC3) at src/R001C401.pli:132: no single BMS source defines it (candidates: none in the repository)
@@ -4927,7 +4927,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001C412.pli`** -- porting ticket [`ai_agent_jobs/src__R001C412_port_ticket.md`](ai_agent_jobs/src__R001C412_port_ticket.md)
 
 - [ ] **WL-2313** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001c412Controller.java:18` (`SrcR001c412Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter LOKAL_KOM_PTR, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0010412.pli:211`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010412.pli:211`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2314** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c412Service.java:21`: SEND MAP ÅTTELI (mapset S001F33) at src/R001C412.pli:129: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2315** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c412Service.java:22`: SEND MAP S001UJ1 (mapset S001F33) at src/R001C412.pli:148: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2316** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c412Service.java:23`: SEND MAP S001U61 (mapset S001F33) at src/R001C412.pli:157: no single BMS source defines it (candidates: none in the repository)
@@ -4945,7 +4945,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001C470.pli`** -- porting ticket [`ai_agent_jobs/src__R001C470_port_ticket.md`](ai_agent_jobs/src__R001C470_port_ticket.md)
 
 - [ ] **WL-2327** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001c470Controller.java:18` (`SrcR001c470Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001U601, P001U801, P001UC01, P001UE01, P001UJ01, S001F3; no resolved caller passes a COMMAREA
-  - fact: `src/R0010470.pli:109`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010470.pli:109`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2328** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c470Service.java:20`: SEND MAP S001U61 (mapset S001F33) at src/R001C470.pli:209: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2329** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c470Service.java:21`: SEND MAP S001U62 (mapset S001F33) at src/R001C470.pli:229: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2330** `src/main/java/com/gitgalaxy/modernized/service/SrcR001c470Service.java:22`: SEND MAP S001U63 (mapset S001F33) at src/R001C470.pli:240: no single BMS source defines it (candidates: none in the repository)
@@ -4974,9 +4974,9 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001I101.pli`** -- porting ticket [`ai_agent_jobs/src__R001I101_port_ticket.md`](ai_agent_jobs/src__R001I101_port_ticket.md)
 
 - [ ] **WL-2349** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001i101Controller.java:18` (`SrcR001i101Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0014009, P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P0019925, S001I1, S001IA; no resolved caller passes a COMMAREA
-  - fact: `src/R001I301.pli:2117`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001I701.pli:368`, CICS resources (open (5 public / 0 private estates))
-  - fact: `src/R001I801.pli:492`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R001I301.pli:2117`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001I701.pli:368`, CICS resources (open (8 public / 0 private estates))
+  - fact: `src/R001I801.pli:492`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2350** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i101Service.java:30`: RECEIVE MAP S001I01 (mapset S001I13) at src/R001I101.pli:184: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2351** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i101Service.java:31`: SEND MAP S001I01 (mapset S001I13) at src/R001I101.pli:236: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2352** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i101Service.java:32`: SEND MAP S001IA1 (mapset S001IA3) at src/R001I101.pli:365: no single BMS source defines it (candidates: none in the repository)
@@ -5047,7 +5047,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001I401.pli`** -- porting ticket [`ai_agent_jobs/src__R001I401_port_ticket.md`](ai_agent_jobs/src__R001I401_port_ticket.md)
 
 - [ ] **WL-2410** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001i401Controller.java:18` (`SrcR001i401Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019924, P0019925, P001I401, S001I4; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:87`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:87`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2411** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i401Service.java:25`: SEND MAP S001I04 (mapset S001I43) at src/R001I401.pli:133: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2412** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i401Service.java:26`: RECEIVE MAP S001I04 (mapset S001I43) at src/R001I401.pli:145: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2413** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i401Service.java:27`: SEND MAP S001I04 (mapset S001I43) at src/R001I401.pli:212: no single BMS source defines it (candidates: none in the repository)
@@ -5063,7 +5063,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001I501.pli`** -- porting ticket [`ai_agent_jobs/src__R001I501_port_ticket.md`](ai_agent_jobs/src__R001I501_port_ticket.md)
 
 - [ ] **WL-2422** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001i501Controller.java:18` (`SrcR001i501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019927, P0019928, P0019930, P001I401, S001I4; no resolved caller passes a COMMAREA
-  - fact: `src/R0012001.pli:223`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0012001.pli:223`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2423** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i501Service.java:36`: SEND MAP S001I04 (mapset S001I43) at src/R001I501.pli:741: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2424** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i501Service.java:37`: RECEIVE MAP S001I04 (mapset S001I43) at src/R001I501.pli:746: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2425** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i501Service.java:38`: SEND MAP S001I04 (mapset S001I43) at src/R001I501.pli:761: no single BMS source defines it (candidates: none in the repository)
@@ -5166,7 +5166,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001I904.pli`** -- porting ticket [`ai_agent_jobs/src__R001I904_port_ticket.md`](ai_agent_jobs/src__R001I904_port_ticket.md)
 
 - [ ] **WL-2506** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001i904Controller.java:18` (`SrcR001i904Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, S001I9; no resolved caller passes a COMMAREA
-  - fact: `src/R001I902.pli:186`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R001I902.pli:186`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2507** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i904Service.java:26`: RECEIVE MAP S001I9B (mapset S001I93) at src/R001I904.pli:295: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2508** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i904Service.java:27`: SEND MAP S001012 (mapset S001I93) at src/R001I904.pli:307: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2509** `src/main/java/com/gitgalaxy/modernized/service/SrcR001i904Service.java:28`: SEND MAP S001I9B (mapset S001I93) at src/R001I904.pli:325: no single BMS source defines it (candidates: none in the repository)
@@ -5183,7 +5183,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001IA01.pli`** -- porting ticket [`ai_agent_jobs/src__R001IA01_port_ticket.md`](ai_agent_jobs/src__R001IA01_port_ticket.md)
 
 - [ ] **WL-2519** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001ia01Controller.java:18` (`SrcR001ia01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012003, P0019906, P0019908, P0019910, P0019912, P0019927, P001IA01, S001IA; no resolved caller passes a COMMAREA
-  - fact: `src/R001I101.pli:368`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R001I101.pli:368`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2520** `src/main/java/com/gitgalaxy/modernized/service/SrcR001ia01Service.java:21`: SEND MAP S001IA1 (mapset S001IA3) at src/R001IA01.pli:212: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2521** `src/main/java/com/gitgalaxy/modernized/service/SrcR001ia01Service.java:22`: RECEIVE MAP S001IA1 (mapset S001IA3) at src/R001IA01.pli:223: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2522** `src/main/java/com/gitgalaxy/modernized/service/SrcR001ia01Service.java:23`: SEND MAP S001IA1 (mapset S001IA3) at src/R001IA01.pli:300: no single BMS source defines it (candidates: none in the repository)
@@ -5197,7 +5197,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001N501.pli`** -- porting ticket [`ai_agent_jobs/src__R001N501_port_ticket.md`](ai_agent_jobs/src__R001N501_port_ticket.md)
 
 - [ ] **WL-2529** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n501Controller.java:18` (`SrcR001n501Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N501, S001N5; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:36`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:36`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2530** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n501Service.java:25`: SEND MAP S001N51 (mapset S001N53) at src/R001N501.pli:147: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2531** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n501Service.java:26`: RECEIVE MAP S001N51 (mapset S001N53) at src/R001N501.pli:158: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2532** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n501Service.java:27`: SEND MAP S001N51 (mapset S001N53) at src/R001N501.pli:320: no single BMS source defines it (candidates: none in the repository)
@@ -5214,12 +5214,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001N520.pli`** -- porting ticket [`ai_agent_jobs/src__R001N520_port_ticket.md`](ai_agent_jobs/src__R001N520_port_ticket.md)
 
 - [ ] **WL-2542** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n520Controller.java:18` (`SrcR001n520Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P001N501; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:73`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:73`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001N601.pli`** -- porting ticket [`ai_agent_jobs/src__R001N601_port_ticket.md`](ai_agent_jobs/src__R001N601_port_ticket.md)
 
 - [ ] **WL-2543** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n601Controller.java:18` (`SrcR001n601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N601, S00120, S001N6; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:46`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:46`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2544** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n601Service.java:27`: SEND MAP S001201 (mapset S001203) at src/R001N601.pli:160: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2545** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n601Service.java:28`: SEND MAP S001N61 (mapset S001N63) at src/R001N601.pli:168: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2546** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n601Service.java:29`: RECEIVE MAP S001N61 (mapset S001N63) at src/R001N601.pli:180: no single BMS source defines it (candidates: none in the repository)
@@ -5247,12 +5247,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001N620.pli`** -- porting ticket [`ai_agent_jobs/src__R001N620_port_ticket.md`](ai_agent_jobs/src__R001N620_port_ticket.md)
 
 - [ ] **WL-2567** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n620Controller.java:18` (`SrcR001n620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P0019921, P001N601; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:103`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:103`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001N801.pli`** -- porting ticket [`ai_agent_jobs/src__R001N801_port_ticket.md`](ai_agent_jobs/src__R001N801_port_ticket.md)
 
 - [ ] **WL-2568** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n801Controller.java:18` (`SrcR001n801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N801, S00120, S001N8; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:54`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:54`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2569** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n801Service.java:27`: SEND MAP S001201 (mapset S001203) at src/R001N801.pli:88: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2570** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n801Service.java:28`: SEND MAP S001N81 (mapset S001N83) at src/R001N801.pli:95: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2571** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n801Service.java:29`: RECEIVE MAP S001N81 (mapset S001N83) at src/R001N801.pli:109: no single BMS source defines it (candidates: none in the repository)
@@ -5280,12 +5280,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001N820.pli`** -- porting ticket [`ai_agent_jobs/src__R001N820_port_ticket.md`](ai_agent_jobs/src__R001N820_port_ticket.md)
 
 - [ ] **WL-2592** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n820Controller.java:18` (`SrcR001n820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001N801; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:115`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:115`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001N901.pli`** -- porting ticket [`ai_agent_jobs/src__R001N901_port_ticket.md`](ai_agent_jobs/src__R001N901_port_ticket.md)
 
 - [ ] **WL-2593** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n901Controller.java:18` (`SrcR001n901Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001N901, S001N9; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:60`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:60`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2594** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n901Service.java:25`: SEND MAP S001N91 (mapset S001N93) at src/R001N901.pli:56: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2595** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n901Service.java:26`: RECEIVE MAP S001N91 (mapset S001N93) at src/R001N901.pli:66: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2596** `src/main/java/com/gitgalaxy/modernized/service/SrcR001n901Service.java:27`: SEND MAP S001N91 (mapset S001N93) at src/R001N901.pli:155: no single BMS source defines it (candidates: none in the repository)
@@ -5302,12 +5302,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001N920.pli`** -- porting ticket [`ai_agent_jobs/src__R001N920_port_ticket.md`](ai_agent_jobs/src__R001N920_port_ticket.md)
 
 - [ ] **WL-2606** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001n920Controller.java:18` (`SrcR001n920Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001N901; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:123`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:123`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001NB01.pli`** -- porting ticket [`ai_agent_jobs/src__R001NB01_port_ticket.md`](ai_agent_jobs/src__R001NB01_port_ticket.md)
 
 - [ ] **WL-2607** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001nb01Controller.java:18` (`SrcR001nb01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001NB01, S001NB; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:66`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:66`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2608** `src/main/java/com/gitgalaxy/modernized/service/SrcR001nb01Service.java:25`: SEND MAP S001NB1 (mapset S001NB3) at src/R001NB01.pli:65: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2609** `src/main/java/com/gitgalaxy/modernized/service/SrcR001nb01Service.java:26`: RECEIVE MAP S001NB1 (mapset S001NB3) at src/R001NB01.pli:76: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2610** `src/main/java/com/gitgalaxy/modernized/service/SrcR001nb01Service.java:27`: SEND MAP S001NB1 (mapset S001NB3) at src/R001NB01.pli:129: no single BMS source defines it (candidates: none in the repository)
@@ -5325,12 +5325,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001NB20.pli`** -- porting ticket [`ai_agent_jobs/src__R001NB20_port_ticket.md`](ai_agent_jobs/src__R001NB20_port_ticket.md)
 
 - [ ] **WL-2621** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001nb20Controller.java:18` (`SrcR001nb20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001NB01; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:143`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:143`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001NC01.pli`** -- porting ticket [`ai_agent_jobs/src__R001NC01_port_ticket.md`](ai_agent_jobs/src__R001NC01_port_ticket.md)
 
 - [ ] **WL-2622** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001nc01Controller.java:18` (`SrcR001nc01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001NC01, S001NC; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:70`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:70`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2623** `src/main/java/com/gitgalaxy/modernized/service/SrcR001nc01Service.java:25`: SEND MAP S001NC1 (mapset S001NC3) at src/R001NC01.pli:95: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2624** `src/main/java/com/gitgalaxy/modernized/service/SrcR001nc01Service.java:26`: RECEIVE MAP S001NC1 (mapset S001NC3) at src/R001NC01.pli:106: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2625** `src/main/java/com/gitgalaxy/modernized/service/SrcR001nc01Service.java:27`: SEND MAP S001NC1 (mapset S001NC3) at src/R001NC01.pli:225: no single BMS source defines it (candidates: none in the repository)
@@ -5347,12 +5347,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001NC20.pli`** -- porting ticket [`ai_agent_jobs/src__R001NC20_port_ticket.md`](ai_agent_jobs/src__R001NC20_port_ticket.md)
 
 - [ ] **WL-2635** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001nc20Controller.java:18` (`SrcR001nc20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001NC01; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:157`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:157`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001NO10.pli`** -- porting ticket [`ai_agent_jobs/src__R001NO10_port_ticket.md`](ai_agent_jobs/src__R001NO10_port_ticket.md)
 
 - [ ] **WL-2636** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001no10Controller.java:18` (`SrcR001no10Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0012002, P0012004, P0014009, P0019906, P0019908, P0019910, P0019912, P0019924, P0019925, P0019953, P001NO10, S001NO; no resolved caller passes a COMMAREA
-  - fact: `src/R0010426.pli:126`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010426.pli:126`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2637** `src/main/java/com/gitgalaxy/modernized/service/SrcR001no10Service.java:35`: SEND MAP S001NO1 (mapset S001NO3) at src/R001NO10.pli:469: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2638** `src/main/java/com/gitgalaxy/modernized/service/SrcR001no10Service.java:36`: RECEIVE MAP S001NO1 (mapset S001NO3) at src/R001NO10.pli:482: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2639** `src/main/java/com/gitgalaxy/modernized/service/SrcR001no10Service.java:37`: SEND MAP S001NO1 (mapset S001NO3) at src/R001NO10.pli:602: no single BMS source defines it (candidates: none in the repository)
@@ -5620,7 +5620,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001U601.pli`** -- porting ticket [`ai_agent_jobs/src__R001U601_port_ticket.md`](ai_agent_jobs/src__R001U601_port_ticket.md)
 
 - [ ] **WL-2846** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001u601Controller.java:18` (`SrcR001u601Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001U601, S00120, S001U6; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:48`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:48`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2847** `src/main/java/com/gitgalaxy/modernized/service/SrcR001u601Service.java:32`: SEND MAP S001U62 (mapset S001U63) at src/R001U601.pli:182: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2848** `src/main/java/com/gitgalaxy/modernized/service/SrcR001u601Service.java:33`: SEND MAP S001U63 (mapset S001U63) at src/R001U601.pli:190: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2849** `src/main/java/com/gitgalaxy/modernized/service/SrcR001u601Service.java:34`: SEND MAP S001201 (mapset S001203) at src/R001U601.pli:198: no single BMS source defines it (candidates: none in the repository)
@@ -5666,12 +5666,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001U620.pli`** -- porting ticket [`ai_agent_jobs/src__R001U620_port_ticket.md`](ai_agent_jobs/src__R001U620_port_ticket.md)
 
 - [ ] **WL-2888** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001u620Controller.java:18` (`SrcR001u620Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019913, P0019921, P0019924, P001U601; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:110`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:110`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001U801.pli`** -- porting ticket [`ai_agent_jobs/src__R001U801_port_ticket.md`](ai_agent_jobs/src__R001U801_port_ticket.md)
 
 - [ ] **WL-2889** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001u801Controller.java:18` (`SrcR001u801Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001U801, S00120, S001U8; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:56`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:56`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2890** `src/main/java/com/gitgalaxy/modernized/service/SrcR001u801Service.java:27`: SEND MAP S001U82 (mapset S001U83) at src/R001U801.pli:143: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2891** `src/main/java/com/gitgalaxy/modernized/service/SrcR001u801Service.java:28`: SEND MAP S001U83 (mapset S001U83) at src/R001U801.pli:151: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2892** `src/main/java/com/gitgalaxy/modernized/service/SrcR001u801Service.java:29`: SEND MAP S001201 (mapset S001203) at src/R001U801.pli:159: no single BMS source defines it (candidates: none in the repository)
@@ -5704,12 +5704,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001U820.pli`** -- porting ticket [`ai_agent_jobs/src__R001U820_port_ticket.md`](ai_agent_jobs/src__R001U820_port_ticket.md)
 
 - [ ] **WL-2918** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001u820Controller.java:18` (`SrcR001u820Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P001U801; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:117`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:117`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001UC01.pli`** -- porting ticket [`ai_agent_jobs/src__R001UC01_port_ticket.md`](ai_agent_jobs/src__R001UC01_port_ticket.md)
 
 - [ ] **WL-2919** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001uc01Controller.java:18` (`SrcR001uc01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001UC01, S001UC; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:72`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:72`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2920** `src/main/java/com/gitgalaxy/modernized/service/SrcR001uc01Service.java:25`: SEND MAP S001UC1 (mapset S001UC3) at src/R001UC01.pli:97: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2921** `src/main/java/com/gitgalaxy/modernized/service/SrcR001uc01Service.java:26`: RECEIVE MAP S001UC1 (mapset S001UC3) at src/R001UC01.pli:108: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2922** `src/main/java/com/gitgalaxy/modernized/service/SrcR001uc01Service.java:27`: SEND MAP S001UC1 (mapset S001UC3) at src/R001UC01.pli:229: no single BMS source defines it (candidates: none in the repository)
@@ -5726,12 +5726,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001UC20.pli`** -- porting ticket [`ai_agent_jobs/src__R001UC20_port_ticket.md`](ai_agent_jobs/src__R001UC20_port_ticket.md)
 
 - [ ] **WL-2932** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001uc20Controller.java:18` (`SrcR001uc20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001UC01; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:164`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:164`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001UE01.pli`** -- porting ticket [`ai_agent_jobs/src__R001UE01_port_ticket.md`](ai_agent_jobs/src__R001UE01_port_ticket.md)
 
 - [ ] **WL-2933** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001ue01Controller.java:18` (`SrcR001ue01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001UE01, S001UE; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:79`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:79`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2934** `src/main/java/com/gitgalaxy/modernized/service/SrcR001ue01Service.java:25`: SEND MAP S001UE1 (mapset S001UE3) at src/R001UE01.pli:85: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2935** `src/main/java/com/gitgalaxy/modernized/service/SrcR001ue01Service.java:26`: RECEIVE MAP S001UE1 (mapset S001UE3) at src/R001UE01.pli:96: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2936** `src/main/java/com/gitgalaxy/modernized/service/SrcR001ue01Service.java:27`: SEND MAP S001UE1 (mapset S001UE3) at src/R001UE01.pli:188: no single BMS source defines it (candidates: none in the repository)
@@ -5748,12 +5748,12 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001UE20.pli`** -- porting ticket [`ai_agent_jobs/src__R001UE20_port_ticket.md`](ai_agent_jobs/src__R001UE20_port_ticket.md)
 
 - [ ] **WL-2946** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001ue20Controller.java:18` (`SrcR001ue20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P001UE01; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:178`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:178`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R001UJ01.pli`** -- porting ticket [`ai_agent_jobs/src__R001UJ01_port_ticket.md`](ai_agent_jobs/src__R001UJ01_port_ticket.md)
 
 - [ ] **WL-2947** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001uj01Controller.java:18` (`SrcR001uj01Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P001UJ01, S001UJ; no resolved caller passes a COMMAREA
-  - fact: `src/R0013301.pli:40`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013301.pli:40`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-2948** `src/main/java/com/gitgalaxy/modernized/service/SrcR001uj01Service.java:25`: SEND MAP S001UJ1 (mapset S001UJ3) at src/R001UJ01.pli:146: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2949** `src/main/java/com/gitgalaxy/modernized/service/SrcR001uj01Service.java:26`: RECEIVE MAP S001UJ1 (mapset S001UJ3) at src/R001UJ01.pli:157: no single BMS source defines it (candidates: none in the repository)
 - [ ] **WL-2950** `src/main/java/com/gitgalaxy/modernized/service/SrcR001uj01Service.java:27`: SEND MAP S001UJ1 (mapset S001UJ3) at src/R001UJ01.pli:227: no single BMS source defines it (candidates: none in the repository)
@@ -5770,7 +5770,7 @@ _Resolution:_ Add the missing copybook / %INCLUDE member or record to the reposi
 **`src/R001UJ20.pli`** -- porting ticket [`ai_agent_jobs/src__R001UJ20_port_ticket.md`](ai_agent_jobs/src__R001UJ20_port_ticket.md)
 
 - [ ] **WL-2960** `src/main/java/com/gitgalaxy/modernized/controller/SrcR001uj20Controller.java:18` (`SrcR001uj20Controller#link`): no COMMAREA layout: no structure parameter, or structure BASED on the main procedure's parameter COMMAREA_PEKER, is declared in the program or its %INCLUDE members; %INCLUDE members not in the repository: P0019906, P0019908, P0019910, P0019912, P0019921, P0019924, P001UJ01; no resolved caller passes a COMMAREA
-  - fact: `src/R0013520.pli:88`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0013520.pli:88`, CICS resources (open (8 public / 0 private estates))
 
 <a id="vsam-key"></a>
 ## Keys that are not one field (fact-gap)
@@ -5979,60 +5979,60 @@ _Resolution:_ Resolve the name (the MOVEs into the operand, or the installation'
 **`src/GML/R0010410.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010410_port_ticket.md`](ai_agent_jobs/src__GML__R0010410_port_ticket.md)
 
 - [ ] **WL-3095** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010410Service.java:150` (`SrcGmlR0010410Service#deleteqTsL254`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/GML/R0010410.pli:254`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:254`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3096** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010410Service.java:157` (`SrcGmlR0010410Service#readqTsL251`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/GML/R0010410.pli:251`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:251`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3097** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010410Service.java:164` (`SrcGmlR0010410Service#writeqTsL3649`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/GML/R0010410.pli:3649`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3649`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3098** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010410Service.java:171` (`SrcGmlR0010410Service#writeqTsL3679`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/GML/R0010410.pli:3679`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:3679`, CICS resources (open (8 public / 0 private estates))
 
 **`src/GML/R0010412.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010412_port_ticket.md`](ai_agent_jobs/src__GML__R0010412_port_ticket.md)
 
 - [ ] **WL-3099** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010412Service.java:74` (`SrcGmlR0010412Service#deleteqTsL140`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/GML/R0010412.pli:140`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:140`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3100** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010412Service.java:81` (`SrcGmlR0010412Service#readqTsL138`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/GML/R0010412.pli:138`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:138`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3101** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010412Service.java:88` (`SrcGmlR0010412Service#writeqTsL251`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/GML/R0010412.pli:251`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:251`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010410.pli`** -- porting ticket [`ai_agent_jobs/src__R0010410_port_ticket.md`](ai_agent_jobs/src__R0010410_port_ticket.md)
 
 - [ ] **WL-3102** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010410Service.java:156` (`SrcR0010410Service#deleteqTsL330`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0010410.pli:330`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:330`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3103** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010410Service.java:163` (`SrcR0010410Service#readqTsL327`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0010410.pli:327`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:327`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3104** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010410Service.java:170` (`SrcR0010410Service#writeqTsL5460`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0010410.pli:5460`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5460`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3105** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010410Service.java:177` (`SrcR0010410Service#writeqTsL5493`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0010410.pli:5493`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010410.pli:5493`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0010412.pli`** -- porting ticket [`ai_agent_jobs/src__R0010412_port_ticket.md`](ai_agent_jobs/src__R0010412_port_ticket.md)
 
 - [ ] **WL-3106** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010412Service.java:74` (`SrcR0010412Service#deleteqTsL128`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0010412.pli:128`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010412.pli:128`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3107** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010412Service.java:81` (`SrcR0010412Service#readqTsL126`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0010412.pli:126`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010412.pli:126`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3108** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010412Service.java:88` (`SrcR0010412Service#writeqTsL234`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0010412.pli:234`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0010412.pli:234`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0018010.pli`** -- porting ticket [`ai_agent_jobs/R0018010_port_ticket.md`](ai_agent_jobs/R0018010_port_ticket.md)
 
 - [ ] **WL-3109** `src/main/java/com/gitgalaxy/modernized/service/R0018010Service.java:108` (`R0018010Service#deleteqTsL357`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0018010.pli:357`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018010.pli:357`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3110** `src/main/java/com/gitgalaxy/modernized/service/R0018010Service.java:115` (`R0018010Service#readqTsL354`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0018010.pli:354`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018010.pli:354`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3111** `src/main/java/com/gitgalaxy/modernized/service/R0018010Service.java:122` (`R0018010Service#writeqTsL1248`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0018010.pli:1248`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018010.pli:1248`, CICS resources (open (8 public / 0 private estates))
 
 **`src/R0018012.pli`** -- porting ticket [`ai_agent_jobs/R0018012_port_ticket.md`](ai_agent_jobs/R0018012_port_ticket.md)
 
 - [ ] **WL-3112** `src/main/java/com/gitgalaxy/modernized/service/R0018012Service.java:74` (`R0018012Service#deleteqTsL124`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0018012.pli:124`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018012.pli:124`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3113** `src/main/java/com/gitgalaxy/modernized/service/R0018012Service.java:81` (`R0018012Service#readqTsL122`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0018012.pli:122`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018012.pli:122`, CICS resources (open (8 public / 0 private estates))
 - [ ] **WL-3114** `src/main/java/com/gitgalaxy/modernized/service/R0018012Service.java:88` (`R0018012Service#writeqTsL230`): the queue name is data-driven (QUEUE(QUENAME)): pass it
-  - fact: `src/R0018012.pli:230`, CICS resources (open (5 public / 0 private estates))
+  - fact: `src/R0018012.pli:230`, CICS resources (open (8 public / 0 private estates))
 
 <a id="unchecked-resp"></a>
 ## CICS responses the COBOL never tests (review)
@@ -6042,38 +6042,38 @@ _Resolution:_ Decide what a failed call does: the COBOL ignores it, so the Java 
 **`src/GML/R0010410.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010410_port_ticket.md`](ai_agent_jobs/src__GML__R0010410_port_ticket.md)
 
 - [ ] **WL-3115** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010410Service.java:24` (`SrcGmlR0010410Service`): the RESP of DELETEQ at line 254 (paragraph R001041) is never tested
-  - fact: `src/GML/R0010410.pli:254`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/GML/R0010410.pli:254`, units of work and handlers (field-tested (9 public / 0 private estates))
 
 **`src/GML/R0010412.pli`** -- porting ticket [`ai_agent_jobs/src__GML__R0010412_port_ticket.md`](ai_agent_jobs/src__GML__R0010412_port_ticket.md)
 
 - [ ] **WL-3116** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010412Service.java:22` (`SrcGmlR0010412Service`): the RESP of READQ at line 138 (paragraph R001041) is never tested
-  - fact: `src/GML/R0010412.pli:138`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:138`, units of work and handlers (field-tested (9 public / 0 private estates))
 - [ ] **WL-3117** `src/main/java/com/gitgalaxy/modernized/service/SrcGmlR0010412Service.java:23` (`SrcGmlR0010412Service`): the RESP of DELETEQ at line 140 (paragraph R001041) is never tested
-  - fact: `src/GML/R0010412.pli:140`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/GML/R0010412.pli:140`, units of work and handlers (field-tested (9 public / 0 private estates))
 
 **`src/R0010410.pli`** -- porting ticket [`ai_agent_jobs/src__R0010410_port_ticket.md`](ai_agent_jobs/src__R0010410_port_ticket.md)
 
 - [ ] **WL-3118** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010410Service.java:24` (`SrcR0010410Service`): the RESP of DELETEQ at line 330 (paragraph R001041) is never tested
-  - fact: `src/R0010410.pli:330`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/R0010410.pli:330`, units of work and handlers (field-tested (9 public / 0 private estates))
 
 **`src/R0010412.pli`** -- porting ticket [`ai_agent_jobs/src__R0010412_port_ticket.md`](ai_agent_jobs/src__R0010412_port_ticket.md)
 
 - [ ] **WL-3119** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010412Service.java:22` (`SrcR0010412Service`): the RESP of READQ at line 126 (paragraph R001B41) is never tested
-  - fact: `src/R0010412.pli:126`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/R0010412.pli:126`, units of work and handlers (field-tested (9 public / 0 private estates))
 - [ ] **WL-3120** `src/main/java/com/gitgalaxy/modernized/service/SrcR0010412Service.java:23` (`SrcR0010412Service`): the RESP of DELETEQ at line 128 (paragraph R001B41) is never tested
-  - fact: `src/R0010412.pli:128`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/R0010412.pli:128`, units of work and handlers (field-tested (9 public / 0 private estates))
 
 **`src/R0018010.pli`** -- porting ticket [`ai_agent_jobs/R0018010_port_ticket.md`](ai_agent_jobs/R0018010_port_ticket.md)
 
 - [ ] **WL-3121** `src/main/java/com/gitgalaxy/modernized/service/R0018010Service.java:29` (`R0018010Service`): the RESP of DELETEQ at line 357 (paragraph R001D81) is never tested
-  - fact: `src/R0018010.pli:357`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/R0018010.pli:357`, units of work and handlers (field-tested (9 public / 0 private estates))
 
 **`src/R0018012.pli`** -- porting ticket [`ai_agent_jobs/R0018012_port_ticket.md`](ai_agent_jobs/R0018012_port_ticket.md)
 
 - [ ] **WL-3122** `src/main/java/com/gitgalaxy/modernized/service/R0018012Service.java:22` (`R0018012Service`): the RESP of READQ at line 122 (paragraph R001801) is never tested
-  - fact: `src/R0018012.pli:122`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/R0018012.pli:122`, units of work and handlers (field-tested (9 public / 0 private estates))
 - [ ] **WL-3123** `src/main/java/com/gitgalaxy/modernized/service/R0018012Service.java:23` (`R0018012Service`): the RESP of DELETEQ at line 124 (paragraph R001801) is never tested
-  - fact: `src/R0018012.pli:124`, units of work and handlers (field-tested (6 public / 0 private estates))
+  - fact: `src/R0018012.pli:124`, units of work and handlers (field-tested (9 public / 0 private estates))
 
 <a id="transaction-split"></a>
 ## Unit-of-work boundaries to split (port)

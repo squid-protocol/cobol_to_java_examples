@@ -18,7 +18,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of READQ at line 122 (paragraph R001801) is never tested
  * TODO: the RESP of DELETEQ at line 124 (paragraph R001801) is never tested
  */
@@ -72,21 +72,21 @@ public class R0018012Service {
 
     /** EXEC CICS READQ TS QUEUE(QUENAME) INTO(COMMAREA_PEKER) at src/R0018012.pli:122 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(QUENAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsL122(String queue) {
         return tempStorage.readNext(queue);
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(QUENAME) at src/R0018012.pli:124 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(QUENAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsL124(String queue) {
         tempStorage.delete(queue);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(QUENAME) FROM(KOM_OMR) at src/R0018012.pli:230 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(QUENAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL230(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }

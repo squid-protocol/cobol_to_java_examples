@@ -120,7 +120,7 @@ public class SrcGmlR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010430.pli:1588 (paragraph P030_GENERELL_BEHANDLING) routes NOTFND to NOTFND_TK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1588(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_TK at line 1588", e);
@@ -129,7 +129,7 @@ public class SrcGmlR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010430.pli:1589 (paragraph P030_GENERELL_BEHANDLING) routes IOERR to NOTFND_TK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionIoerrL1589(CicsConditionException e) {
         log.info("HANDLE CONDITION IOERR LABEL NOTFND_TK at line 1589", e);
@@ -138,7 +138,7 @@ public class SrcGmlR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010430.pli:1590 (paragraph P030_GENERELL_BEHANDLING) routes SYSIDERR to NOTFND_TK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionSysiderrL1590(CicsConditionException e) {
         log.info("HANDLE CONDITION SYSIDERR LABEL NOTFND_TK at line 1590", e);
@@ -147,7 +147,7 @@ public class SrcGmlR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010430.pli:1607 (paragraph P030_GENERELL_BEHANDLING) routes NOTFND to NOTFND_ST.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1607(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_ST at line 1607", e);

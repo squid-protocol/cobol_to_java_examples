@@ -102,7 +102,7 @@ public class SrcGmlR0010450Service {
 
     /**
      * EXEC CICS ABEND ABCODE(0450) at src/GML/R0010450.pli:688 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLegacy0450L688() {

@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Bnk1ccaService;
  * CICS program BNK1CCA (src/base/cobol_src/BNK1CCA.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: WS-COMM-AREA (src/base/cobol_src/BNK1CCA.cbl, 248 bytes) -> Bnk1ccaWsCommArea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/bnk1cca")

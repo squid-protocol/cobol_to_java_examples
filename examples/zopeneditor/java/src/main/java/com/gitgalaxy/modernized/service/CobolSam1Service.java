@@ -31,7 +31,7 @@ public class CobolSam1Service {
     // TODO: AI AGENT - Implement or mock interface call to: Sam2Service
 
     /** CALL SAM2 at COBOL/SAM1.cbl:304: the target is data-driven. Candidates: SAM2 (value).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public Object dispatchSam2L304(String program, Object... args) {
         switch (program.trim().toUpperCase(Locale.ROOT)) {
             case "SAM2":
@@ -50,7 +50,7 @@ public class CobolSam1Service {
      *  DD CUSTRPT (OUTPUT) -> IBMUSER.SAMPLE.CUSTRPT.
      *  DD TRANFILE (INPUT) -> IBMUSER.SAMPLE.TRANFILE.
      *  TODO: port the PROCEDURE DIVISION main line; return its RETURN-CODE.
-     *  JCL job flow field testing: open (5 public / 0 private estates). */
+     *  JCL job flow field testing: open (7 public / 0 private estates). */
     public int runBatch(List<Dd> dds, String parm) {
         return 0;
     }

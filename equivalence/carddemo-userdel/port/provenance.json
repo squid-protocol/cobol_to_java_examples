@@ -1,0 +1,78 @@
+{
+ "format": "porting-loop-provenance/1",
+ "program": "COUSR03C",
+ "written_by": "model (the #4023 follow-up porting loop), not a person",
+ "model": "claude-sonnet-5-5",
+ "backend": "claude-code-headless: claude -p, no tools, only the ticket's prompt",
+ "proposed": "2026-10-01T15:28:08+00:00",
+ "attempt": 1,
+ "attempts": [
+  {
+   "n": 1,
+   "verdict": "proven"
+  }
+ ],
+ "ticket_sha256": "b58dbc8fce1d15f729c5c8bcfed9f1ce6f16a84149e280412749e197f77893d8",
+ "prompt_tokens": 63069,
+ "proof": "tests/tools/equivalence.py run carddemo-userdel",
+ "edited_after": "the deployed entry points (facades) were brought to the generator's by tests/tools/port_surface.py (#4343; see history 'resurfaced'); runTask and the logic it runs are the model's answer",
+ "licence": "derived from CardDemo (Apache-2.0; Copyright Amazon.com, Inc. or its affiliates) -- see LICENSE and NOTICE in this case's directory",
+ "history": [
+  {
+   "at": "2026-10-05T13:03:37+00:00",
+   "event": "resurfaced",
+   "by": "tests/tools/port_surface.py",
+   "generator_commit": "83756783c",
+   "generated_from": "service/Cousr03cService.java",
+   "replaced": [
+    "handleTransaction"
+   ]
+  },
+  {
+   "at": "2026-10-06T04:27:43+00:00",
+   "event": "resurfaced",
+   "by": "tests/tools/port_surface.py",
+   "generator_commit": "3c9c8b7df",
+   "generated_from": "service/Cousr03cService.java",
+   "replaced": [
+    "handleTransaction"
+   ]
+  },
+  {
+   "at": "2026-10-12T07:09:15+00:00",
+   "event": "resurfaced",
+   "by": "tests/tools/port_surface.py",
+   "generator_commit": "681faf12b",
+   "generated_from": "service/Cousr03cService.java",
+   "added": [
+    "lastAnswerBytes (field)",
+    "handleTransaction(String,Cousr03cCarddemoCommarea,byte[])",
+    "lastAnswerBytes()"
+   ]
+  },
+  {
+   "at": "2026-10-13T22:30:00+00:00",
+   "event": "edited",
+   "by": "churn worker for #5044 (Claude Opus 5.5)",
+   "what": "WS-REAS-CD after the DELETE (no RIDFLD) is CicsTask's EIBRESP2 (resp2()) instead of 0: IBM's RESP2 is now planned on file faults, so the io-error / not-open scenarios show it"
+  },
+  {
+   "at": "2026-10-16T23:00:00+00:00",
+   "event": "edited",
+   "by": "churn worker for #4648 (Claude Opus 5.5)",
+   "what": "returnToPrevScreen's XCTL answer is no longer dropped: a failed XCTL (no RESP, no HANDLE CONDITION) abends the task (task.abendOnCondition) as the COBOL does, where the port RETURNed"
+  },
+  {
+   "at": "2026-10-17T19:05:40+00:00",
+   "event": "resurfaced",
+   "by": "tests/tools/port_surface.py",
+   "generator_commit": "b3b16bb72",
+   "generated_from": "service/Cousr03cService.java",
+   "added": [
+    "lastLinkBytes (field)",
+    "handleLink(Cousr03cCarddemoCommarea,byte[])",
+    "lastLinkBytes()"
+   ]
+  }
+ ]
+}

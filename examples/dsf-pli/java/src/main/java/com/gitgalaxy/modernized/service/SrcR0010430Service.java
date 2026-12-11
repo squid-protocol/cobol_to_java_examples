@@ -27,7 +27,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 1034: PF7 -> PF7
  *   HANDLE AID at line 1034: PF8 -> PF8
  *   HANDLE AID at line 1034: PF3 -> PF3
@@ -126,7 +126,7 @@ public class SrcR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010430.pli:1591 (paragraph P030_GENERELL_BEHANDLING) routes NOTFND to NOTFND_TK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1591(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_TK at line 1591", e);
@@ -135,7 +135,7 @@ public class SrcR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010430.pli:1592 (paragraph P030_GENERELL_BEHANDLING) routes IOERR to NOTFND_TK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionIoerrL1592(CicsConditionException e) {
         log.info("HANDLE CONDITION IOERR LABEL NOTFND_TK at line 1592", e);
@@ -144,7 +144,7 @@ public class SrcR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010430.pli:1593 (paragraph P030_GENERELL_BEHANDLING) routes SYSIDERR to NOTFND_TK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionSysiderrL1593(CicsConditionException e) {
         log.info("HANDLE CONDITION SYSIDERR LABEL NOTFND_TK at line 1593", e);
@@ -153,7 +153,7 @@ public class SrcR0010430Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010430.pli:1610 (paragraph P030_GENERELL_BEHANDLING) routes NOTFND to NOTFND_ST.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1610(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_ST at line 1610", e);

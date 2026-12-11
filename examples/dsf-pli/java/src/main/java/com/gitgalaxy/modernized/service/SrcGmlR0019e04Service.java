@@ -135,7 +135,7 @@ public class SrcGmlR0019e04Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/GML/R0019E04.pli:880 (paragraph R0019E4).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL880() {
@@ -145,7 +145,7 @@ public class SrcGmlR0019e04Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0019E04.pli:696 (paragraph R0019E4) routes ENDFILE to ENDINP.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL696(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL ENDINP at line 696", e);
@@ -154,7 +154,7 @@ public class SrcGmlR0019e04Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0019E04.pli:696 (paragraph R0019E4) routes ERROR to ERRBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL696(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ERRBEH at line 696", e);
@@ -163,7 +163,7 @@ public class SrcGmlR0019e04Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0019E04.pli:818 (paragraph R0019E4) routes NOTFND to L015NOTF.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL818(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL L015NOTF at line 818", e);
@@ -172,7 +172,7 @@ public class SrcGmlR0019e04Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R0019E04.pli:4339 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL4339() {
@@ -181,7 +181,7 @@ public class SrcGmlR0019e04Service {
 
     /**
      * EXEC CICS ABEND ABCODE(STOP) at src/GML/R0019E04.pli:4415 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendStopL4415() {

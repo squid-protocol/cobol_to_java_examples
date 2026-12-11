@@ -7,8 +7,62 @@
  * ============================================================================== */
 package com.gitgalaxy.modernized.batch;
 
-/** One DD statement of a job step (#3622): its DD name, dataset (DSN, null for SYSOUT / DUMMY / in-stream),
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+/** One DD statement of a job step (#3622): its DD name, dataset (DSN, null for SYSOUT / DUMMY),
  *  DISP status (NEW / OLD / SHR / MOD), DISP's normal-end disposition (KEEP / CATLG / DELETE / PASS /
- *  UNCATLG, null when not written) and GDG generation ((+1) a new one, (0) the current, (-1) before it). */
-public record Dd(String name, String dsn, String status, String normalEnd, String generation) {
+ *  UNCATLG, null when not written) and GDG generation ((+1) a new one, (0) the current, (-1) before it).
+ *  A DD that names no dataset has a kind (#4891): DUMMY (also DSN=NULLFILE), or SYSOUT with its class as written
+ *  (* is the job's MSGCLASS) and its OUTPUT= references, comma separated. A system-named temporary is a
+ *  &amp;&amp; dataset of its own step and DD. */
+public record Dd(String name, String dsn, String status, String normalEnd, String generation, String kind,
+        String sysoutClass, String output, List<Dd> parts, String abnormalEnd) {
+
+    /** A DD that names a dataset. */
+    public Dd(String name, String dsn, String status, String normalEnd, String generation) {
+        this(name, dsn, status, normalEnd, generation, null, null, null, null, null);
+    }
+
+    /** This DD with the abnormal-end disposition its DISP codes. */
+    public Dd onAbend(String disposition) {
+        return new Dd(name, dsn, status, normalEnd, generation, kind, sysoutClass, output, parts, disposition);
+    }
+
+    /** The disposition the end of its step applies: after an abend the abnormal one, else (not coded) the normal. */
+    public String endAfter(boolean abended) {
+        return abended && abnormalEnd != null ? abnormalEnd : normalEnd;
+    }
+
+    public static Dd dummy(String name) {
+        return new Dd(name, null, null, null, null, "DUMMY", null, null, null, null);
+    }
+
+    public static Dd spool(String name, String sysoutClass, String output) {
+        return new Dd(name, null, null, null, null, "SYSOUT", sysoutClass, output, null, null);
+    }
+
+    /** #10086: an in-stream DD (`DD *` / `DATA`): its records are the data set, one per line, carried in `output`. */
+    public static Dd instream(String name, String body) {
+        return new Dd(name, null, null, null, null, "INSTREAM", null, body, null, null);
+    }
+
+    /** A concatenation the generated job cannot bind as IBM does: refused by name when the program opens it. */
+    public static Dd unbindable(String name, String why) {
+        return new Dd(name, null, null, null, null, "UNBINDABLE", null, why, null, null);
+    }
+
+    /** #4891: one entry per DD name, in order: a name coded on several entries is their concatenation. */
+    public static List<Dd> concatenated(List<Dd> dds) {
+        Map<String, List<Dd>> named = new LinkedHashMap<>();
+        for (Dd dd : dds) {
+            named.computeIfAbsent(dd.name(), k -> new ArrayList<>()).add(dd);
+        }
+        return named.values().stream()
+                .map(l -> l.size() == 1 ? l.get(0) : new Dd(l.get(0).name(), null, null, null, null,
+                        "CONCATENATION", null, null, List.copyOf(l), null))
+                .toList();
+    }
 }

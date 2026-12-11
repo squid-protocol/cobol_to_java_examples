@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Lgipvs01Service;
  * CICS program LGIPVS01 (base/src/lgipvs01.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: DFHCOMMAREA (base/src/lgipvs01.cbl, 90 bytes) -> Lgipvs01Dfhcommarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgipvs01")

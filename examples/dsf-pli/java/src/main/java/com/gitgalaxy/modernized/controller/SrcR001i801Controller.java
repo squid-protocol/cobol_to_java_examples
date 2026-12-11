@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.SrcR001i801Service;
  * CICS program R001I801 (src/R001I801.pli), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: INTERN_KOM_OMR (src/R001I101.pli, 26 bytes) -> SrcR001i801InternKomOmr.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/src-r001i801")

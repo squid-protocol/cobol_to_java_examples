@@ -53,7 +53,7 @@ public class SrcR001tk80Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK80.pli:70 (paragraph R01TK80) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL70(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 70", e);

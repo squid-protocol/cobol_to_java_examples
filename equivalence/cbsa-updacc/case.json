@@ -1,0 +1,374 @@
+{
+ "kind": "cics",
+ "corpus": "cics-banking-sample-application-cbsa",
+ "program": "UPDACC",
+ "program_source": "src/base/cobol_src/UPDACC.cbl",
+ "copy_dirs": [
+  "src/base/cobol_copy"
+ ],
+ "transid": "OUAC",
+ "clock": "2026/10/01 10:30:15.00",
+ "db2": {
+  "ddl": [
+   "etc/install/base/db2jcl/CRETB01.jcl",
+   "etc/install/base/db2jcl/CREI101.jcl"
+  ],
+  "seed": "@case/seed.sql",
+  "compare": [
+   "IBMUSER.ACCOUNT"
+  ],
+  "qualifier": "IBMUSER"
+ },
+ "commarea": {
+  "segments": [
+   {
+    "copybook": "src/base/cobol_src/UPDACC.cbl",
+    "record": "DFHCOMMAREA"
+   }
+  ]
+ },
+ "linked": true,
+ "screens": {},
+ "scenarios": [
+  {
+   "name": "update-type-overdraft-rate",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "1",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "SELECT +0, valid type: UPDATE sets type, overdraft and rate; the COMMAREA refilled from the host variables, the dates reformatted from Db2's ISO text; 'Y'"
+  },
+  {
+   "name": "update-negative-balance-account",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "3",
+    "COMM-ACC-TYPE": "LOAN",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "18.5"
+   },
+   "why": "a negative DECIMAL(12,2) balance into COMM-AVAIL-BAL / COMM-ACTUAL-BAL (S9(10)V99)"
+  },
+  {
+   "name": "update-max-values",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "6",
+    "COMM-ACC-TYPE": "CURRENT",
+    "COMM-OVERDRAFT": "99999999",
+    "COMM-INT-RATE": "9999.99"
+   },
+   "why": "COMM-OVERDRAFT 99999999 into INTEGER, COMM-INT-RATE 9999.99 into DECIMAL(6,2) (the largest each PICTURE holds); balance 9999999999.99"
+  },
+  {
+   "name": "leap-day-opened",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "6",
+    "COMM-ACC-TYPE": "CURRENT",
+    "COMM-OVERDRAFT": "2500",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "an account opened 2024-02-29: the date's parts moved by position"
+  },
+  {
+   "name": "account-not-found",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "99",
+    "COMM-ACC-TYPE": "CURRENT",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "SELECT INTO no row: SQLCODE +100, 'N', no UPDATE"
+  },
+  {
+   "name": "other-sort-code-not-found",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "123456",
+    "COMM-ACCNO": "1",
+    "COMM-ACC-TYPE": "CURRENT",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "COMM-SCODE is overwritten by the program's own SORTCODE (987654): account 123456/00000001 is never read, 987654/00000001 is"
+  },
+  {
+   "name": "blank-account-type",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "2",
+    "COMM-ACC-TYPE": "",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "type all spaces: 'N' after the SELECT, no UPDATE"
+  },
+  {
+   "name": "type-starts-with-space",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "2",
+    "COMM-ACC-TYPE": " SAVING",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "type's first byte a space: 'N', no UPDATE"
+  },
+  {
+   "name": "null-statement-date",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "4",
+    "COMM-ACC-TYPE": "ISA",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "3.1"
+   },
+   "why": "ACCOUNT_LAST_STATEMENT is NULL and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE"
+  },
+  {
+   "name": "mortgage-update",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "5",
+    "COMM-ACC-TYPE": "MORTGAGE",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "3.99"
+   },
+   "why": "a second successful update, a large negative balance"
+  },
+  {
+   "name": "eibcalen-full",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "1",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "commarea_length": 99,
+   "why": "the whole 99-byte COMMAREA passed: EIBCALEN equals the record, nothing past it"
+  },
+  {
+   "name": "foreign-sort-code-blank-type",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "123456",
+    "COMM-ACCNO": "2",
+    "COMM-ACC-TYPE": "",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "a failing run ('N', blank type) with a caller sort code other than the program's: MOVE SORTCODE TO COMM-SCODE is the only write, so the returned COMM-SCODE shows it (the success path rewrites it from the host variable)"
+  },
+  {
+   "name": "eyecatcher-refilled-from-db",
+   "commarea": {
+    "COMM-EYE": "ZZZZ",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "1",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the caller's COMM-EYE differs from the row's ACCOUNT_EYECATCHER: the success path's MOVE HV-ACCOUNT-EYECATCHER TO COMM-EYE is the only thing that makes the returned eyecatcher the row's"
+  },
+  {
+   "name": "dto-entry-update",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "1",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "as update-type-overdraft-rate, through the typed DTO alone (#4049): the link-area bytes no longer overwrite what in_ maps, so each COMM-* field's move from the DTO shows in the UPDATE and the refilled COMMAREA",
+   "dto_entry": true
+  },
+  {
+   "name": "dto-entry-account-not-found",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "99",
+    "COMM-ACC-TYPE": "CURRENT",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "as account-not-found, through the typed DTO alone (#4049): a failing run returns the caller's DTO fields as in_ mapped them",
+   "dto_entry": true
+  },
+  {
+   "name": "dto-entry-eibcalen-full",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "1",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "commarea_length": 99,
+   "why": "as eibcalen-full (99 bytes), through the typed DTO alone (#4049)",
+   "dto_entry": true
+  },
+  {
+   "name": "dto-entry-foreign-sort-code",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "123456",
+    "COMM-ACCNO": "2",
+    "COMM-ACC-TYPE": "",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0"
+   },
+   "why": "as foreign-sort-code-blank-type, through the typed DTO alone (#4049): in_ maps COMM-SCODE and COMM-EYE, the failing path returns them",
+   "dto_entry": true
+  },
+  {
+   "name": "dto-entry-eyecatcher",
+   "commarea": {
+    "COMM-EYE": "ZZZZ",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "1",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "as eyecatcher-refilled-from-db, through the typed DTO alone (#4049)",
+   "dto_entry": true
+  },
+  {
+   "name": "dto-entry-caller-fields-kept-on-failure",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "99",
+    "COMM-ACC-TYPE": "CURRENT",
+    "COMM-OVERDRAFT": "0",
+    "COMM-INT-RATE": "0",
+    "COMM-CUSTNO": "1234567890",
+    "COMM-OPENED": "15061999",
+    "COMM-LAST-STMT-DT": "01032026",
+    "COMM-NEXT-STMT-DT": "01042026",
+    "COMM-AVAIL-BAL": "-123.45",
+    "COMM-ACTUAL-BAL": "678.90",
+    "COMM-SUCCESS": "Y"
+   },
+   "dto_entry": true,
+   "why": "a failing run (account 99 not found) through the typed DTO alone, with every COMM-* field the caller sends non-blank / non-zero: the program writes only SCODE and SUCCESS on this path, so the returned COMMAREA shows each other field exactly as in_ mapped it (#4049; the field-by-field moves and widths at the DTO entry)"
+  },
+  {
+   "name": "null-eyecatcher",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "10",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_EYECATCHER (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  },
+  {
+   "name": "null-customer-number",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "11",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_CUSTOMER_NUMBER (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  },
+  {
+   "name": "null-next-statement",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "12",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_NEXT_STATEMENT (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  },
+  {
+   "name": "null-available-balance",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "13",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_AVAILABLE_BALANCE (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  },
+  {
+   "name": "null-actual-balance",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "14",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_ACTUAL_BALANCE (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  },
+  {
+   "name": "null-account-type",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "15",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_ACCOUNT_TYPE (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  },
+  {
+   "name": "null-interest-rate",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "16",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_INTEREST_RATE (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  },
+  {
+   "name": "null-overdraft-limit",
+   "commarea": {
+    "COMM-EYE": "ACCT",
+    "COMM-SCODE": "987654",
+    "COMM-ACCNO": "17",
+    "COMM-ACC-TYPE": "SAVING",
+    "COMM-OVERDRAFT": "750",
+    "COMM-INT-RATE": "1.25"
+   },
+   "why": "the row's only NULL is ACCOUNT_OVERDRAFT_LIMIT (every other column set) and its host variable has no indicator: SELECT INTO is SQLCODE -305, 'N', no UPDATE. Each column of the null test is judged alone, so a mutant that joins two of them with && instead of || cannot hide behind ACCOUNT_LAST_STATEMENT (#4049)"
+  }
+ ],
+ "notes": "CBSA's update-account service (UPDACC, LINKed with the UPDACC copybook's COMMAREA): the account is read by the program's own sort code (987654) and COMM-ACCNO with a SELECT INTO from Db2 table ACCOUNT (unqualified: the bind's QUALIFIER, IBMUSER); a failed SELECT (+100, -305 ...) or an account type that is blank or starts with a space gives COMM-SUCCESS 'N' and no UPDATE; otherwise ACCOUNT_TYPE, ACCOUNT_INTEREST_RATE and ACCOUNT_OVERDRAFT_LIMIT are UPDATEd, and the COMMAREA is refilled from the host variables, each date reformatted from Db2's character form (YYYY-MM-DD) to DDMMYYYY. The table is compared after every scenario."
+}

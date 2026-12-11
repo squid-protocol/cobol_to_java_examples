@@ -126,8 +126,8 @@
     "file": "app/app-transaction-type-db2/jcl/TRANEXTR.jcl",
     "kind": "utility",
     "reason": "data utilities only (DSNTIAUL, IEBGENER, IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "TranextrJobConfig",
+    "spring_job": "TRANEXTR",
     "steps": [
       {
         "step": "STEP10",
@@ -156,8 +156,8 @@
     "file": "app/jcl/ACCTFILE.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "AcctfileJobConfig",
+    "spring_job": "ACCTFILE",
     "steps": [
       {
         "step": "STEP05",
@@ -176,10 +176,10 @@
   {
     "job": "CARDFILE",
     "file": "app/jcl/CARDFILE.jcl",
-    "kind": "build",
-    "reason": "tooling (IDCAMS, SDSF)",
-    "generated": null,
-    "spring_job": null,
+    "kind": "utility",
+    "reason": "data utilities only (IDCAMS, SDSF)",
+    "generated": "CardfileJobConfig",
+    "spring_job": "CARDFILE",
     "steps": [
       {
         "step": "CLCIFIL",
@@ -264,10 +264,10 @@
   {
     "job": "CLOSEFIL",
     "file": "app/jcl/CLOSEFIL.jcl",
-    "kind": "build",
-    "reason": "builds / installs (SDSF)",
-    "generated": null,
-    "spring_job": null,
+    "kind": "utility",
+    "reason": "data utilities only (SDSF)",
+    "generated": "ClosefilJobConfig",
+    "spring_job": "CLOSEFIL",
     "steps": [
       {
         "step": "CLCIFIL",
@@ -280,8 +280,8 @@
     "file": "app/jcl/COMBTRAN.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS, SORT)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "CombtranJobConfig",
+    "spring_job": "COMBTRAN",
     "steps": [
       {
         "step": "STEP05R",
@@ -326,10 +326,10 @@
   {
     "job": "CUSTFILE",
     "file": "app/jcl/CUSTFILE.jcl",
-    "kind": "build",
-    "reason": "tooling (IDCAMS, SDSF)",
-    "generated": null,
-    "spring_job": null,
+    "kind": "utility",
+    "reason": "data utilities only (IDCAMS, SDSF)",
+    "generated": "CustfileJobConfig",
+    "spring_job": "CUSTFILE",
     "steps": [
       {
         "step": "CLCIFIL",
@@ -358,8 +358,8 @@
     "file": "app/jcl/DALYREJS.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "DalyrejsJobConfig",
+    "spring_job": "DALYREJS",
     "steps": [
       {
         "step": "STEP05",
@@ -372,8 +372,8 @@
     "file": "app/jcl/DEFCUST.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "DefcustJobConfig",
+    "spring_job": "DEFCUST",
     "steps": [
       {
         "step": "STEP05",
@@ -390,8 +390,8 @@
     "file": "app/jcl/DEFGDGB.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "DefgdgbJobConfig",
+    "spring_job": "DEFGDGB",
     "steps": [
       {
         "step": "STEP05",
@@ -404,8 +404,8 @@
     "file": "app/jcl/DEFGDGD.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS, IEBGENER)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "DefgdgdJobConfig",
+    "spring_job": "DEFGDGD",
     "steps": [
       {
         "step": "STEP10",
@@ -438,8 +438,8 @@
     "file": "app/jcl/DISCGRP.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "DiscgrpJobConfig",
+    "spring_job": "DISCGRP",
     "steps": [
       {
         "step": "STEP05",
@@ -460,8 +460,8 @@
     "file": "app/jcl/DUSRSECJ.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS, IEBGENER, IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "DusrsecjJobConfig",
+    "spring_job": "DUSRSECJ",
     "steps": [
       {
         "step": "PREDEL",
@@ -486,8 +486,8 @@
     "file": "app/jcl/ESDSRRDS.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS, IEBGENER, IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "EsdsrrdsJobConfig",
+    "spring_job": "ESDSRRDS",
     "steps": [
       {
         "step": "PREDEL",
@@ -548,8 +548,8 @@
     "file": "app/jcl/INTRDRJ1.JCL",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS, IEBGENER)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "Intrdrj1JobConfig",
+    "spring_job": "INTRDRJ1",
     "steps": [
       {
         "step": "IDCAMS",
@@ -566,8 +566,8 @@
     "file": "app/jcl/INTRDRJ2.JCL",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "Intrdrj2JobConfig",
+    "spring_job": "INTRDRJ2",
     "steps": [
       {
         "step": "IDCAMS",
@@ -578,10 +578,10 @@
   {
     "job": "OPENFIL",
     "file": "app/jcl/OPENFIL.jcl",
-    "kind": "build",
-    "reason": "builds / installs (SDSF)",
-    "generated": null,
-    "spring_job": null,
+    "kind": "utility",
+    "reason": "data utilities only (SDSF)",
+    "generated": "OpenfilJobConfig",
+    "spring_job": "OPENFIL",
     "steps": [
       {
         "step": "OPCIFIL",
@@ -608,8 +608,8 @@
     "file": "app/jcl/PRTCATBL.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS, IEFBR14, SORT)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "PrtcatblJobConfig",
+    "spring_job": "PRTCATBL",
     "steps": [
       {
         "step": "DELDEF",
@@ -690,8 +690,8 @@
     "file": "app/jcl/REPTFILE.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "ReptfileJobConfig",
+    "spring_job": "REPTFILE",
     "steps": [
       {
         "step": "STEP05",
@@ -704,8 +704,8 @@
     "file": "app/jcl/TCATBALF.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "TcatbalfJobConfig",
+    "spring_job": "TCATBALF",
     "steps": [
       {
         "step": "STEP05",
@@ -726,8 +726,8 @@
     "file": "app/jcl/TRANBKP.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "TranbkpJobConfig",
+    "spring_job": "TRANBKP",
     "steps": [
       {
         "step": "STEP05R.PRC001",
@@ -748,8 +748,8 @@
     "file": "app/jcl/TRANCATG.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "TrancatgJobConfig",
+    "spring_job": "TRANCATG",
     "steps": [
       {
         "step": "STEP05",
@@ -768,10 +768,10 @@
   {
     "job": "TRANFILE",
     "file": "app/jcl/TRANFILE.jcl",
-    "kind": "build",
-    "reason": "tooling (IDCAMS, SDSF)",
-    "generated": null,
-    "spring_job": null,
+    "kind": "utility",
+    "reason": "data utilities only (IDCAMS, SDSF)",
+    "generated": "TranfileJobConfig",
+    "spring_job": "TRANFILE",
     "steps": [
       {
         "step": "CLCIFIL",
@@ -812,8 +812,8 @@
     "file": "app/jcl/TRANIDX.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "TranidxJobConfig",
+    "spring_job": "TRANIDX",
     "steps": [
       {
         "step": "STEP20",
@@ -856,8 +856,8 @@
     "file": "app/jcl/TRANTYPE.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "TrantypeJobConfig",
+    "spring_job": "TRANTYPE",
     "steps": [
       {
         "step": "STEP05",
@@ -906,8 +906,8 @@
     "file": "app/jcl/XREFFILE.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "XreffileJobConfig",
+    "spring_job": "XREFFILE",
     "steps": [
       {
         "step": "STEP05",
@@ -1098,8 +1098,8 @@
     "file": "samples/jcl/LISTCAT.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS, IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "ListfilsJobConfig",
+    "spring_job": "LISTFILS",
     "steps": [
       {
         "step": "STEP01",
@@ -1130,8 +1130,8 @@
     "file": "samples/jcl/REPRTEST.jcl",
     "kind": "utility",
     "reason": "data utilities only (IDCAMS)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "ReprtestJobConfig",
+    "spring_job": "REPRTEST",
     "steps": [
       {
         "step": "STEP05.PRC001",
@@ -1144,8 +1144,8 @@
     "file": "samples/jcl/SORTTEST.jcl",
     "kind": "utility",
     "reason": "data utilities only (SORT)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "SorttestJobConfig",
+    "spring_job": "SORTTEST",
     "steps": [
       {
         "step": "STEP05R",

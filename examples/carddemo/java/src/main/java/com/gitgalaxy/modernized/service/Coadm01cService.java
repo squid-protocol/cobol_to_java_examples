@@ -18,7 +18,7 @@ import com.gitgalaxy.modernized.exception.*;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of RECEIVE at line 194 (paragraph RECEIVE-MENU-SCREEN) is never tested
  * Screens (#3619): Coadm1aScreen.
  */
@@ -124,7 +124,7 @@ public class Coadm01cService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchCdemoAdminOptPgmnameL145(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -133,14 +133,14 @@ public class Coadm01cService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchCdemoToProgramL168(CicsTask task, String program) {
         return task.xctl(program.stripTrailing(), null);
     }
 
     /**
      * EXEC CICS HANDLE CONDITION at app/cbl/COADM01C.cbl:77 (paragraph MAIN-PARA) routes PGMIDERR to PGMIDERR-ERR-PARA.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionPgmiderrL77(CicsConditionException e) {
         log.info("HANDLE CONDITION PGMIDERR LABEL PGMIDERR-ERR-PARA at line 77", e);

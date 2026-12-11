@@ -86,7 +86,7 @@ public class SrcR001tk07Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL548(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -95,7 +95,7 @@ public class SrcR001tk07Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL1952(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -104,7 +104,7 @@ public class SrcR001tk07Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL2009(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -166,7 +166,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001TK07.pli:2046 (paragraph SJEKK_UT): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL2046() {
         throw new UnitOfWorkRollbackException("SRC__R001TK07", "src/R001TK07.pli:2046");
@@ -174,7 +174,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK07.pli:252 (paragraph R001TK7) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL252(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 252", e);
@@ -183,7 +183,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:725 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL725() {
@@ -192,7 +192,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:736 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL736() {
@@ -201,7 +201,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:755 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL755() {
@@ -210,7 +210,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:765 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL765() {
@@ -219,7 +219,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:786 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL786() {
@@ -228,7 +228,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:797 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL797() {
@@ -237,7 +237,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:816 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL816() {
@@ -246,7 +246,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:826 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL826() {
@@ -255,7 +255,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:844 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL844() {
@@ -264,7 +264,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:855 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL855() {
@@ -273,7 +273,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:874 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL874() {
@@ -282,7 +282,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:884 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL884() {
@@ -291,7 +291,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:905 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL905() {
@@ -300,7 +300,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:916 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL916() {
@@ -309,7 +309,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:935 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL935() {
@@ -318,7 +318,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:945 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL945() {
@@ -327,7 +327,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:963 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL963() {
@@ -336,7 +336,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:974 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL974() {
@@ -345,7 +345,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:993 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL993() {
@@ -354,7 +354,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1003 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1003() {
@@ -363,7 +363,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1219 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1219() {
@@ -372,7 +372,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1232 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1232() {
@@ -381,7 +381,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1258 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1258() {
@@ -390,7 +390,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1272 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1272() {
@@ -399,7 +399,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1297 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1297() {
@@ -408,7 +408,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1311 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1311() {
@@ -417,7 +417,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1336 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1336() {
@@ -426,7 +426,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1350 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1350() {
@@ -435,7 +435,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1375 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1375() {
@@ -444,7 +444,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1389 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1389() {
@@ -453,7 +453,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1411 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1411() {
@@ -462,7 +462,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1421 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1421() {
@@ -471,7 +471,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1443 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1443() {
@@ -480,7 +480,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1453 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1453() {
@@ -489,7 +489,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1496 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1496() {
@@ -498,7 +498,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1506 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1506() {
@@ -507,7 +507,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1531 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1531() {
@@ -516,7 +516,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1541 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1541() {
@@ -525,7 +525,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1566 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1566() {
@@ -534,7 +534,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1576 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1576() {
@@ -543,7 +543,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK07.pli:1586 (paragraph SKRIV_FIL) routes NOTFND to LEGGINN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1586(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL LEGGINN at line 1586", e);
@@ -552,7 +552,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK07.pli:1612 (paragraph SKRIV_FIL) routes NOTFND to LEGGINN_2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1612(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL LEGGINN_2 at line 1612", e);
@@ -561,7 +561,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1853 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1853() {
@@ -570,7 +570,7 @@ public class SrcR001tk07Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001TK07.pli:1872 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1872() {

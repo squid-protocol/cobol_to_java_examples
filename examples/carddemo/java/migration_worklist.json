@@ -64,37 +64,37 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:322"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:674"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl:367"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/app-authorization-ims-db2-mq/csd/CRDDEMO2.csd:49"
@@ -116,19 +116,19 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:322"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:674"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/app-authorization-ims-db2-mq/csd/CRDDEMO2.csd:39"
@@ -150,13 +150,13 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COADM01C.cbl:145"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/app-transaction-type-db2/csd/CRDDEMOD.csd:25"
@@ -178,25 +178,25 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:620"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:648"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COADM01C.cbl:145"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/app-transaction-type-db2/csd/CRDDEMOD.csd:35"
@@ -218,25 +218,25 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:620"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:648"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COADM01C.cbl:145"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/app-transaction-type-db2/csd/CRDDEMOD.csd:35"
@@ -258,19 +258,19 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:306"
@@ -292,19 +292,19 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:317"
@@ -326,61 +326,61 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:620"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:457"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COSGN00C.cbl:231"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:196"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:206"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:514"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR01C.cbl:175"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR02C.cbl:258"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR03C.cbl:205"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:327"
@@ -402,19 +402,19 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:337"
@@ -436,31 +436,31 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDLIC.cbl:538"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDLIC.cbl:566"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:357"
@@ -482,31 +482,31 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDLIC.cbl:538"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDLIC.cbl:566"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:347"
@@ -528,31 +528,31 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDLIC.cbl:538"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDLIC.cbl:566"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:367"
@@ -574,91 +574,91 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:322"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:674"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COACTUPC.cbl:956"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COACTVWC.cbl:349"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COBIL00C.cbl:281"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDLIC.cbl:402"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDSLC.cbl:331"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COCRDUPC.cbl:473"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/CORPT00C.cbl:548"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COSGN00C.cbl:236"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COTRN00C.cbl:192"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COTRN00C.cbl:518"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COTRN01C.cbl:205"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COTRN02C.cbl:508"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:399"
@@ -680,19 +680,19 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:409"
@@ -714,25 +714,25 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COTRN01C.cbl:205"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:419"
@@ -754,31 +754,31 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COTRN00C.cbl:192"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COTRN00C.cbl:518"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:429"
@@ -800,19 +800,19 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:156"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COMEN01C.cbl:184"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:439"
@@ -834,13 +834,13 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COADM01C.cbl:145"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:449"
@@ -862,13 +862,13 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COADM01C.cbl:145"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:459"
@@ -890,31 +890,31 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COADM01C.cbl:145"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:196"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:206"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:514"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:469"
@@ -936,31 +936,31 @@
       "category": "commarea-mismatch",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COADM01C.cbl:145"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:196"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:206"
         },
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "CICS resources",
           "section": "commarea_contracts",
           "source": "app/cbl/COUSR00C.cbl:514"
         },
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/csd/CARDDEMO.CSD:479"
@@ -1278,7 +1278,7 @@
       "category": "missing-layout",
       "facts": [
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/app-vsam-mq/csd/CRDDEMOM.csd:17"
@@ -1299,7 +1299,7 @@
       "category": "missing-layout",
       "facts": [
         {
-          "field_testing": "open (4 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "entry transactions",
           "section": "entry_transactions",
           "source": "app/app-vsam-mq/csd/CRDDEMOM.csd:27"
@@ -1387,133 +1387,49 @@
       "category": "batch-utility",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "STEP01 EXEC DBUNLDGS",
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "STEP05R.PRC001 EXEC IDCAMS",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
-          "source": "app/app-authorization-ims-db2-mq/jcl/UNLDGSAM.JCL:26"
+          "source": "app/jcl/PRTCATBL.jcl:29"
         }
       ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/UnldgsamJobConfig.java",
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/PrtcatblJobConfig.java",
       "id": "WL-0043",
       "line": null,
       "nature": "port",
-      "program": "app/app-authorization-ims-db2-mq/jcl/UNLDGSAM.JCL",
+      "program": "app/jcl/PRTCATBL.jcl",
       "symbols": [
-        "UnldgsamJobConfig#STEP01"
+        "PrtcatblJobConfig#STEP05R.PRC001"
       ],
-      "text": "STEP01 runs DBUNLDGS through DFSRRC00, which uses the DFSRRC00 PARM position 14 ('N'), an IMS region option the oracle has no model of, which the DFSRRC00 model refuses -- not run: a utility step to port"
+      "text": "STEP05R.PRC001 runs IDCAMS, which its SYSIN is a dataset of control statements (not read) -- not run as a record copy: a utility step to port"
     },
     {
       "category": "batch-utility",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "STEP01 EXEC PAUDBUNL",
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "STEP05R.PRC001 EXEC IDCAMS",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
-          "source": "app/app-authorization-ims-db2-mq/jcl/UNLDPADB.JCL:38"
+          "source": "app/jcl/TRANBKP.jcl:23"
         }
       ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/UnldpadbJobConfig.java",
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/TranbkpJobConfig.java",
       "id": "WL-0044",
       "line": null,
       "nature": "port",
-      "program": "app/app-authorization-ims-db2-mq/jcl/UNLDPADB.JCL",
+      "program": "app/jcl/TRANBKP.jcl",
       "symbols": [
-        "UnldpadbJobConfig#STEP01"
+        "TranbkpJobConfig#STEP05R.PRC001"
       ],
-      "text": "STEP01 runs PAUDBUNL through DFSRRC00, which uses the DFSRRC00 PARM position 14 ('N'), an IMS region option the oracle has no model of, which the DFSRRC00 model refuses -- not run: a utility step to port"
+      "text": "STEP05R.PRC001 runs IDCAMS, which its SYSIN is a dataset of control statements (not read) -- not run as a record copy: a utility step to port"
     },
     {
       "category": "batch-utility",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "STEP01 EXEC IDCAMS",
-          "ledger_field": "JCL job flow",
-          "section": "job_steps",
-          "source": "app/jcl/CBEXPORT.jcl:24"
-        }
-      ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/CbexportJobConfig.java",
-      "id": "WL-0045",
-      "line": null,
-      "nature": "port",
-      "program": "app/jcl/CBEXPORT.jcl",
-      "symbols": [
-        "CbexportJobConfig#STEP01"
-      ],
-      "text": "STEP01 runs IDCAMS, which uses more than one IDCAMS command, which the IDCAMS model refuses -- not run as a record copy: a utility step to port"
-    },
-    {
-      "category": "batch-utility",
-      "facts": [
-        {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "DELDEF01 EXEC IDCAMS",
-          "ledger_field": "JCL job flow",
-          "section": "job_steps",
-          "source": "app/jcl/CREASTMT.JCL:22"
-        }
-      ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/CreastmtJobConfig.java",
-      "id": "WL-0046",
-      "line": null,
-      "nature": "port",
-      "program": "app/jcl/CREASTMT.JCL",
-      "symbols": [
-        "CreastmtJobConfig#DELDEF01"
-      ],
-      "text": "DELDEF01 runs IDCAMS, which uses more than one IDCAMS command, which the IDCAMS model refuses -- not run as a record copy: a utility step to port"
-    },
-    {
-      "category": "batch-utility",
-      "facts": [
-        {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "STEP010 EXEC SORT",
-          "ledger_field": "JCL job flow",
-          "section": "job_steps",
-          "source": "app/jcl/CREASTMT.JCL:44"
-        }
-      ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/CreastmtJobConfig.java",
-      "id": "WL-0047",
-      "line": null,
-      "nature": "port",
-      "program": "app/jcl/CREASTMT.JCL",
-      "symbols": [
-        "CreastmtJobConfig#STEP010"
-      ],
-      "text": "STEP010 runs SORT, which is a DFSORT SORT the model lowers, but the job facts carry no record length (LRECL) to lower it -- not run: a utility step to port"
-    },
-    {
-      "category": "batch-utility",
-      "facts": [
-        {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "STEP05R EXEC SORT",
-          "ledger_field": "JCL job flow",
-          "section": "job_steps",
-          "source": "app/jcl/TRANREPT.jcl:37"
-        }
-      ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/TranreptJobConfig.java",
-      "id": "WL-0048",
-      "line": null,
-      "nature": "port",
-      "program": "app/jcl/TRANREPT.jcl",
-      "symbols": [
-        "TranreptJobConfig#STEP05R"
-      ],
-      "text": "STEP05R runs SORT, which is a DFSORT SORT the model lowers, but the job facts carry no record length (LRECL) to lower it -- not run: a utility step to port"
-    },
-    {
-      "category": "batch-utility",
-      "facts": [
-        {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "STEP05R.PRC001 EXEC IDCAMS",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -1521,7 +1437,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/batch/TranreptJobConfig.java",
-      "id": "WL-0049",
+      "id": "WL-0045",
       "line": null,
       "nature": "port",
       "program": "app/jcl/TRANREPT.jcl",
@@ -1531,17 +1447,59 @@
       "text": "STEP05R.PRC001 runs IDCAMS, which its SYSIN is a dataset of control statements (not read) -- not run as a record copy: a utility step to port"
     },
     {
+      "category": "batch-utility",
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "STEP05 EXEC IDCAMS",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "samples/jcl/LISTCAT.jcl:27"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ListfilsJobConfig.java",
+      "id": "WL-0046",
+      "line": null,
+      "nature": "port",
+      "program": "samples/jcl/LISTCAT.jcl",
+      "symbols": [
+        "ListfilsJobConfig#STEP05"
+      ],
+      "text": "STEP05 runs IDCAMS, which uses the IDCAMS LISTCAT command (a catalog or VSAM effect the oracle has no model of), which the IDCAMS model refuses (the IDCAMS LISTCAT command (a catalog or VSAM effect the oracle has no model of)) -- not run as a record copy: a utility step to port"
+    },
+    {
+      "category": "batch-utility",
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "STEP05.PRC001 EXEC IDCAMS",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "samples/jcl/REPRTEST.jcl:23"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ReprtestJobConfig.java",
+      "id": "WL-0047",
+      "line": null,
+      "nature": "port",
+      "program": "samples/jcl/REPRTEST.jcl",
+      "symbols": [
+        "ReprtestJobConfig#STEP05.PRC001"
+      ],
+      "text": "STEP05.PRC001 runs IDCAMS, which its SYSIN is a dataset of control statements (not read) -- not run as a record copy: a utility step to port"
+    },
+    {
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl:857"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java",
-      "id": "WL-0050",
+      "id": "WL-0048",
       "line": 35,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -1555,14 +1513,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl:986"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java",
-      "id": "WL-0051",
+      "id": "WL-0049",
       "line": 36,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -1576,14 +1534,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl:1001"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java",
-      "id": "WL-0052",
+      "id": "WL-0050",
       "line": 37,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -1597,14 +1555,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:715"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus0cService.java",
-      "id": "WL-0053",
+      "id": "WL-0051",
       "line": 33,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl",
@@ -1618,14 +1576,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl:400"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus1cService.java",
-      "id": "WL-0054",
+      "id": "WL-0052",
       "line": 23,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl",
@@ -1639,15 +1597,15 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl:91"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus2cService.java",
-      "id": "WL-0055",
-      "line": 21,
+      "id": "WL-0053",
+      "line": 22,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
       "symbols": [
@@ -1660,15 +1618,15 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl:95"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus2cService.java",
-      "id": "WL-0056",
-      "line": 22,
+      "id": "WL-0054",
+      "line": 23,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
       "symbols": [
@@ -1681,15 +1639,15 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:931"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
-      "id": "WL-0057",
-      "line": 24,
+      "id": "WL-0055",
+      "line": 25,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
       "symbols": [
@@ -1702,15 +1660,15 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1588"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
-      "id": "WL-0058",
-      "line": 25,
+      "id": "WL-0056",
+      "line": 26,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
       "symbols": [
@@ -1723,15 +1681,15 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:642"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0059",
-      "line": 23,
+      "id": "WL-0057",
+      "line": 24,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [
@@ -1744,15 +1702,15 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1433"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0060",
-      "line": 24,
+      "id": "WL-0058",
+      "line": 25,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [
@@ -1765,15 +1723,15 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1684"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0061",
-      "line": 25,
+      "id": "WL-0059",
+      "line": 26,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [
@@ -1786,14 +1744,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COACTUPC.cbl:1040"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0062",
+      "id": "WL-0060",
       "line": 38,
       "nature": "review",
       "program": "app/cbl/COACTUPC.cbl",
@@ -1807,14 +1765,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COACTUPC.cbl:3594"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0063",
+      "id": "WL-0061",
       "line": 39,
       "nature": "review",
       "program": "app/cbl/COACTUPC.cbl",
@@ -1828,14 +1786,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COACTUPC.cbl:4211"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0064",
+      "id": "WL-0062",
       "line": 40,
       "nature": "review",
       "program": "app/cbl/COACTUPC.cbl",
@@ -1849,14 +1807,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COACTVWC.cbl:583"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactvwcService.java",
-      "id": "WL-0065",
+      "id": "WL-0063",
       "line": 34,
       "nature": "review",
       "program": "app/cbl/COACTVWC.cbl",
@@ -1870,14 +1828,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COACTVWC.cbl:611"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactvwcService.java",
-      "id": "WL-0066",
+      "id": "WL-0064",
       "line": 35,
       "nature": "review",
       "program": "app/cbl/COACTVWC.cbl",
@@ -1891,14 +1849,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COACTVWC.cbl:924"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactvwcService.java",
-      "id": "WL-0067",
+      "id": "WL-0065",
       "line": 36,
       "nature": "review",
       "program": "app/cbl/COACTVWC.cbl",
@@ -1912,14 +1870,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COADM01C.cbl:194"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coadm01cService.java",
-      "id": "WL-0068",
+      "id": "WL-0066",
       "line": 22,
       "nature": "review",
       "program": "app/cbl/COADM01C.cbl",
@@ -1933,14 +1891,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COBIL00C.cbl:308"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cobil00cService.java",
-      "id": "WL-0069",
+      "id": "WL-0067",
       "line": 37,
       "nature": "review",
       "program": "app/cbl/COBIL00C.cbl",
@@ -1954,14 +1912,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDLIC.cbl:939"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdlicService.java",
-      "id": "WL-0070",
+      "id": "WL-0068",
       "line": 31,
       "nature": "review",
       "program": "app/cbl/COCRDLIC.cbl",
@@ -1975,14 +1933,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDLIC.cbl:963"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdlicService.java",
-      "id": "WL-0071",
+      "id": "WL-0069",
       "line": 32,
       "nature": "review",
       "program": "app/cbl/COCRDLIC.cbl",
@@ -1996,14 +1954,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDLIC.cbl:1129"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdlicService.java",
-      "id": "WL-0072",
+      "id": "WL-0070",
       "line": 33,
       "nature": "review",
       "program": "app/cbl/COCRDLIC.cbl",
@@ -2017,14 +1975,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDLIC.cbl:1273"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdlicService.java",
-      "id": "WL-0073",
+      "id": "WL-0071",
       "line": 34,
       "nature": "review",
       "program": "app/cbl/COCRDLIC.cbl",
@@ -2038,14 +1996,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDSLC.cbl:569"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdslcService.java",
-      "id": "WL-0074",
+      "id": "WL-0072",
       "line": 29,
       "nature": "review",
       "program": "app/cbl/COCRDSLC.cbl",
@@ -2059,14 +2017,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDSLC.cbl:597"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdslcService.java",
-      "id": "WL-0075",
+      "id": "WL-0073",
       "line": 30,
       "nature": "review",
       "program": "app/cbl/COCRDSLC.cbl",
@@ -2080,14 +2038,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDSLC.cbl:865"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdslcService.java",
-      "id": "WL-0076",
+      "id": "WL-0074",
       "line": 31,
       "nature": "review",
       "program": "app/cbl/COCRDSLC.cbl",
@@ -2101,14 +2059,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDUPC.cbl:579"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java",
-      "id": "WL-0077",
+      "id": "WL-0075",
       "line": 30,
       "nature": "review",
       "program": "app/cbl/COCRDUPC.cbl",
@@ -2122,14 +2080,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDUPC.cbl:1329"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java",
-      "id": "WL-0078",
+      "id": "WL-0076",
       "line": 31,
       "nature": "review",
       "program": "app/cbl/COCRDUPC.cbl",
@@ -2143,14 +2101,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COCRDUPC.cbl:1539"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java",
-      "id": "WL-0079",
+      "id": "WL-0077",
       "line": 32,
       "nature": "review",
       "program": "app/cbl/COCRDUPC.cbl",
@@ -2164,14 +2122,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COMEN01C.cbl:227"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Comen01cService.java",
-      "id": "WL-0080",
+      "id": "WL-0078",
       "line": 22,
       "nature": "review",
       "program": "app/cbl/COMEN01C.cbl",
@@ -2185,14 +2143,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/CORPT00C.cbl:598"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Corpt00cService.java",
-      "id": "WL-0081",
+      "id": "WL-0079",
       "line": 25,
       "nature": "review",
       "program": "app/cbl/CORPT00C.cbl",
@@ -2206,14 +2164,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COSGN00C.cbl:110"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cosgn00cService.java",
-      "id": "WL-0082",
+      "id": "WL-0080",
       "line": 28,
       "nature": "review",
       "program": "app/cbl/COSGN00C.cbl",
@@ -2227,14 +2185,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COTRN00C.cbl:556"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn00cService.java",
-      "id": "WL-0083",
+      "id": "WL-0081",
       "line": 30,
       "nature": "review",
       "program": "app/cbl/COTRN00C.cbl",
@@ -2248,14 +2206,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COTRN01C.cbl:232"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn01cService.java",
-      "id": "WL-0084",
+      "id": "WL-0082",
       "line": 27,
       "nature": "review",
       "program": "app/cbl/COTRN01C.cbl",
@@ -2269,14 +2227,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COTRN02C.cbl:541"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn02cService.java",
-      "id": "WL-0085",
+      "id": "WL-0083",
       "line": 36,
       "nature": "review",
       "program": "app/cbl/COTRN02C.cbl",
@@ -2290,14 +2248,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COUSR00C.cbl:551"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr00cService.java",
-      "id": "WL-0086",
+      "id": "WL-0084",
       "line": 30,
       "nature": "review",
       "program": "app/cbl/COUSR00C.cbl",
@@ -2311,14 +2269,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COUSR01C.cbl:203"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr01cService.java",
-      "id": "WL-0087",
+      "id": "WL-0085",
       "line": 27,
       "nature": "review",
       "program": "app/cbl/COUSR01C.cbl",
@@ -2332,14 +2290,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COUSR02C.cbl:285"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr02cService.java",
-      "id": "WL-0088",
+      "id": "WL-0086",
       "line": 28,
       "nature": "review",
       "program": "app/cbl/COUSR02C.cbl",
@@ -2353,14 +2311,14 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "app/cbl/COUSR03C.cbl:232"
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr03cService.java",
-      "id": "WL-0089",
+      "id": "WL-0087",
       "line": 28,
       "nature": "review",
       "program": "app/cbl/COUSR03C.cbl",
@@ -2374,7 +2332,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl:141",
@@ -2382,7 +2340,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/AuthfrdsRepository.java",
-      "id": "WL-0090",
+      "id": "WL-0088",
       "line": null,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
@@ -2396,7 +2354,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl:222",
@@ -2404,7 +2362,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/AuthfrdsRepository.java",
-      "id": "WL-0091",
+      "id": "WL-0089",
       "line": null,
       "nature": "review",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
@@ -2418,7 +2376,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl:201",
@@ -2426,7 +2384,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0092",
+      "id": "WL-0090",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl",
@@ -2440,7 +2398,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl:137",
@@ -2448,7 +2406,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0093",
+      "id": "WL-0091",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl",
@@ -2462,7 +2420,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl:171",
@@ -2470,7 +2428,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0094",
+      "id": "WL-0092",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl",
@@ -2484,7 +2442,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:354",
@@ -2492,7 +2450,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0095",
+      "id": "WL-0093",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
@@ -2506,7 +2464,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:338",
@@ -2514,7 +2472,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0096",
+      "id": "WL-0094",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
@@ -2528,7 +2486,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1900",
@@ -2536,7 +2494,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0097",
+      "id": "WL-0095",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
@@ -2550,7 +2508,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1803",
@@ -2558,7 +2516,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0098",
+      "id": "WL-0096",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
@@ -2572,7 +2530,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1846",
@@ -2580,7 +2538,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0099",
+      "id": "WL-0097",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
@@ -2594,7 +2552,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1627",
@@ -2602,7 +2560,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0100",
+      "id": "WL-0098",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
@@ -2616,7 +2574,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1597",
@@ -2624,7 +2582,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0101",
+      "id": "WL-0099",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
@@ -2638,7 +2596,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1475",
@@ -2646,7 +2604,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0102",
+      "id": "WL-0100",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
@@ -2660,7 +2618,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1544",
@@ -2668,7 +2626,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java",
-      "id": "WL-0103",
+      "id": "WL-0101",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
@@ -2682,7 +2640,7 @@
       "category": "db2-dialect",
       "facts": [
         {
-          "field_testing": "open (3 public / 0 private estates)",
+          "field_testing": "open (5 public / 0 private estates)",
           "ledger_field": "DB2 table access",
           "section": "db2_tables",
           "source": "app/app-transaction-type-db2/cpy/CSDB2RPY.cpy:23",
@@ -2690,7 +2648,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/repository/db2/Sysdummy1Repository.java",
-      "id": "WL-0104",
+      "id": "WL-0102",
       "line": null,
       "nature": "review",
       "program": "app/app-transaction-type-db2/cpy/CSDB2RPY.cpy",
@@ -2703,7 +2661,7 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java",
-      "id": "WL-0105",
+      "id": "WL-0103",
       "line": 113,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -2715,7 +2673,7 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus0cService.java",
-      "id": "WL-0106",
+      "id": "WL-0104",
       "line": 184,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl",
@@ -2727,7 +2685,7 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus1cService.java",
-      "id": "WL-0107",
+      "id": "WL-0105",
       "line": 155,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl",
@@ -2739,32 +2697,32 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
+      "id": "WL-0106",
+      "line": 173,
+      "nature": "port",
+      "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
+      "symbols": [],
+      "text": "split the transaction here",
+      "ticket": "ai_agent_jobs/COTRTLIC_port_ticket.md"
+    },
+    {
+      "category": "transaction-split",
+      "facts": [],
+      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
+      "id": "WL-0107",
+      "line": 183,
+      "nature": "port",
+      "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
+      "symbols": [],
+      "text": "split the transaction here",
+      "ticket": "ai_agent_jobs/COTRTLIC_port_ticket.md"
+    },
+    {
+      "category": "transaction-split",
+      "facts": [],
+      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
       "id": "WL-0108",
-      "line": 172,
-      "nature": "port",
-      "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
-      "symbols": [],
-      "text": "split the transaction here",
-      "ticket": "ai_agent_jobs/COTRTLIC_port_ticket.md"
-    },
-    {
-      "category": "transaction-split",
-      "facts": [],
-      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
-      "id": "WL-0109",
-      "line": 182,
-      "nature": "port",
-      "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
-      "symbols": [],
-      "text": "split the transaction here",
-      "ticket": "ai_agent_jobs/COTRTLIC_port_ticket.md"
-    },
-    {
-      "category": "transaction-split",
-      "facts": [],
-      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
-      "id": "WL-0110",
-      "line": 192,
+      "line": 193,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
       "symbols": [],
@@ -2775,8 +2733,32 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
+      "id": "WL-0109",
+      "line": 152,
+      "nature": "port",
+      "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
+      "symbols": [],
+      "text": "split the transaction here",
+      "ticket": "ai_agent_jobs/COTRTUPC_port_ticket.md"
+    },
+    {
+      "category": "transaction-split",
+      "facts": [],
+      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
+      "id": "WL-0110",
+      "line": 162,
+      "nature": "port",
+      "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
+      "symbols": [],
+      "text": "split the transaction here",
+      "ticket": "ai_agent_jobs/COTRTUPC_port_ticket.md"
+    },
+    {
+      "category": "transaction-split",
+      "facts": [],
+      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
       "id": "WL-0111",
-      "line": 151,
+      "line": 172,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [],
@@ -2788,31 +2770,7 @@
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
       "id": "WL-0112",
-      "line": 161,
-      "nature": "port",
-      "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
-      "symbols": [],
-      "text": "split the transaction here",
-      "ticket": "ai_agent_jobs/COTRTUPC_port_ticket.md"
-    },
-    {
-      "category": "transaction-split",
-      "facts": [],
-      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0113",
-      "line": 171,
-      "nature": "port",
-      "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
-      "symbols": [],
-      "text": "split the transaction here",
-      "ticket": "ai_agent_jobs/COTRTUPC_port_ticket.md"
-    },
-    {
-      "category": "transaction-split",
-      "facts": [],
-      "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0114",
-      "line": 181,
+      "line": 182,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [],
@@ -2823,7 +2781,7 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coacct01Service.java",
-      "id": "WL-0115",
+      "id": "WL-0113",
       "line": 87,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/COACCT01.cbl",
@@ -2835,7 +2793,7 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Codate01Service.java",
-      "id": "WL-0116",
+      "id": "WL-0114",
       "line": 76,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/CODATE01.cbl",
@@ -2847,7 +2805,7 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0117",
+      "id": "WL-0115",
       "line": 191,
       "nature": "port",
       "program": "app/cbl/COACTUPC.cbl",
@@ -2859,7 +2817,7 @@
       "category": "transaction-split",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java",
-      "id": "WL-0118",
+      "id": "WL-0116",
       "line": 167,
       "nature": "port",
       "program": "app/cbl/COCRDUPC.cbl",
@@ -2871,7 +2829,7 @@
       "category": "interface-call",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Corpt00cService.java",
-      "id": "WL-0119",
+      "id": "WL-0117",
       "line": 152,
       "nature": "port",
       "program": "app/cbl/CORPT00C.cbl",
@@ -2883,7 +2841,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CBPAUP0J STEP01",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -2891,7 +2849,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbpaup0cService.java",
-      "id": "WL-0120",
+      "id": "WL-0118",
       "line": 26,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/CBPAUP0C.cbl",
@@ -2905,7 +2863,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java",
-      "id": "WL-0121",
+      "id": "WL-0119",
       "line": 82,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -2917,7 +2875,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java",
-      "id": "WL-0122",
+      "id": "WL-0120",
       "line": 88,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -2936,7 +2894,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java",
-      "id": "WL-0123",
+      "id": "WL-0121",
       "line": 132,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
@@ -2950,7 +2908,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus0cService.java",
-      "id": "WL-0124",
+      "id": "WL-0122",
       "line": 104,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl",
@@ -2962,7 +2920,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus0cService.java",
-      "id": "WL-0125",
+      "id": "WL-0123",
       "line": 110,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl",
@@ -2974,7 +2932,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus1cService.java",
-      "id": "WL-0126",
+      "id": "WL-0124",
       "line": 90,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl",
@@ -2986,7 +2944,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus1cService.java",
-      "id": "WL-0127",
+      "id": "WL-0125",
       "line": 96,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl",
@@ -2998,8 +2956,8 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus2cService.java",
-      "id": "WL-0128",
-      "line": 33,
+      "id": "WL-0126",
+      "line": 34,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
       "symbols": [],
@@ -3010,8 +2968,8 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Copaus2cService.java",
-      "id": "WL-0129",
-      "line": 39,
+      "id": "WL-0127",
+      "line": 40,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
       "symbols": [],
@@ -3022,7 +2980,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "UNLDGSAM STEP01",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3030,7 +2988,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/DbunldgsService.java",
-      "id": "WL-0130",
+      "id": "WL-0128",
       "line": 26,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/DBUNLDGS.CBL",
@@ -3044,7 +3002,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "LOADPADB STEP01",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3052,7 +3010,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/PaudblodService.java",
-      "id": "WL-0131",
+      "id": "WL-0129",
       "line": 28,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/PAUDBLOD.CBL",
@@ -3066,7 +3024,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "UNLDPADB STEP01",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3074,7 +3032,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/PaudbunlService.java",
-      "id": "WL-0132",
+      "id": "WL-0130",
       "line": 28,
       "nature": "port",
       "program": "app/app-authorization-ims-db2-mq/cbl/PAUDBUNL.CBL",
@@ -3088,7 +3046,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "MNTTRDB2 STEP1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3096,8 +3054,8 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CobtupdtService.java",
-      "id": "WL-0133",
-      "line": 30,
+      "id": "WL-0131",
+      "line": 31,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl",
       "symbols": [
@@ -3110,8 +3068,8 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
-      "id": "WL-0134",
-      "line": 95,
+      "id": "WL-0132",
+      "line": 96,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
       "symbols": [],
@@ -3122,8 +3080,8 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java",
-      "id": "WL-0135",
-      "line": 101,
+      "id": "WL-0133",
+      "line": 102,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
       "symbols": [],
@@ -3134,8 +3092,8 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0136",
-      "line": 94,
+      "id": "WL-0134",
+      "line": 95,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [],
@@ -3146,8 +3104,8 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0137",
-      "line": 100,
+      "id": "WL-0135",
+      "line": 101,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [],
@@ -3158,8 +3116,8 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java",
-      "id": "WL-0138",
-      "line": 190,
+      "id": "WL-0136",
+      "line": 191,
       "nature": "port",
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
       "symbols": [],
@@ -3170,7 +3128,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coacct01Service.java",
-      "id": "WL-0139",
+      "id": "WL-0137",
       "line": 66,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/COACCT01.cbl",
@@ -3182,7 +3140,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coacct01Service.java",
-      "id": "WL-0140",
+      "id": "WL-0138",
       "line": 72,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/COACCT01.cbl",
@@ -3201,7 +3159,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coacct01Service.java",
-      "id": "WL-0141",
+      "id": "WL-0139",
       "line": 105,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/COACCT01.cbl",
@@ -3215,7 +3173,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Codate01Service.java",
-      "id": "WL-0142",
+      "id": "WL-0140",
       "line": 60,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/CODATE01.cbl",
@@ -3227,7 +3185,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Codate01Service.java",
-      "id": "WL-0143",
+      "id": "WL-0141",
       "line": 66,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/CODATE01.cbl",
@@ -3246,7 +3204,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Codate01Service.java",
-      "id": "WL-0144",
+      "id": "WL-0142",
       "line": 94,
       "nature": "port",
       "program": "app/app-vsam-mq/cbl/CODATE01.cbl",
@@ -3260,7 +3218,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "READACCT STEP05",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3268,7 +3226,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbact01cService.java",
-      "id": "WL-0145",
+      "id": "WL-0143",
       "line": 43,
       "nature": "port",
       "program": "app/cbl/CBACT01C.cbl",
@@ -3282,7 +3240,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "READCARD STEP05",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3290,7 +3248,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbact02cService.java",
-      "id": "WL-0146",
+      "id": "WL-0144",
       "line": 40,
       "nature": "port",
       "program": "app/cbl/CBACT02C.cbl",
@@ -3304,7 +3262,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "READXREF STEP05",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3312,7 +3270,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbact03cService.java",
-      "id": "WL-0147",
+      "id": "WL-0145",
       "line": 40,
       "nature": "port",
       "program": "app/cbl/CBACT03C.cbl",
@@ -3326,7 +3284,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "INTCALC STEP15",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3334,7 +3292,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbact04cService.java",
-      "id": "WL-0148",
+      "id": "WL-0146",
       "line": 75,
       "nature": "port",
       "program": "app/cbl/CBACT04C.cbl",
@@ -3348,7 +3306,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "READCUST STEP05",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3356,7 +3314,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbcus01cService.java",
-      "id": "WL-0149",
+      "id": "WL-0147",
       "line": 40,
       "nature": "port",
       "program": "app/cbl/CBCUS01C.cbl",
@@ -3370,7 +3328,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CBEXPORT STEP02",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3378,7 +3336,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CbexportService.java",
-      "id": "WL-0150",
+      "id": "WL-0148",
       "line": 89,
       "nature": "port",
       "program": "app/cbl/CBEXPORT.cbl",
@@ -3392,7 +3350,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CBIMPORT STEP01",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3400,7 +3358,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CbimportService.java",
-      "id": "WL-0151",
+      "id": "WL-0149",
       "line": 45,
       "nature": "port",
       "program": "app/cbl/CBIMPORT.cbl",
@@ -3414,7 +3372,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CREASTMT STEP040",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3422,7 +3380,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbstm03aService.java",
-      "id": "WL-0152",
+      "id": "WL-0150",
       "line": 38,
       "nature": "port",
       "program": "app/cbl/CBSTM03A.CBL",
@@ -3436,7 +3394,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbstm03bService.java",
-      "id": "WL-0153",
+      "id": "WL-0151",
       "line": 39,
       "nature": "port",
       "program": "app/cbl/CBSTM03B.CBL",
@@ -3448,7 +3406,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbtrn01cService.java",
-      "id": "WL-0154",
+      "id": "WL-0152",
       "line": 32,
       "nature": "port",
       "program": "app/cbl/CBTRN01C.cbl",
@@ -3462,7 +3420,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "POSTTRAN STEP15",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3470,7 +3428,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbtrn02cService.java",
-      "id": "WL-0155",
+      "id": "WL-0153",
       "line": 79,
       "nature": "port",
       "program": "app/cbl/CBTRN02C.cbl",
@@ -3484,7 +3442,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "TRANREPT STEP10R",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3492,7 +3450,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cbtrn03cService.java",
-      "id": "WL-0156",
+      "id": "WL-0154",
       "line": 61,
       "nature": "port",
       "program": "app/cbl/CBTRN03C.cbl",
@@ -3506,7 +3464,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0157",
+      "id": "WL-0155",
       "line": 111,
       "nature": "port",
       "program": "app/cbl/COACTUPC.cbl",
@@ -3518,7 +3476,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0158",
+      "id": "WL-0156",
       "line": 117,
       "nature": "port",
       "program": "app/cbl/COACTUPC.cbl",
@@ -3530,7 +3488,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0159",
+      "id": "WL-0157",
       "line": 208,
       "nature": "port",
       "program": "app/cbl/COACTUPC.cbl",
@@ -3542,7 +3500,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactvwcService.java",
-      "id": "WL-0160",
+      "id": "WL-0158",
       "line": 107,
       "nature": "port",
       "program": "app/cbl/COACTVWC.cbl",
@@ -3554,7 +3512,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactvwcService.java",
-      "id": "WL-0161",
+      "id": "WL-0159",
       "line": 113,
       "nature": "port",
       "program": "app/cbl/COACTVWC.cbl",
@@ -3566,7 +3524,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactvwcService.java",
-      "id": "WL-0162",
+      "id": "WL-0160",
       "line": 178,
       "nature": "port",
       "program": "app/cbl/COACTVWC.cbl",
@@ -3578,7 +3536,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coadm01cService.java",
-      "id": "WL-0163",
+      "id": "WL-0161",
       "line": 83,
       "nature": "port",
       "program": "app/cbl/COADM01C.cbl",
@@ -3590,7 +3548,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coadm01cService.java",
-      "id": "WL-0164",
+      "id": "WL-0162",
       "line": 89,
       "nature": "port",
       "program": "app/cbl/COADM01C.cbl",
@@ -3602,7 +3560,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Coadm01cService.java",
-      "id": "WL-0165",
+      "id": "WL-0163",
       "line": 147,
       "nature": "port",
       "program": "app/cbl/COADM01C.cbl",
@@ -3614,7 +3572,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cobil00cService.java",
-      "id": "WL-0166",
+      "id": "WL-0164",
       "line": 108,
       "nature": "port",
       "program": "app/cbl/COBIL00C.cbl",
@@ -3626,7 +3584,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cobil00cService.java",
-      "id": "WL-0167",
+      "id": "WL-0165",
       "line": 114,
       "nature": "port",
       "program": "app/cbl/COBIL00C.cbl",
@@ -3638,7 +3596,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "WAITSTEP WAIT",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -3646,7 +3604,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CobswaitService.java",
-      "id": "WL-0168",
+      "id": "WL-0166",
       "line": 26,
       "nature": "port",
       "program": "app/cbl/COBSWAIT.cbl",
@@ -3660,7 +3618,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdlicService.java",
-      "id": "WL-0169",
+      "id": "WL-0167",
       "line": 103,
       "nature": "port",
       "program": "app/cbl/COCRDLIC.cbl",
@@ -3672,7 +3630,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdlicService.java",
-      "id": "WL-0170",
+      "id": "WL-0168",
       "line": 109,
       "nature": "port",
       "program": "app/cbl/COCRDLIC.cbl",
@@ -3684,7 +3642,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdslcService.java",
-      "id": "WL-0171",
+      "id": "WL-0169",
       "line": 100,
       "nature": "port",
       "program": "app/cbl/COCRDSLC.cbl",
@@ -3696,7 +3654,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdslcService.java",
-      "id": "WL-0172",
+      "id": "WL-0170",
       "line": 106,
       "nature": "port",
       "program": "app/cbl/COCRDSLC.cbl",
@@ -3708,7 +3666,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdslcService.java",
-      "id": "WL-0173",
+      "id": "WL-0171",
       "line": 166,
       "nature": "port",
       "program": "app/cbl/COCRDSLC.cbl",
@@ -3720,7 +3678,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java",
-      "id": "WL-0174",
+      "id": "WL-0172",
       "line": 101,
       "nature": "port",
       "program": "app/cbl/COCRDUPC.cbl",
@@ -3732,7 +3690,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java",
-      "id": "WL-0175",
+      "id": "WL-0173",
       "line": 107,
       "nature": "port",
       "program": "app/cbl/COCRDUPC.cbl",
@@ -3744,7 +3702,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java",
-      "id": "WL-0176",
+      "id": "WL-0174",
       "line": 176,
       "nature": "port",
       "program": "app/cbl/COCRDUPC.cbl",
@@ -3756,7 +3714,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Comen01cService.java",
-      "id": "WL-0177",
+      "id": "WL-0175",
       "line": 83,
       "nature": "port",
       "program": "app/cbl/COMEN01C.cbl",
@@ -3768,7 +3726,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Comen01cService.java",
-      "id": "WL-0178",
+      "id": "WL-0176",
       "line": 89,
       "nature": "port",
       "program": "app/cbl/COMEN01C.cbl",
@@ -3780,7 +3738,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Corpt00cService.java",
-      "id": "WL-0179",
+      "id": "WL-0177",
       "line": 89,
       "nature": "port",
       "program": "app/cbl/CORPT00C.cbl",
@@ -3792,7 +3750,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Corpt00cService.java",
-      "id": "WL-0180",
+      "id": "WL-0178",
       "line": 95,
       "nature": "port",
       "program": "app/cbl/CORPT00C.cbl",
@@ -3804,7 +3762,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cosgn00cService.java",
-      "id": "WL-0181",
+      "id": "WL-0179",
       "line": 93,
       "nature": "port",
       "program": "app/cbl/COSGN00C.cbl",
@@ -3816,7 +3774,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cosgn00cService.java",
-      "id": "WL-0182",
+      "id": "WL-0180",
       "line": 99,
       "nature": "port",
       "program": "app/cbl/COSGN00C.cbl",
@@ -3828,7 +3786,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn00cService.java",
-      "id": "WL-0183",
+      "id": "WL-0181",
       "line": 99,
       "nature": "port",
       "program": "app/cbl/COTRN00C.cbl",
@@ -3840,7 +3798,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn00cService.java",
-      "id": "WL-0184",
+      "id": "WL-0182",
       "line": 105,
       "nature": "port",
       "program": "app/cbl/COTRN00C.cbl",
@@ -3852,7 +3810,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn01cService.java",
-      "id": "WL-0185",
+      "id": "WL-0183",
       "line": 96,
       "nature": "port",
       "program": "app/cbl/COTRN01C.cbl",
@@ -3864,7 +3822,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn01cService.java",
-      "id": "WL-0186",
+      "id": "WL-0184",
       "line": 102,
       "nature": "port",
       "program": "app/cbl/COTRN01C.cbl",
@@ -3876,7 +3834,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn02cService.java",
-      "id": "WL-0187",
+      "id": "WL-0185",
       "line": 106,
       "nature": "port",
       "program": "app/cbl/COTRN02C.cbl",
@@ -3888,7 +3846,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cotrn02cService.java",
-      "id": "WL-0188",
+      "id": "WL-0186",
       "line": 112,
       "nature": "port",
       "program": "app/cbl/COTRN02C.cbl",
@@ -3900,7 +3858,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr00cService.java",
-      "id": "WL-0189",
+      "id": "WL-0187",
       "line": 99,
       "nature": "port",
       "program": "app/cbl/COUSR00C.cbl",
@@ -3912,7 +3870,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr00cService.java",
-      "id": "WL-0190",
+      "id": "WL-0188",
       "line": 105,
       "nature": "port",
       "program": "app/cbl/COUSR00C.cbl",
@@ -3924,7 +3882,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr01cService.java",
-      "id": "WL-0191",
+      "id": "WL-0189",
       "line": 90,
       "nature": "port",
       "program": "app/cbl/COUSR01C.cbl",
@@ -3936,7 +3894,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr01cService.java",
-      "id": "WL-0192",
+      "id": "WL-0190",
       "line": 96,
       "nature": "port",
       "program": "app/cbl/COUSR01C.cbl",
@@ -3948,7 +3906,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr02cService.java",
-      "id": "WL-0193",
+      "id": "WL-0191",
       "line": 97,
       "nature": "port",
       "program": "app/cbl/COUSR02C.cbl",
@@ -3960,7 +3918,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr02cService.java",
-      "id": "WL-0194",
+      "id": "WL-0192",
       "line": 103,
       "nature": "port",
       "program": "app/cbl/COUSR02C.cbl",
@@ -3972,7 +3930,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr03cService.java",
-      "id": "WL-0195",
+      "id": "WL-0193",
       "line": 97,
       "nature": "port",
       "program": "app/cbl/COUSR03C.cbl",
@@ -3984,7 +3942,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Cousr03cService.java",
-      "id": "WL-0196",
+      "id": "WL-0194",
       "line": 103,
       "nature": "port",
       "program": "app/cbl/COUSR03C.cbl",
@@ -3996,7 +3954,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CsutldtcService.java",
-      "id": "WL-0197",
+      "id": "WL-0195",
       "line": 22,
       "nature": "port",
       "program": "app/cbl/CSUTLDTC.cbl",
@@ -4008,7 +3966,7 @@
       "category": "configuration",
       "facts": [],
       "file": "src/main/resources/application.yml",
-      "id": "WL-0198",
+      "id": "WL-0196",
       "line": 9,
       "nature": "review",
       "program": "(project configuration)",
@@ -4196,7 +4154,7 @@
   ],
   "summary": {
     "by_category": {
-      "batch-utility": 7,
+      "batch-utility": 5,
       "business-logic": 78,
       "commarea-mismatch": 21,
       "configuration": 1,
@@ -4211,11 +4169,11 @@
     "by_nature": {
       "conflict": 35,
       "fact-gap": 7,
-      "port": 100,
+      "port": 98,
       "review": 56
     },
-    "items": 198,
-    "programs": 50
+    "items": 196,
+    "programs": 51
   },
   "version": 1
 }

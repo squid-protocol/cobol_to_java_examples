@@ -26,7 +26,7 @@ public class PaudblodService {
      *  DD INFILE1 (INPUT) -> AWS.M2.CARDDEMO.PAUTDB.ROOT.FILEO.
      *  DD INFILE2 (INPUT) -> AWS.M2.CARDDEMO.PAUTDB.CHILD.FILEO.
      *  TODO: port the PROCEDURE DIVISION main line; return its RETURN-CODE.
-     *  JCL job flow field testing: open (5 public / 0 private estates). */
+     *  JCL job flow field testing: open (7 public / 0 private estates). */
     public int runBatch(List<Dd> dds, String parm) {
         return 0;
     }

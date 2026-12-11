@@ -518,7 +518,12 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "EYU9XDBT",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENABIND",
@@ -827,7 +832,12 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WS",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENASOAP",
@@ -836,7 +846,24 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WS",
+        "program": null
+      },
+      {
+        "step": "LS2WS",
+        "program": null
+      },
+      {
+        "step": "LS2WS",
+        "program": null
+      },
+      {
+        "step": "LS2WS",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENASOAP",
@@ -845,7 +872,12 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WS",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENASOAP",
@@ -854,7 +886,28 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WSM",
+        "program": null
+      },
+      {
+        "step": "LS2WSH",
+        "program": null
+      },
+      {
+        "step": "LS2WSE",
+        "program": null
+      },
+      {
+        "step": "LS2WSB",
+        "program": null
+      },
+      {
+        "step": "LS2WSB",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENASOAP",
@@ -863,7 +916,12 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WS",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENASOAP",
@@ -872,7 +930,24 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WS",
+        "program": null
+      },
+      {
+        "step": "LS2WS",
+        "program": null
+      },
+      {
+        "step": "LS2WS",
+        "program": null
+      },
+      {
+        "step": "LS2WS",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENASOAP",
@@ -881,7 +956,12 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WSVS",
+        "program": null
+      }
+    ]
   },
   {
     "job": "GENASOAP",
@@ -890,6 +970,11 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "LS2WSVS",
+        "program": null
+      }
+    ]
   }
 ]

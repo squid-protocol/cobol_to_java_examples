@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Lgtestp3Service;
  * CICS program LGTESTP3 (base/src/lgtestp3.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: COMM-AREA (base/src/lgtestp3.cbl, 32500 bytes) -> Lgtestp3CommArea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgtestp3")

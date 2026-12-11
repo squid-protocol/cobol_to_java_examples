@@ -17,7 +17,7 @@ import com.gitgalaxy.modernized.messaging.TempStorage;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of RECEIVE at line 128 (paragraph MAINLINE) is never tested
  * TODO: the RESP of DELETEQ at line 138 (paragraph MAINLINE) is never tested
  * TODO: the RESP of DELETEQ at line 142 (paragraph MAINLINE) is never tested
@@ -99,43 +99,43 @@ public class LgsetupService {
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(STSQ-ERRS) at base/src/lgsetup.cbl:138 (#3620).
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsGenaerrsL138() {
         tempStorage.delete("GENAERRS");
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(STSQ-STRT) at base/src/lgsetup.cbl:142 (#3620).
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsGenastrtL142() {
         tempStorage.delete("GENASTRT");
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(STSQ-STAT) at base/src/lgsetup.cbl:146 (#3620).
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsGenastatL146() {
         tempStorage.delete("GENASTAT");
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(STSQ-NAME) at base/src/lgsetup.cbl:150 (#3620). Shared through TS GENACNTL: read by base/src/lgicvs01.cbl, base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsGenacntlL150() {
         tempStorage.delete("GENACNTL");
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-E) at base/src/lgsetup.cbl:157 (#3620). Shared through TS GENACNTL: read by base/src/lgicvs01.cbl, base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL157(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-L) at base/src/lgsetup.cbl:164 (#3620). Shared through TS GENACNTL: read by base/src/lgicvs01.cbl, base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL164(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-H) at base/src/lgsetup.cbl:171 (#3620). Shared through TS GENACNTL: read by base/src/lgicvs01.cbl, base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL171(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }

@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Lgdpdb01Service;
  * CICS program LGDPDB01 (base/src/lgdpdb01.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: DFHCOMMAREA (base/src/lgdpol01.cbl, 32500 bytes) -> Lgdpdb01Dfhcommarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgdpdb01")

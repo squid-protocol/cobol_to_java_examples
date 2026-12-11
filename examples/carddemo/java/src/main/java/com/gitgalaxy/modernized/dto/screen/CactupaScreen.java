@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map CACTUPA of mapset COACTUP (app/bms/COACTUP.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COACTUPC.cbl:3594; RECEIVE at app/cbl/COACTUPC.cbl:1040.
  * One property per named field (symbolic map CACTUPAI / CACTUPAO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

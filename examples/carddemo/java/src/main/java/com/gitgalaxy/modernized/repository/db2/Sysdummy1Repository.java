@@ -28,7 +28,7 @@ public class Sysdummy1Repository {
 
     /** EXEC SQL SELECT at app/app-transaction-type-db2/cpy/CSDB2RPY.cpy:23 (COTRTLIC, read access).
      *  The INTO host variables are the columns of the returned row.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public Map<String, Object> selectL23Cotrtlic(Map<String, ?> params) {
         return jdbc.queryForMap("""
             SELECT 1 FROM SYSIBM.SYSDUMMY1 FETCH FIRST 1 ROW ONLY

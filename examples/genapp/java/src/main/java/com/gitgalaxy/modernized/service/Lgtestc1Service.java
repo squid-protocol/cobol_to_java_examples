@@ -24,11 +24,11 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 72: CLEAR -> CLEARIT
  *   HANDLE AID at line 72: PF3 -> ENDIT
  *
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READQ at line 290 tests NORMAL
  * READQ at line 297 tests NORMAL
  * TODO: the RESP of WRITEQ at line 307 (paragraph WRITE-GENACNTL) is never tested
@@ -87,32 +87,32 @@ public class Lgtestc1Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGICUS01) at 89: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgicus01Dfhcommarea remoteLgicus01L89(Lgicus01Dfhcommarea request) {
         return aor1RemoteClient.linkLgicus01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGACUS01) at 128: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgacus01Dfhcommarea remoteLgacus01L128(Lgacus01Dfhcommarea request) {
         return aor1RemoteClient.linkLgacus01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGICUS01) at 151: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgicus01Dfhcommarea remoteLgicus01L151(Lgicus01Dfhcommarea request) {
         return aor1RemoteClient.linkLgicus01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGUCUS01) at 190: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgucus01Dfhcommarea remoteLgucus01L190(Lgucus01Dfhcommarea request) {
         return aor1RemoteClient.linkLgucus01(request);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at base/src/lgtestc1.cbl:133 (paragraph A-GAIN): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL133() {
         throw new UnitOfWorkRollbackException("LGTESTC1", "base/src/lgtestc1.cbl:133");
@@ -120,7 +120,7 @@ public class Lgtestc1Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at base/src/lgtestc1.cbl:75 (paragraph A-GAIN) routes MAPFAIL to ENDIT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionMapfailL75(CicsConditionException e) {
         log.info("HANDLE CONDITION MAPFAIL LABEL ENDIT at line 75", e);
@@ -128,37 +128,37 @@ public class Lgtestc1Service {
     }
 
     /** EXEC CICS READQ TS QUEUE(STSQ-NAME) INTO(READ-MSG) ITEM(1) at base/src/lgtestc1.cbl:290 (#3620). Shared through TS GENACNTL: written by base/src/lgicvs01.cbl, base/src/lgsetup.cbl; read by base/src/lgicvs01.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsGenacntlL290() {
         return tempStorage.readItem("GENACNTL", 1);
     }
 
     /** EXEC CICS READQ TS QUEUE(STSQ-NAME) INTO(READ-MSG) at base/src/lgtestc1.cbl:297 (#3620). Shared through TS GENACNTL: written by base/src/lgicvs01.cbl, base/src/lgsetup.cbl; read by base/src/lgicvs01.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsGenacntlL297() {
         return tempStorage.readNext("GENACNTL");
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-H) ITEM(WS-ITEM-COUNT) REWRITE at base/src/lgtestc1.cbl:307 (#3620). Shared through TS GENACNTL: written by base/src/lgicvs01.cbl, base/src/lgsetup.cbl; read by base/src/lgicvs01.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void writeqTsGenacntlL307(int item, String record) {
         tempStorage.rewriteItem("GENACNTL", item, record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-E) at base/src/lgtestc1.cbl:321 (#3620). Shared through TS GENACNTL: written by base/src/lgicvs01.cbl, base/src/lgsetup.cbl; read by base/src/lgicvs01.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL321(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-L) at base/src/lgtestc1.cbl:329 (#3620). Shared through TS GENACNTL: written by base/src/lgicvs01.cbl, base/src/lgsetup.cbl; read by base/src/lgicvs01.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL329(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-H) at base/src/lgtestc1.cbl:335 (#3620). Shared through TS GENACNTL: written by base/src/lgicvs01.cbl, base/src/lgsetup.cbl; read by base/src/lgicvs01.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL335(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }

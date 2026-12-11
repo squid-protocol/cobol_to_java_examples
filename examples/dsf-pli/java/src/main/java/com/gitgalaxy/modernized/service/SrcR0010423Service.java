@@ -76,7 +76,7 @@ public class SrcR0010423Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010423.pli:99 (paragraph R001B1) routes NOTFND to NOTFND_VL.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL99(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VL at line 99", e);
@@ -85,7 +85,7 @@ public class SrcR0010423Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010423.pli:111 (paragraph R001B1) routes NOTFND to NOTFND_VN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL111(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VN at line 111", e);
@@ -94,7 +94,7 @@ public class SrcR0010423Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010423.pli:122 (paragraph R001B1) routes NOTFND to NOTFND_VL.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL122(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VL at line 122", e);
@@ -103,7 +103,7 @@ public class SrcR0010423Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010423.pli:125 (paragraph R001B1) routes ENDFILE to NOTFND_VN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL125(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND_VN at line 125", e);

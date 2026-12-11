@@ -27,7 +27,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * RETRIEVE at line 233 tests NORMAL
  * READ at line 477 tests NORMAL,NOTFND
  * READ at line 525 tests NORMAL,NOTFND
@@ -105,7 +105,7 @@ public class Copaua0cService {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl:334 (paragraph 2000-MAIN-PROCESS).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL334() {
@@ -115,7 +115,7 @@ public class Copaua0cService {
 
     /** EXEC CICS WRITEQ TD QUEUE('CSSL') FROM(ERROR-LOG-RECORD) at app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl:1001 (#3620).
      *  Route: log -- a CICS-supplied log destination.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void writeqTdCsslL1001(String record) {
         transientData.write("CSSL", record);
     }

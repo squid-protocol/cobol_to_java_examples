@@ -16,6 +16,7 @@ import com.gitgalaxy.modernized.dto.contract.Lgipdb01Dfhcommarea;
 import com.gitgalaxy.modernized.dto.contract.LgstsqDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.CommercialRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.EndowmentRepository;
 import com.gitgalaxy.modernized.repository.db2.HouseRepository;
 import com.gitgalaxy.modernized.repository.db2.MotorRepository;
@@ -86,7 +87,7 @@ public class Lgipdb01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGCA) at base/src/lgipdb01.cbl:254 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgcaL254() {

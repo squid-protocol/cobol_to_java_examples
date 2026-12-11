@@ -150,7 +150,7 @@ public class SrcGmlR0013001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0013001.pli:920 (paragraph OPPDATER_TRANSLISTE): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL920() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0013001", "src/GML/R0013001.pli:920");
@@ -158,7 +158,7 @@ public class SrcGmlR0013001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0013001.pli:929 (paragraph OPPDATER_TRANSLISTE): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL929() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0013001", "src/GML/R0013001.pli:929");
@@ -166,7 +166,7 @@ public class SrcGmlR0013001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0013001.pli:981 (paragraph OPPDATER_TRANSLISTE): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL981() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0013001", "src/GML/R0013001.pli:981");
@@ -174,7 +174,7 @@ public class SrcGmlR0013001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0013001.pli:163 (paragraph R00130) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL163(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 163", e);
@@ -183,7 +183,7 @@ public class SrcGmlR0013001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0013001.pli:888 (paragraph OPPDATER_TRANSLISTE) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL888(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 888", e);
@@ -192,7 +192,7 @@ public class SrcGmlR0013001Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R0013001.pli:988 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL988() {

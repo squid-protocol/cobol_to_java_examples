@@ -6,7 +6,32 @@
     "reason": "tooling (no program)",
     "generated": null,
     "spring_job": null,
-    "steps": []
+    "steps": [
+      {
+        "step": "ZECS000",
+        "program": null
+      },
+      {
+        "step": "ZECS001",
+        "program": null
+      },
+      {
+        "step": "ZECS002",
+        "program": null
+      },
+      {
+        "step": "ZECS003",
+        "program": null
+      },
+      {
+        "step": "ZECSNC",
+        "program": null
+      },
+      {
+        "step": "ZECSPLT",
+        "program": null
+      }
+    ]
   },
   {
     "job": "CONFIG",

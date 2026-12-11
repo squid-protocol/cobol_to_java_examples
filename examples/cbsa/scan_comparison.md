@@ -4,21 +4,21 @@ Both trees scanned by the same GitGalaxy engine. Source side: the program code (
 
 | metric | source | generated Java |
 |---|---|---|
-| Source files | 68 | 177 |
-| Total lines | 27768 | 15278 |
-| Code lines | 18543 | 8060 |
-| Functions (paragraphs / methods) | 682 | 614 |
-| Mean function complexity | 1.49 | 1.04 |
+| Source files | 68 | 179 |
+| Total lines | 27768 | 16465 |
+| Code lines | 18543 | 9005 |
+| Functions (paragraphs / methods) | 682 | 684 |
+| Mean function complexity | 1.46 | 1.5 |
 | Max function complexity | 117 | 108 |
-| Mean function length (lines) | 29.7 | 6.0 |
-| Functions with complexity > 10 | 23 | 8 |
-| Cognitive-load exposure (mean, 0-100) | 38.4 | 3.3 |
-| Tech-debt exposure | 11.8 | 24.5 |
-| Safety exposure | 29.6 | 24.3 |
-| Verification exposure | 21.7 | 5.4 |
-| Documentation exposure | 47.1 | 11.3 |
-| API-exposure | 10.0 | 15.4 |
-| State-flux exposure | 42.4 | 13.7 |
+| Mean function length (lines) | 29.7 | 6.7 |
+| Functions with complexity > 10 | 22 | 17 |
+| Cognitive-load exposure (mean, 0-100) | 38.3 | 3.7 |
+| Tech-debt exposure | 11.8 | 24.1 |
+| Safety exposure | 29.6 | 25.5 |
+| Verification exposure | 21.7 | 6.3 |
+| Documentation exposure | 47.1 | 11.4 |
+| API-exposure | 10.0 | 15.6 |
+| State-flux exposure | 42.4 | 15.0 |
 
 Source estate by language: jcl 109, java 83, cobol 68, json 52, xml 46, markdown 32, plaintext 16, html 12, bms 10, shell 2, css 2, batch 2, csd 1.
 

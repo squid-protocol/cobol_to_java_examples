@@ -36,29 +36,30 @@ import org.springframework.transaction.PlatformTransactionManager;
  *  Dataset flow: reads IBMUSER.SAMPLE.PLINC (step CMPPSAM2), produced by JCL/PLIALLOC.jcl step DELETE.
  *  Dataset flow: reads IBMUSER.SAMPLE.PLIOBJ (step LNKPSAM1), produced by JCL/PLIALLOC.jcl step ALLOCAT.
  *  Dataset flow: reads IBMUSER.SAMPLE.PLIOBJ (step LNKPSAM1), produced by JCL/PLIALLOC.jcl step DELETE.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class Zdepsm1JobConfig {
 
-    static final List<Dd> DDS_DELETE = List.of(new Dd("DD1", "IBMUSER.SAMPLE.PLI.CUSTRPT", "MOD", "DELETE", null));
-    static final List<Dd> DDS_CMPPSAM2 = List.of(new Dd("STEPLIB", "IBMZ.V5R3M0.SIBMZCMP", "SHR", null, null), new Dd("SYSLIB", "IBMUSER.SAMPLE.PLINC", "SHR", null, null), new Dd("SYSLIN", "IBMUSER.SAMPLE.PLIOBJ(PSAM2)", "OLD", null, null), new Dd("SYSIN", "IBMUSER.SAMPLE.PLI(PSAM2)", "SHR", null, null));
-    static final List<Dd> DDS_CMPPSAM1 = List.of(new Dd("STEPLIB", "IBMZ.V5R3M0.SIBMZCMP", "SHR", null, null), new Dd("SYSLIB", "IBMUSER.SAMPLE.PLINC", "SHR", null, null), new Dd("MYFILE", "IBMUSER.SAMPLE.PLI.INCLLIB", "SHR", null, null), new Dd("MYLIB", "IBMUSER.SAMPLE.PLI.INCLLIB", "SHR", null, null), new Dd("SYSLIN", "IBMUSER.SAMPLE.PLIOBJ(PSAM1)", "OLD", null, null), new Dd("SYSIN", "IBMUSER.SAMPLE.PLI(PSAM1)", "SHR", null, null));
-    static final List<Dd> DDS_LNKPSAM1 = List.of(new Dd("SYSLIB", "CEE.SCEELKED", "SHR", null, null), new Dd("SYSLMOD", "IBMUSER.SAMPLE.PLILOAD", "SHR", null, null), new Dd("INOBJ", "IBMUSER.SAMPLE.PLIOBJ", "SHR", null, null));
-    static final List<Dd> DDS_RUNPSAM1 = List.of(new Dd("STEPLIB", "IBMUSER.SAMPLE.PLILOAD", "SHR", null, null), new Dd("CUSTFILE", "IBMUSER.SAMPLE.PLI.CUSTFILE", "SHR", null, null), new Dd("TRANFILE", "IBMUSER.SAMPLE.PLI.TRANFILE", "SHR", null, null), new Dd("CUSTRPT", "IBMUSER.SAMPLE.PLI.CUSTRPT", "NEW", "CATLG", null));
+    static final List<Dd> DDS_DELETE = List.of(Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSOUT", "*", null), Dd.spool("SYSUDUMP", "*", null), new Dd("DD1", "IBMUSER.SAMPLE.PLI.CUSTRPT", "MOD", "DELETE", null).onAbend("DELETE"));
+    static final List<Dd> DDS_CMPPSAM2 = List.of(new Dd("STEPLIB", "IBMZ.V5R3M0.SIBMZCMP", "SHR", null, null), Dd.spool("SYSPRINT", "*", null), new Dd("SYSUT1", "&&SYS2.CMPPSAM2.SYSUT1", "NEW", null, null), new Dd("SYSLIB", "IBMUSER.SAMPLE.PLINC", "SHR", null, null), new Dd("SYSLIN", "IBMUSER.SAMPLE.PLIOBJ(PSAM2)", "OLD", null, null), new Dd("SYSIN", "IBMUSER.SAMPLE.PLI(PSAM2)", "SHR", null, null));
+    static final List<Dd> DDS_CMPPSAM1 = List.of(new Dd("STEPLIB", "IBMZ.V5R3M0.SIBMZCMP", "SHR", null, null), Dd.spool("SYSPRINT", "*", null), new Dd("SYSUT1", "&&SYS2.CMPPSAM1.SYSUT1", "NEW", null, null), new Dd("SYSLIB", "IBMUSER.SAMPLE.PLINC", "SHR", null, null), new Dd("MYFILE", "IBMUSER.SAMPLE.PLI.INCLLIB", "SHR", null, null), new Dd("MYLIB", "IBMUSER.SAMPLE.PLI.INCLLIB", "SHR", null, null), new Dd("SYSLIN", "IBMUSER.SAMPLE.PLIOBJ(PSAM1)", "OLD", null, null), new Dd("SYSIN", "IBMUSER.SAMPLE.PLI(PSAM1)", "SHR", null, null));
+    static final List<Dd> DDS_LNKPSAM1 = List.of(new Dd("SYSLIB", "CEE.SCEELKED", "SHR", null, null), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSOUT", "*", null), new Dd("SYSLMOD", "IBMUSER.SAMPLE.PLILOAD", "SHR", null, null), new Dd("SYSUT1", "&&SYS4.LNKPSAM1.SYSUT1", "NEW", null, null), new Dd("INOBJ", "IBMUSER.SAMPLE.PLIOBJ", "SHR", null, null));
+    static final List<Dd> DDS_RUNPSAM1 = List.of(new Dd("STEPLIB", "IBMUSER.SAMPLE.PLILOAD", "SHR", null, null), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSOUT", "*", null), new Dd("CUSTFILE", "IBMUSER.SAMPLE.PLI.CUSTFILE", "SHR", null, null), new Dd("TRANFILE", "IBMUSER.SAMPLE.PLI.TRANFILE", "SHR", null, null), new Dd("CUSTRPT", "IBMUSER.SAMPLE.PLI.CUSTRPT", "NEW", "CATLG", null), Dd.dummy("SYSIN"));
 
     @Bean
     public Job zdepsm1Job(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, Psam1Service psam1Service) {
         return new JobBuilder("ZDEPSM1", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("DELETE", jobRepository)
-                        .tasklet(steps.iefbr14("DELETE", "DELETE", "(4,LT)", null, null, DDS_DELETE), tx).build())
+                        .tasklet(steps.utility("DELETE", "DELETE", null, null, null, "IEFBR14", "DELETE is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"), tx).build())
                 .next(new StepBuilder("CMPPSAM2", jobRepository)
-                        .tasklet(steps.utility("CMPPSAM2", "CMPPSAM2", "(4,LT)", null, null, "IBMZPLI", "CMPPSAM2 runs the utility IBMZPLI (its control statements are in SYSIN) -- a utility step to port"), tx).build())
+                        .tasklet(steps.dropping(steps.utility("CMPPSAM2", "CMPPSAM2", null, null, null, "IBMZPLI", "CMPPSAM2 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"), DDS_CMPPSAM2), tx).build())
                 .next(new StepBuilder("CMPPSAM1", jobRepository)
-                        .tasklet(steps.utility("CMPPSAM1", "CMPPSAM1", "(4,LT)", null, null, "IBMZPLI", "CMPPSAM1 runs the utility IBMZPLI (its control statements are in SYSIN) -- a utility step to port"), tx).build())
+                        .tasklet(steps.dropping(steps.utility("CMPPSAM1", "CMPPSAM1", null, null, null, "IBMZPLI", "CMPPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"), DDS_CMPPSAM1), tx).build())
                 .next(new StepBuilder("LNKPSAM1", jobRepository)
-                        .tasklet(steps.utility("LNKPSAM1", "LNKPSAM1", "(4,LT)", null, null, "IEWL", "LNKPSAM1 runs the utility IEWL (its control statements are in SYSIN) -- a utility step to port"), tx).build())
+                        .tasklet(steps.dropping(steps.utility("LNKPSAM1", "LNKPSAM1", null, null, null, "IEWL", "LNKPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"), DDS_LNKPSAM1), tx).build())
                 .next(new StepBuilder("RUNPSAM1", jobRepository)
-                        .tasklet(steps.program("RUNPSAM1", "RUNPSAM1", "(4,LT)", null, null, () -> psam1Service.runBatch(DDS_RUNPSAM1, null)), tx).build())
+                        .tasklet(steps.utility("RUNPSAM1", "RUNPSAM1", null, null, null, "PSAM1", "RUNPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"), tx).build())
                 .build();
     }
 }

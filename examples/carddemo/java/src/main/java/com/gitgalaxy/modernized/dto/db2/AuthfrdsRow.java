@@ -16,7 +16,7 @@ import java.math.BigDecimal;
 /**
  * DB2 table CARDDEMO.AUTHFRDS, as DECLAREd at app/app-authorization-ims-db2-mq/dcl/AUTHFRDS.dcl:24.
  * No primary key is declared, so this is a row, not a JPA entity.
- * DB2 table access field testing: open (3 public / 0 private estates).
+ * DB2 table access field testing: open (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

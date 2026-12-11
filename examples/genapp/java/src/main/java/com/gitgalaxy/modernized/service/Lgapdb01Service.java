@@ -18,6 +18,7 @@ import com.gitgalaxy.modernized.dto.contract.Lgapvs01Dfhcommarea;
 import com.gitgalaxy.modernized.dto.contract.LgstsqDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.CommercialRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.Db2ValuesRepository;
 import com.gitgalaxy.modernized.repository.db2.EndowmentRepository;
 import com.gitgalaxy.modernized.repository.db2.HouseRepository;
@@ -83,7 +84,7 @@ public class Lgapdb01Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGAPVS01) at 243: the CSD routes it to region DOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgapvs01Dfhcommarea remoteLgapvs01L243(Lgapvs01Dfhcommarea request) {
         return dor1RemoteClient.linkLgapvs01(request);
     }
@@ -99,14 +100,14 @@ public class Lgapdb01Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchLgapvs01L243(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS ABEND ABCODE(LGCA) at base/src/lgapdb01.cbl:168 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgcaL168() {
@@ -115,7 +116,7 @@ public class Lgapdb01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGSQ) at base/src/lgapdb01.cbl:393 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgsqL393() {
@@ -124,7 +125,7 @@ public class Lgapdb01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGSQ) at base/src/lgapdb01.cbl:431 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgsqL431() {
@@ -133,7 +134,7 @@ public class Lgapdb01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGSQ) at base/src/lgapdb01.cbl:477 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgsqL477() {
@@ -142,7 +143,7 @@ public class Lgapdb01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGSQ) at base/src/lgapdb01.cbl:551 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgsqL551() {

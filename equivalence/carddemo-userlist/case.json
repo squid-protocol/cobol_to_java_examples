@@ -1,0 +1,2283 @@
+{
+ "kind": "cics",
+ "corpus": "aws-mainframe-modernization-carddemo",
+ "program": "COUSR00C",
+ "program_source": "app/cbl/COUSR00C.cbl",
+ "copy_dirs": [
+  "app/cpy",
+  "app/cpy-bms"
+ ],
+ "transid": "CU00",
+ "clock": "2022/07/18 10:30:15.00",
+ "datasets": {
+  "AWS.M2.CARDDEMO.USRSEC.VSAM.KSDS": {
+   "input": "@case/usrsec.txt",
+   "entity": "SecUserData",
+   "copybook": "app/cpy/CSUSR01Y.cpy",
+   "record": "SEC-USER-DATA"
+  }
+ },
+ "commarea": {
+  "segments": [
+   {
+    "copybook": "app/cbl/COUSR00C.cbl",
+    "record": "CARDDEMO-COMMAREA"
+   }
+  ]
+ },
+ "screens": {
+  "COUSR0A": {
+   "copybook": "app/cpy-bms/COUSR00.CPY",
+   "input": "COUSR0AI",
+   "output": "COUSR0AO"
+  }
+ },
+ "scenarios": [
+  {
+   "name": "first-entry",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 0
+   }
+  },
+  {
+   "name": "no-commarea",
+   "aid": "DFHENTER",
+   "commarea": null
+  },
+  {
+   "name": "enter-lists-from-the-start",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "enter-lists-from-a-user-id",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": "USER0003"
+    }
+   }
+  },
+  {
+   "name": "enter-from-between-two-ids",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": "USER00"
+    }
+   },
+   "why": "GTEQ: the first id after 'USER00'"
+  },
+  {
+   "name": "enter-past-the-last-user",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": "ZZZZZZZZ"
+    }
+   },
+   "why": "STARTBR NOTFND sets EOF but not the error flag: PROCESS-PAGE-FORWARD goes on to ENDBR, which has no RESP -- no browse is active, so INVREQ abends the task"
+  },
+  {
+   "name": "select-update",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0003I": "U",
+     "USRID03I": "ADMIN003"
+    }
+   }
+  },
+  {
+   "name": "select-delete-lowercase",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0007I": "d",
+     "USRID07I": "USER0002"
+    }
+   }
+  },
+  {
+   "name": "select-invalid-action",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0002I": "X",
+     "USRID02I": "ADMIN002"
+    }
+   }
+  },
+  {
+   "name": "pf8-next-page",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "pf8-last-partial-page",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0015",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "pf8-already-at-bottom",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "N"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "pf8-with-no-last-id",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "HIGH-VALUES: the browse starts at the end, the skipping READNEXT meets ENDFILE"
+  },
+  {
+   "name": "pf7-previous-page",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0015",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "pf7-from-the-last-page",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "N"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "pf7-already-at-top",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "pf3-admin-menu",
+   "aid": "DFHPF3",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "invalid-key",
+   "aid": "DFHPF5",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   }
+  },
+  {
+   "name": "startbr-io-error",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "STARTBR",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "17 on the STARTBR -> WHEN OTHER: 'Unable to lookup User...'"
+    }
+   ]
+  },
+  {
+   "name": "readnext-io-error-mid-page",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "READNEXT",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "17 on the 4th READNEXT -> 'Unable to lookup User...' with three rows shown",
+     "nth": 4
+    }
+   ]
+  },
+  {
+   "name": "readprev-io-error",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0015",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "READPREV",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "17 on the first READPREV"
+    }
+   ]
+  },
+  {
+   "name": "select-row-1",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0001I": "U",
+     "USRID01I": "ADMIN001"
+    }
+   }
+  },
+  {
+   "name": "select-row-4",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0004I": "D",
+     "USRID04I": "ADMIN004"
+    }
+   }
+  },
+  {
+   "name": "select-row-5",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0005I": "u",
+     "USRID05I": "ADMIN005"
+    }
+   }
+  },
+  {
+   "name": "select-row-6",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0006I": "d",
+     "USRID06I": "USER0001"
+    }
+   }
+  },
+  {
+   "name": "select-row-8",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0008I": "U",
+     "USRID08I": "USER0003"
+    }
+   }
+  },
+  {
+   "name": "select-row-9",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0009I": "D",
+     "USRID09I": "USER0004"
+    }
+   }
+  },
+  {
+   "name": "select-row-10",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0010I": "Z",
+     "USRID10I": "USER0005"
+    }
+   },
+   "why": "an action other than U / D on row 10: 'Invalid selection. Valid values are U and D'"
+  },
+  {
+   "name": "pf7-with-no-first-id",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "a blank first id: SEC-USR-ID = LOW-VALUES; page 1, so 'You are already at the top of the page...'"
+  },
+  {
+   "name": "enter-lists-the-last-ten",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": "USER0011"
+    }
+   },
+   "why": "exactly ten users from USER0011: the probe READNEXT after the page hits ENDFILE, so no next page"
+  },
+  {
+   "name": "pf7-reaches-the-top-mid-page",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN005",
+    "CDEMO-CU00-USRID-LAST": "USER0009",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "the page starts at the 5th id: READPREV runs out (ENDFILE) inside the loop"
+  },
+  {
+   "name": "pf7-startbr-io-error",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0015",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "STARTBR",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "17 on the PF7 STARTBR -> 'Unable to lookup User...'; PROCESS-PAGE-BACKWARD does nothing more"
+    }
+   ]
+  },
+  {
+   "name": "full-commarea-carried",
+   "aid": "DFHPF5",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "USRIDINI": "USER0003"
+    }
+   },
+   "why": "#4628 (det-port mutants on the COMMAREA in_/fill_ copy and the RETURN): every COMMAREA field set, and the FSET header fields sent back as a terminal does; an invalid key re-sends the screen and the RETURN carries the COMMAREA back"
+  },
+  {
+   "name": "rows-sent-back-at-bottom",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "N",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U"
+    }
+   },
+   "why": "#4628 (det-port mutants on the SEND-MAP row fields and the typed FNAME/LNAME/CURDATE reads): the terminal sends every row field back, so a SEND that reads the screen input shows up in the map values"
+  },
+  {
+   "name": "rows-sent-back-pf8-past-the-last",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U"
+    }
+   },
+   "why": "#4628 (det-port mutants in INITIALIZE-USER-DATA and the page loops): the terminal sends the ten rows back, so a row the program must blank or leave shows in the map values"
+  },
+  {
+   "name": "rows-sent-back-pf8-partial-page",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0015",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U"
+    }
+   },
+   "why": "#4628 (det-port mutants in INITIALIZE-USER-DATA and the page loops): the terminal sends the ten rows back, so a row the program must blank or leave shows in the map values"
+  },
+  {
+   "name": "rows-sent-back-pf7-to-the-top",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U"
+    }
+   },
+   "why": "#4628 (det-port mutants in INITIALIZE-USER-DATA and the page loops): the terminal sends the ten rows back, so a row the program must blank or leave shows in the map values"
+  },
+  {
+   "name": "rows-sent-back-pf7-start-not-found",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "ZZZZZZZZ",
+    "CDEMO-CU00-USRID-LAST": "ZZZZZZZZ",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U"
+    }
+   },
+   "why": "#4628 (det-port mutants in INITIALIZE-USER-DATA and the page loops): the terminal sends the ten rows back, so a row the program must blank or leave shows in the map values"
+  },
+  {
+   "name": "rows-sent-back-enter-past-the-last",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U",
+     "USRIDINI": "ZZZZZZZZ"
+    }
+   },
+   "why": "#4628 (det-port mutants in INITIALIZE-USER-DATA and the page loops): the terminal sends the ten rows back, so a row the program must blank or leave shows in the map values"
+  },
+  {
+   "name": "select-in-an-empty-row",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0008I": "U",
+     "USRID08I": ""
+    }
+   },
+   "why": "#4628 (det-port mutants on the USR-SEL-FLG / USR-SELECTED test): row 8 is empty on the last page, so SEL-FLG is U but USR-SELECTED stays blank and nothing is transferred"
+  },
+  {
+   "name": "enter-with-nothing-selected-and-a-stale-selection",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "D",
+    "CDEMO-CU00-USR-SELECTED": "USER0017"
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": "USER0003"
+    }
+   },
+   "why": "#4628 (det-port mutant on MOVE SPACES TO CDEMO-CU00-USR-SELECTED): with no row selected the program blanks the selection it was handed, and the RETURN carries it back blank"
+  },
+  {
+   "name": "pf7-back-to-the-top-exactly",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0010",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "#4628 (det-port mutants on the PAGE-NUM test in PROCESS-PAGE-BACKWARD): USER0006 is the 11th user, so ten rows back exhaust the file and the extra READPREV hits ENDFILE: PAGE-NUM is set to 1 (not 3 - 1)"
+  },
+  {
+   "name": "short-commarea-184",
+   "aid": "DFHPF5",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "USRIDINI": "USER0003"
+    }
+   },
+   "why": "#4049: the caller passed the first 184 of the COMMAREA's 194 bytes (EIBCALEN 184, X23): the fields from byte 184 are spaces and the RETURN carries that back. Only lengths at or past the last numeric field (PAGE-NUM, ends at 184) are stated: a shorter COMMAREA leaves a PIC 9 field as spaces, which IBM leaves undefined",
+   "commarea_length": 184
+  },
+  {
+   "name": "short-commarea-185",
+   "aid": "DFHPF5",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "USRIDINI": "USER0003"
+    }
+   },
+   "why": "#4049: the caller passed the first 185 of the COMMAREA's 194 bytes (EIBCALEN 185, X23): the fields from byte 185 are spaces and the RETURN carries that back. Only lengths at or past the last numeric field (PAGE-NUM, ends at 184) are stated: a shorter COMMAREA leaves a PIC 9 field as spaces, which IBM leaves undefined",
+   "commarea_length": 185
+  },
+  {
+   "name": "short-commarea-186",
+   "aid": "DFHPF5",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "USRIDINI": "USER0003"
+    }
+   },
+   "why": "#4049: the caller passed the first 186 of the COMMAREA's 194 bytes (EIBCALEN 186, X23): the fields from byte 186 are spaces and the RETURN carries that back. Only lengths at or past the last numeric field (PAGE-NUM, ends at 184) are stated: a shorter COMMAREA leaves a PIC 9 field as spaces, which IBM leaves undefined",
+   "commarea_length": 186
+  },
+  {
+   "name": "endbr-illogic-after-a-page-forward",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "ENDBR",
+     "file": "USRSEC",
+     "resp": "ILLOGIC",
+     "why": "110 on the ENDBR after PF8: ENDBR has no RESP, so CICS takes its default action and abends the task"
+    }
+   ],
+   "why": "#4049: 110 on the ENDBR after PF8: the program's ENDBR has no RESP, so the condition abends the task before the screen is sent"
+  },
+  {
+   "name": "endbr-notauth-after-a-page-back",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0015",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "ENDBR",
+     "file": "USRSEC",
+     "resp": "NOTAUTH",
+     "why": "101 on the ENDBR after PF7: ENDBR has no RESP, so CICS takes its default action and abends the task"
+    }
+   ],
+   "why": "#4049: 101 on the ENDBR after PF7: the program's ENDBR has no RESP, so the condition abends the task before the screen is sent"
+  },
+  {
+   "name": "endbr-ioerr-after-a-page-forward",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "ENDBR",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "IOERR on the ENDBR after PF8: ENDBR has no RESP, so CICS takes its default action and abends the task (AEIQ)"
+    }
+   ],
+   "why": "#6166: IOERR on the ENDBR after PF8: the program's ENDBR has no RESP, so the condition abends the task (AEIQ) before the screen is sent"
+  },
+  {
+   "name": "endbr-ioerr-after-a-page-back",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0006",
+    "CDEMO-CU00-USRID-LAST": "USER0015",
+    "CDEMO-CU00-PAGE-NUM": 2,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "ENDBR",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "IOERR on the ENDBR after PF7: ENDBR has no RESP, so CICS takes its default action and abends the task (AEIQ)"
+    }
+   ],
+   "why": "#6166: IOERR on the ENDBR after PF7: the program's ENDBR has no RESP, so the condition abends the task (AEIQ) before the screen is sent"
+  },
+  {
+   "name": "short-commarea-187",
+   "aid": "DFHPF5",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "USRIDINI": "USER0003"
+    }
+   },
+   "why": "#4049: the caller passed the first 187 of the COMMAREA's 194 bytes (EIBCALEN 187, X23): the first byte of CDEMO-CU00-USR-SELECTED is kept, the other seven are spaces, and the RETURN carries that back",
+   "commarea_length": 187
+  },
+  {
+   "name": "enter-lists-with-eleven-left",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": "USER0010"
+    }
+   },
+   "why": "#4049: eleven users from USER0010: the page takes ten and the probe READNEXT finds the eleventh, so a next page exists (a loop that read one record too many would see ENDFILE)"
+  },
+  {
+   "name": "enter-lists-only-the-last-user",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": "USER0020"
+    }
+   },
+   "why": "#4049: one user from USER0020: the page holds one row, the READNEXT after it hits ENDFILE, and the page number still counts that page"
+  },
+  {
+   "name": "select-two-rows-first-wins",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0003I": "U",
+     "USRID03I": "ADMIN003",
+     "SEL0002I": "U",
+     "USRID02I": "ADMIN002",
+     "SEL0005I": "D",
+     "USRID05I": "ADMIN005"
+    }
+   },
+   "why": "#4049: 'U' on row 2 and 'D' on row 5: the loop stops at the first selected row, so the update screen is chosen"
+  },
+  {
+   "name": "rows-sent-back-pf8-readnext-io-error",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U"
+    }
+   },
+   "why": "#4049: IOERR on the first READNEXT of a PF8 (the skip over the record the browse starts on) with the ten rows sent back: the error flag is on, the rows are not cleared, and the map shows them as they came",
+   "faults": [
+    {
+     "cmd": "READNEXT",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "17 on the first READNEXT",
+     "nth": 1
+    }
+   ]
+  },
+  {
+   "name": "rows-sent-back-pf7-readprev-io-error",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CU01",
+    "CDEMO-FROM-PROGRAM": "COUSR01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-TO-TRANID": "CA00",
+    "CDEMO-TO-PROGRAM": "COADM01C",
+    "CDEMO-CUST-ID": 123456789,
+    "CDEMO-CUST-FNAME": "ALICE",
+    "CDEMO-CUST-MNAME": "B",
+    "CDEMO-CUST-LNAME": "SMITH",
+    "CDEMO-ACCT-ID": 12345678901,
+    "CDEMO-ACCT-STATUS": "Y",
+    "CDEMO-CARD-NUM": 4111111111111111,
+    "CDEMO-LAST-MAP": "COUSR0A",
+    "CDEMO-LAST-MAPSET": "COUSR00",
+    "CDEMO-CU00-USRID-FIRST": "USER0011",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y",
+    "CDEMO-CU00-USR-SEL-FLG": "U",
+    "CDEMO-CU00-USR-SELECTED": "ADMIN002"
+   },
+   "receive": {
+    "COUSR0A": {
+     "TITLE01I": "AWS Mainframe Modernization",
+     "TITLE02I": "CardDemo",
+     "PGMNAMEI": "COUSR00C",
+     "TRNNAMEI": "CU00",
+     "CURDATEI": "22/07/18",
+     "CURTIMEI": "10:30:15",
+     "PAGENUMI": "1",
+     "SEL0001I": " ",
+     "USRID01I": "USER0011",
+     "FNAME01I": "FIRST1",
+     "LNAME01I": "LAST1",
+     "UTYPE01I": "U",
+     "SEL0002I": " ",
+     "USRID02I": "USER0012",
+     "FNAME02I": "FIRST2",
+     "LNAME02I": "LAST2",
+     "UTYPE02I": "U",
+     "SEL0003I": " ",
+     "USRID03I": "USER0013",
+     "FNAME03I": "FIRST3",
+     "LNAME03I": "LAST3",
+     "UTYPE03I": "U",
+     "SEL0004I": " ",
+     "USRID04I": "USER0014",
+     "FNAME04I": "FIRST4",
+     "LNAME04I": "LAST4",
+     "UTYPE04I": "U",
+     "SEL0005I": " ",
+     "USRID05I": "USER0015",
+     "FNAME05I": "FIRST5",
+     "LNAME05I": "LAST5",
+     "UTYPE05I": "U",
+     "SEL0006I": " ",
+     "USRID06I": "USER0016",
+     "FNAME06I": "FIRST6",
+     "LNAME06I": "LAST6",
+     "UTYPE06I": "U",
+     "SEL0007I": " ",
+     "USRID07I": "USER0017",
+     "FNAME07I": "FIRST7",
+     "LNAME07I": "LAST7",
+     "UTYPE07I": "U",
+     "SEL0008I": " ",
+     "USRID08I": "USER0018",
+     "FNAME08I": "FIRST8",
+     "LNAME08I": "LAST8",
+     "UTYPE08I": "U",
+     "SEL0009I": " ",
+     "USRID09I": "USER0019",
+     "FNAME09I": "FIRST9",
+     "LNAME09I": "LAST9",
+     "UTYPE09I": "U",
+     "SEL0010I": " ",
+     "USRID10I": "USER0020",
+     "FNAME10I": "FIRST10",
+     "LNAME10I": "LAST10",
+     "UTYPE10I": "U"
+    }
+   },
+   "why": "#4049: IOERR on the first READPREV of a PF7 (the skip over the record the browse starts on) with the ten rows sent back: the error flag is on and the rows are not cleared",
+   "faults": [
+    {
+     "cmd": "READPREV",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "17 on the first READPREV"
+    }
+   ]
+  },
+  {
+   "name": "pf8-with-low-values-last-id",
+   "aid": "DFHPF8",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "#4049: the last id of the page is eight LOW-VALUES, not spaces: SEC-USR-ID is still tested NOT = SPACES AND LOW-VALUES, so HIGH-VALUES and the browse starts at the end"
+  },
+  {
+   "name": "select-row-with-no-id-received",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0001I": "U"
+    }
+   },
+   "why": "#4049: a selection flag on a row whose USRID was never received (NUL, not blank): tests the width of the USR-SELECTED blank-or-low test."
+  },
+  {
+   "name": "pf3-xctl-fails",
+   "aid": "DFHPF3",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "faults": [
+    {
+     "cmd": "XCTL",
+     "program": "COADM01C",
+     "nth": 1,
+     "resp": "PGMIDERR",
+     "resp2": 3
+    }
+   ],
+   "why": "#4049: PF3 sets the target COADM01C and RETURN-TO-PREV-SCREEN's XCTL answers PGMIDERR RESP2 3 (the program could not be loaded, IBM CICS TS XCTL conditions); the source has no RESP, so CICS abends the task and no screen or COMMAREA is returned"
+  },
+  {
+   "name": "select-update-xctl-fails",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0003I": "U",
+     "USRID03I": "ADMIN003"
+    }
+   },
+   "faults": [
+    {
+     "cmd": "XCTL",
+     "program": "COUSR02C",
+     "nth": 1,
+     "resp": "PGMIDERR",
+     "resp2": 3
+    }
+   ],
+   "why": "#4049: a 'U' selection XCTLs to COUSR02C (the line 197 site) and it answers PGMIDERR RESP2 3 (the program could not be loaded, IBM CICS TS XCTL conditions); the source has no RESP, so CICS abends the task and no screen or COMMAREA is returned"
+  },
+  {
+   "name": "select-delete-xctl-fails",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0007I": "d",
+     "USRID07I": "USER0002"
+    }
+   },
+   "faults": [
+    {
+     "cmd": "XCTL",
+     "program": "COUSR03C",
+     "nth": 1,
+     "resp": "PGMIDERR",
+     "resp2": 3
+    }
+   ],
+   "why": "#4049: a 'd' selection XCTLs to COUSR03C (the line 207 site) and it answers PGMIDERR RESP2 3 (the program could not be loaded, IBM CICS TS XCTL conditions); the source has no RESP, so CICS abends the task and no screen or COMMAREA is returned"
+  },
+  {
+   "name": "no-commarea-xctl-to-signon-fails",
+   "aid": "DFHENTER",
+   "commarea": null,
+   "faults": [
+    {
+     "cmd": "XCTL",
+     "program": "COSGN00C",
+     "nth": 1,
+     "resp": "PGMIDERR",
+     "resp2": 3
+    }
+   ],
+   "why": "#4049: EIBCALEN 0 sets the target COSGN00C and RETURN-TO-PREV-SCREEN's XCTL answers PGMIDERR RESP2 3 (the program could not be loaded, IBM CICS TS XCTL conditions); the source has no RESP, so CICS abends the task and no screen or COMMAREA is returned"
+  },
+  {
+   "name": "enter-search-id-spaces",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": ""
+    }
+   },
+   "why": "#6166: the search id is typed blank (spaces, not the NUL of an unreceived field): USRIDINI = SPACES OR LOW-VALUES takes the first arm, SEC-USR-ID = LOW-VALUES and the list starts at the first user."
+  },
+  {
+   "name": "pf7-first-id-nul-page-1",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "#6166: the first id carried is eight LOW-VALUES (the spaces form is pf7-with-no-first-id): the NOT-SPACES-AND-LOW-VALUES test still reads it as blank; page 1, so 'You are already at the top of the page...'."
+  },
+  {
+   "name": "pf7-first-id-blank-page-3",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "#6166: a blank first id on page 3: SEC-USR-ID = LOW-VALUES and PROCESS-PAGE-BACKWARD browses back from the start of the file."
+  },
+  {
+   "name": "pf7-first-id-nul-page-3",
+   "aid": "DFHPF7",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {}
+   },
+   "why": "#6166: eight LOW-VALUES as the first id on page 3: same arm as the blank form, through PROCESS-PAGE-BACKWARD."
+  },
+  {
+   "name": "select-row-1-blank-id",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0001I": "U",
+     "USRID01I": ""
+    }
+   },
+   "why": "#6166: row 1 selected with 'U' and a blank (spaces) USRID01I: SEL-FLG is U, USR-SELECTED stays blank, nothing is transferred; row 2's id is not looked at."
+  },
+  {
+   "name": "select-delete-row-10-blank-id",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "USER0016",
+    "CDEMO-CU00-USRID-LAST": "USER0020",
+    "CDEMO-CU00-PAGE-NUM": 3,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0010I": "D",
+     "USRID10I": ""
+    }
+   },
+   "why": "#6166: row 10 selected with 'D' and a blank USRID10I: the last WHEN of the selection loop, the XCTL to COUSR03C is not taken."
+  },
+  {
+   "name": "select-delete-row-3-nul-id",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0003I": "D"
+    }
+   },
+   "why": "#6166: row 3 selected with 'D' and no USRID03I received (NUL): the delete is not transferred."
+  },
+  {
+   "name": "blank-flag-row-1-then-select-row-2",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "SEL0001I": " ",
+     "USRID01I": "ADMIN001",
+     "SEL0002I": "U",
+     "USRID02I": "ADMIN002"
+    }
+   },
+   "why": "#6166: row 1's flag is a blank (spaces) beside a real id: the WHEN is skipped and row 2's 'U' wins, XCTL to COUSR02C with ADMIN002."
+  },
+  {
+   "name": "nul-flag-row-1-then-select-row-2",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRID01I": "ADMIN001",
+     "SEL0002I": "D",
+     "USRID02I": "ADMIN002"
+    }
+   },
+   "why": "#6166: row 1 has an id but no flag received (NUL): the WHEN is skipped and row 2's 'D' wins, XCTL to COUSR03C with ADMIN002."
+  },
+  {
+   "name": "first-entry-endbr-ioerr",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 0
+   },
+   "faults": [
+    {
+     "cmd": "ENDBR",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "IOERR on the ENDBR of the first page: no RESP, so CICS abends the task (AEIQ) before the first screen is sent"
+    }
+   ],
+   "why": "#6166: the first-entry path reaches PROCESS-ENTER-KEY -> PROCESS-PAGE-FORWARD; an abend there ends the task, so nothing may be sent after it (the port's `if (ended) return` after processEnterKey)"
+  },
+  {
+   "name": "no-commarea-xctl-fails-browse-fault-unreached",
+   "aid": "DFHENTER",
+   "commarea": null,
+   "faults": [
+    {
+     "cmd": "XCTL",
+     "program": "COSGN00C",
+     "nth": 1,
+     "resp": "PGMIDERR",
+     "resp2": 3
+    },
+    {
+     "cmd": "STARTBR",
+     "file": "USRSEC",
+     "resp": "IOERR",
+     "why": "never reached: the XCTL above abends the task first, so a port that runs on after it would take this fault"
+    }
+   ],
+   "why": "#6166: as no-commarea-xctl-to-signon-fails, plus a STARTBR fault only a command issued after the dead XCTL would reach"
+  },
+  {
+   "name": "enter-blank-id-low-key",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "USRIDINI": ""
+    }
+   },
+   "why": "#6166: USRSEC holds a record whose key is eight X'01' bytes (below SPACES, above LOW-VALUES); a blank search id sets SEC-USR-ID = LOW-VALUES, so STARTBR GTEQ lands on that record. SPACES would skip it: tells OR from AND in PROCESS-ENTER-KEY.",
+   "datasets": {
+    "AWS.M2.CARDDEMO.USRSEC.VSAM.KSDS": {
+     "input": "@case/seed/usrsec-lowkey.txt"
+    }
+   }
+  },
+  {
+   "name": "u-receive-typed-errmsg",
+   "aid": "DFHENTER",
+   "commarea": {
+    "CDEMO-FROM-TRANID": "CA00",
+    "CDEMO-FROM-PROGRAM": "COADM01C",
+    "CDEMO-USER-ID": "ADMIN001",
+    "CDEMO-USER-TYPE": "A",
+    "CDEMO-PGM-CONTEXT": 1,
+    "CDEMO-CU00-USRID-FIRST": "ADMIN001",
+    "CDEMO-CU00-USRID-LAST": "USER0005",
+    "CDEMO-CU00-PAGE-NUM": 1,
+    "CDEMO-CU00-NEXT-PAGE-FLG": "Y"
+   },
+   "receive": {
+    "COUSR0A": {
+     "ERRMSGI": "boom"
+    }
+   },
+   "why": "#6166: the operator types into the message field (ERRMSG): RECEIVE MAP lifts a typed field the screen never shows as typed, so the port must hand it back as the COBOL does"
+  }
+ ],
+ "notes": "CardDemo's user list (transaction CU00, program COUSR00C): a page of ten users browsed from USRSEC (STARTBR / READNEXT, ENDBR), PF8 / PF7 page forward and back from the page's last / first id (a READNEXT / READPREV first steps over the record the browse starts on), a 'U' or 'D' beside a user XCTLs to the update / delete screen. usrsec.txt is CardDemo's ten DUSRSECJ users plus fifteen synthetic ones (USER0006-USER0020, named for computing pioneers, written for this case) so that three pages exist. A defect of the original the case shows: a search past the last id makes STARTBR NOTFND, and the ENDBR that follows (no RESP) abends with INVREQ. Derived from CardDemo (Apache-2.0; Copyright Amazon.com, Inc. or its affiliates): LICENSE and NOTICE here are the source's own."
+}

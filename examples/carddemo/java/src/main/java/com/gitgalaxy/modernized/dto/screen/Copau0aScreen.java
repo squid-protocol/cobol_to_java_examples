@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map COPAU0A of mapset COPAU00 (app/app-authorization-ims-db2-mq/bms/COPAU00.bms): the screen as a view model (#3619).
  * SEND at app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:695, app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:703; RECEIVE at app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:715.
  * One property per named field (symbolic map COPAU0AI / COPAU0AO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

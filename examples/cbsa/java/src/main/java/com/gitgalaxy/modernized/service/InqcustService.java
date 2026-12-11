@@ -23,7 +23,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 265 tests NORMAL,SYSIDERR
  * READ at line 290 tests NORMAL,NOTFND
  * SYNCPOINT at line 472 tests NORMAL
@@ -87,7 +87,7 @@ public class InqcustService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL406(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -96,7 +96,7 @@ public class InqcustService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL528(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -108,7 +108,7 @@ public class InqcustService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/INQCUST.cbl:472 (paragraph AH010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL472() {
         throw new UnitOfWorkRollbackException("INQCUST", "src/base/cobol_src/INQCUST.cbl:472");
@@ -116,7 +116,7 @@ public class InqcustService {
 
     /**
      * EXEC CICS HANDLE ABEND at src/base/cobol_src/INQCUST.cbl:171 (paragraph P010) routes abends to ABEND-HANDLING.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL171(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL ABEND-HANDLING at line 171", e);
@@ -125,7 +125,7 @@ public class InqcustService {
 
     /**
      * EXEC CICS ABEND ABCODE(CVR1) at src/base/cobol_src/INQCUST.cbl:418 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendCvr1L418() {
@@ -134,7 +134,7 @@ public class InqcustService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/INQCUST.cbl:537 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL537() {
@@ -143,7 +143,7 @@ public class InqcustService {
 
     /**
      * EXEC CICS ABEND ABCODE(MY-ABEND-CODE) at src/base/cobol_src/INQCUST.cbl:554 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendMyabendcodeL554() {
