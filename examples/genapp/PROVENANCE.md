@@ -6,7 +6,7 @@
   notice files are copied here unchanged (LICENSE), and every
   generated Java file opens with a notice naming the source, its commit and licence, and that it was
   modified in generation.
-- **Generator:** [GitGalaxy](https://github.com/squid-protocol/gitgalaxy) at commit [`93847302510e`](https://github.com/squid-protocol/gitgalaxy/commit/93847302510ebc9ab3f03c756de0c0ee1578e361).
+- **Generator:** [GitGalaxy](https://github.com/squid-protocol/gitgalaxy) at commit [`ffa4d37e76d1`](https://github.com/squid-protocol/gitgalaxy/commit/ffa4d37e76d1f78d9d68eff2054c01a3736281ed).
 - **Commands** (from a GitGalaxy checkout at that commit, the corpus at that ref):
 
   ```

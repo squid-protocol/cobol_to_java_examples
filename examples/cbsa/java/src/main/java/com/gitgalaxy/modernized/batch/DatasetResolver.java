@@ -11,44 +11,517 @@ import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Stream;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 /**
  * Datasets as files (#3622): DSN A.B.C is `<gitgalaxy.datasets.directory>/A.B.C`; a GDG base is a directory
- * of generations G0001V00, G0002V00, ... -- (+1) the next, (0) the current, (-n) n before it.
+ * of generations G0001V00, G0002V00, ... -- (+1) the next, (0) the current, (-n) n before it. As on z/OS, a relative
+ * number is resolved ONCE per job (#8886): the newest generation is read the first time the job names the base, so
+ * (+1) is the same generation for the step that writes it and the steps after it, and (0) stays the generation the
+ * job started with. `enter(jobId)` (each step does it) starts a new job's snapshot; a caller that never enters one
+ * (a service run alone) counts the generations live.
+ * A `&&name` temporary is the job's own (#4891): `_TEMP/J<job execution>/&&name`, so no job reads another's. It lives
+ * from the step that creates it (allocate) to the step that ends it (endStep), or to the end of the job (endJob); a DD
+ * naming it outside that life is refused by name, as are the uses IBM's JCL Reference gives no result for.
+ * A generation the job creates is rolled into its group at the end of the job (endJob) as its disposition says: CATLG
+ * rolls it in and the group's LIMIT drops the oldest (EMPTY: all of them; NOSCRATCH ones are kept under `_ROLLEDOFF`);
+ * DELETE, or NEW with no disposition, deletes it; PASS no later step catalogs is deleted. A step that abended applies
+ * DISP's abnormal disposition instead, or the normal one when none is coded. The LIMIT is `define`d from
+ * the estate's IDCAMS DEFINE GENERATIONDATAGROUP. What is not modelled is refused by name, never kept: a roll-in with
+ * no single LIMIT, a deferred roll-in (KEEP / UNCATLG), deleting a group or any generation but its oldest, or an
+ * existing generation after an abend.
  */
 @Component
 public class DatasetResolver {
 
+    private record Group(int limit, boolean empty, boolean scratch, boolean conflicting) {}
+
+    private final Map<String, Group> groups = new HashMap<>();  // GDG base DSN -> its catalog entry
+    private final Map<Long, Map<Path, String>> made = new ConcurrentHashMap<>();  // job -> generation -> NEW / PASS / CATLG
+    private final ThreadLocal<Set<Path>> createdHere = ThreadLocal.withInitial(HashSet::new);  // by this step
+
     private final Path root;
+    private final ThreadLocal<Long> job = new ThreadLocal<>();
+    private final ThreadLocal<Map<Path, Integer>> newest = ThreadLocal.withInitial(HashMap::new);
+    private final Map<Long, Set<String>> held = new ConcurrentHashMap<>();  // job execution -> temporaries it has
+    private final Map<Long, Map<String, Integer>> spools = new ConcurrentHashMap<>();  // job -> DD name -> SYSOUT allocations
+    private final ThreadLocal<Set<String>> modCreated = ThreadLocal.withInitial(HashSet::new);  // by this step
+
+    private final ThreadLocal<List<Dd>> running = new ThreadLocal<>();  // the DDs of the step running a program
 
     public DatasetResolver(@Value("${gitgalaxy.datasets.directory:datasets}") String root) {
         this.root = Path.of(root);
     }
 
+    /** A GDG base's catalog entry. Two definitions that differ leave the smaller LIMIT, below which neither rolls off. */
+    public void define(String base, int limit, boolean empty, boolean scratch) {
+        groups.merge(base, new Group(limit, empty, scratch, false), (a, b) -> a.equals(b) ? a
+                : new Group(Math.min(a.limit(), b.limit()), a.empty(), a.scratch(), true));
+    }
+
+    /** A step of job execution `jobId` is starting: a different job than the last drops the generation snapshot. */
+    public void enter(long jobId) {
+        if (!Long.valueOf(jobId).equals(job.get())) {
+            job.set(jobId);
+            newest.get().clear();
+        }
+    }
+
+    /** A step is about to run a program: its DDs, concatenations as one entry each, also seen by what it CALLs. */
+    public List<Dd> bind(List<Dd> dds) {
+        List<Dd> step = Dd.concatenated(dds);
+        running.set(step);
+        return step;
+    }
+
+    /** The DDs of the step that is running, else `own` (a program run outside a job). */
+    public List<Dd> bound(List<Dd> own) {
+        List<Dd> step = running.get();
+        return step == null ? own : step;
+    }
+
+    public void unbind() {
+        running.remove();
+    }
+
+    /** A concatenation as a directory of its own holding `.concatenation`, the datasets' paths in the order coded:
+     *  DetFiles reads them one after the other, anything else fails to read a directory. */
+    private Path concatenation(Dd dd) {
+        StringBuilder list = new StringBuilder();
+        for (Dd part : dd.parts()) {
+            if (part.kind() != null && !"INSTREAM".equals(part.kind())) {
+                throw new UnsupportedOperationException(dd.name() + " concatenates "
+                        + ("UNBINDABLE".equals(part.kind()) ? part.output() : "a " + part.kind()
+                                + " DD: what IBM reads then is not modelled") + " (#4891)");
+            }
+            Path p = path(part);
+            if (!Files.isRegularFile(p)) {
+                throw refused(part, "is concatenated and is no dataset that exists: z/OS would not run the step");
+            }
+            list.append(p).append('\n');
+        }
+        try {
+            Path dir = temporaries(job.get() == null ? 0L : job.get()).resolve("CONCAT." + dd.name());
+            Files.createDirectories(dir);
+            Files.writeString(dir.resolve(".concatenation"), list);
+            return dir;
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** #4891: the datasets of a concatenated DD in the order coded, null for any other path (the reader of what
+     *  `concatenation` writes). It is read only. */
+    public static List<Path> parts(String dd, String mode, Path p) {
+        if (p != null && p.getFileName() != null && p.getFileName().toString().startsWith("SYSOUT." + dd + ".")
+                && (mode.equals("INPUT") || mode.equals("I-O"))) {
+            throw new UnsupportedOperationException("OPEN " + mode + " of " + dd + ", a SYSOUT DD: IBM refuses a read "
+                    + "of a spool, so what the job's own file holds is no claim (#10086)");
+        }
+        Path list = p == null ? null : p.resolve(".concatenation");
+        if (list == null || !Files.isRegularFile(list)) {
+            return null;
+        }
+        if (!mode.equals("INPUT")) {
+            throw new UnsupportedOperationException(
+                    "OPEN " + mode + " of " + dd + ", a concatenation: it is bound for input only (#4891)");
+        }
+        try {
+            return Files.readAllLines(list, java.nio.charset.StandardCharsets.UTF_8).stream().map(Path::of).toList();
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
     public Path path(Dd dd) {
+        if (dd == null) {
+            throw new UnsupportedOperationException("the step binds no dataset to this DD name: it has no such DD, "
+                    + "or an in-stream one the facts carry no deck for (#4891, #10086)");
+        }
+        if ("CONCATENATION".equals(dd.kind())) {
+            return concatenation(dd);
+        }
+        if ("UNBINDABLE".equals(dd.kind())) {
+            throw new UnsupportedOperationException(dd.name() + " is " + dd.output() + " (#4891)");
+        }
+        if ("DUMMY".equals(dd.kind())) {
+            return empty(dd);
+        }
+        if ("INSTREAM".equals(dd.kind())) {
+            return instream(dd);
+        }
+        if ("SYSOUT".equals(dd.kind())) {
+            return spool(dd);
+        }
         if (dd.dsn() == null) {
             return null;
         }
-        Path base = root.resolve(dd.dsn());
+        Path base = temporary(dd) && job.get() != null ? ownTemporary(dd.dsn()) : root.resolve(dd.dsn());
         if (dd.generation() == null) {
             return base;
         }
-        int current = latest(base);
-        int g = current + Integer.parseInt(dd.generation().replace("+", ""));
-        return base.resolve(String.format(Locale.ROOT, "G%04dV00", Math.max(g, 1)));
+        int current = job.get() == null ? latest(base) : newest.get().computeIfAbsent(base, this::latest);
+        int relative = relative(dd);
+        int g = current + relative;
+        if (relative < 0) {  // (-n) is the n-th entry before (0) in the group, whatever numbers it skips
+            List<Integer> older = numbers(base).stream().filter(n -> n <= current).toList();
+            if (older.size() + relative < 1) {
+                throw refused(dd, "(" + dd.generation() + ") names a generation the group does not hold");
+            }
+            g = older.get(older.size() - 1 + relative);
+        }
+        if (g > 9999) {
+            throw refused(dd, "(" + dd.generation() + ") wraps past G9999V00, which is not modelled");
+        }
+        return generation(base, Math.max(g, 1));
+    }
+
+    private static Path generation(Path base, int number) {
+        return base.resolve(String.format(Locale.ROOT, "G%04dV00", number));
+    }
+
+    private static int relative(Dd dd) {
+        return Integer.parseInt(dd.generation().replace("+", ""));
+    }
+
+    /** SYSOUT: the spool, a file of the job's own per step that allocates the DD name (`SYSOUT.<dd>.<n>` beside the
+     *  DUMMY files, n counting the steps), so an earlier step's output is still there after a later step's DD of the
+     *  same name, as IBM's separate SYSOUT data sets are (#10086). Output only: `parts` refuses an OPEN INPUT / I-O
+     *  of it by name (IBM refuses that OPEN), so what a reader would see here is no claim. */
+    private Path spool(Dd dd) {
+        try {
+            long id = job.get() == null ? 0L : job.get();
+            Path dir = Files.createDirectories(temporaries(id));
+            int n = Math.max(1, spools.getOrDefault(id, Map.of()).getOrDefault(dd.name(), 0));
+            Path file = dir.resolve("SYSOUT." + dd.name() + "." + n);
+            if (!Files.exists(file)) {
+                Files.write(file, new byte[0]);
+            }
+            return file;
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** In-stream data: a file of the job's own holding the records (a read-only data set; a write of it is IBM's
+     *  error, and what is written to this copy is no claim). Written afresh each time the DD is resolved. */
+    private Path instream(Dd dd) {
+        try {
+            Path dir = Files.createDirectories(temporaries(job.get() == null ? 0L : job.get()));
+            String body = dd.output().isEmpty() ? "" : dd.output() + "\n";
+            return Files.writeString(dir.resolve("INSTREAM." + dd.name() + "." + Integer.toHexString(body.hashCode())), body);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** DUMMY: a read finds end of file and a write is discarded. A file of the job's own, emptied each time the DD
+     *  is resolved (never the null device: a copy that replaces its output would replace the device). */
+    private Path empty(Dd dd) {
+        try {
+            Path dir = Files.createDirectories(temporaries(job.get() == null ? 0L : job.get()));
+            return Files.write(dir.resolve("DUMMY." + dd.name()), new byte[0]);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** A step that runs is allocating its DDs, in the order coded: a temporary is created (NEW, or MOD when the job
+     *  does not have it, which IBM treats as NEW) or received from an earlier step. Anything else is refused. A
+     *  created temporary is an empty data set at once, so one no program opens is received empty (#10086). */
+    public void allocate(List<Dd> dds) {
+        modCreated.get().clear();
+        createdHere.get().clear();
+        Set<String> spooled = new HashSet<>();
+        for (Dd dd : dds) {
+            if ("SYSOUT".equals(dd.kind()) && spooled.add(dd.name())) {  // a step's spool is a new, empty data set
+                spools.computeIfAbsent(job.get() == null ? 0L : job.get(), k -> new ConcurrentHashMap<>())
+                        .merge(dd.name(), 1, Integer::sum);
+                delete(spool(dd));
+            }
+        }
+        if (job.get() == null) {
+            return;
+        }
+        Set<String> has = held.computeIfAbsent(job.get(), k -> new HashSet<>());
+        for (Dd dd : dds) {
+            if (relativeDd(dd)) {
+                allocateGeneration(dd);
+            }
+            if (!temporary(dd)) {
+                continue;
+            }
+            String name = base(dd);
+            String end = dd.normalEnd();
+            if (end != null && !"PASS".equals(end) && !"DELETE".equals(end)) {
+                throw refused(dd, "has the disposition " + end + ": IBM names only PASS or DELETE for a temporary");
+            }
+            if ("NEW".equals(dd.status())) {
+                if (!has.add(name)) {
+                    throw refused(dd, "is NEW while the job still has the temporary: IBM gives no result for it");
+                }
+                createEmpty(dd);
+            } else if (!has.contains(name)) {
+                if (!"MOD".equals(dd.status())) {
+                    throw refused(dd, "is received while the job does not have it: no step that ran created it, "
+                            + "or a step has deleted it");
+                }
+                has.add(name);
+                modCreated.get().add(name);
+                createEmpty(dd);
+            }
+        }
+    }
+
+    /** The new temporary's file, emptied of anything an earlier run left at its path. Not for a member (a new
+     *  partitioned data set has none) or a generation. */
+    private void createEmpty(Dd dd) {
+        if (dd.generation() != null || !base(dd).equals(dd.dsn())) {
+            return;
+        }
+        try {
+            Files.write(path(dd), new byte[0]);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    private static boolean relativeDd(Dd dd) {
+        return dd.kind() == null && dd.dsn() != null && dd.generation() != null && !temporary(dd);
+    }
+
+    /** A step is creating a generation: refused here, before it runs, when the roll-in at the end of the job could
+     *  roll one off and no single LIMIT says which. */
+    private void allocateGeneration(Dd dd) {
+        Path p = path(dd);
+        if (relative(dd) <= 0 || Files.exists(p) || "OLD".equals(dd.status()) || "SHR".equals(dd.status())) {
+            return;
+        }
+        Group group = groups.get(dd.dsn());
+        int after = numbers(p.getParent()).size() + 1;
+        if (after > 1 && (group == null || group.conflicting() && after > group.limit())) {
+            throw refused(dd, "would make " + after + " generations and "
+                    + (group == null ? "no IDCAMS DEFINE GENERATIONDATAGROUP gives the group's LIMIT"
+                            : "the estate's definitions of the group differ")
+                    + ": whether IBM rolls one off is not known");
+        }
+        try {
+            Files.createDirectories(p.getParent());
+            Files.write(p, new byte[0]);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+        made.computeIfAbsent(job.get(), k -> new LinkedHashMap<>()).put(p, "NEW");
+        createdHere.get().add(p);
+    }
+
+    /** DISP at the end of a step, for a generation the DD names. */
+    private void endGeneration(Dd dd, boolean abended) {
+        Path p = path(dd);
+        Map<Path, String> mine = made.getOrDefault(job.get(), Map.of());
+        String state = mine.get(p);
+        String end = dd.endAfter(abended);
+        if (state != null && end == null && createdHere.get().contains(p)) {
+            end = "DELETE";
+        }
+        if (end == null || !Files.exists(p) || state == null && !("DELETE".equals(end) || "UNCATLG".equals(end))) {
+            return;
+        }
+        boolean rolled = state == null || "CATLG".equals(state);
+        if ("UNCATLG".equals(end) || "KEEP".equals(end) && !rolled) {
+            if (state != null) {
+                mine.remove(p);
+                setAside("_UNRESOLVED", p);
+            }
+            throw refused(dd, "(" + dd.generation() + ") ends " + end + ": a deferred roll-in or an uncatalogued "
+                    + "generation is not modelled");
+        }
+        if ("DELETE".equals(end)) {
+            List<Integer> group = numbers(p.getParent());
+            if (state == null && (abended || !generation(p.getParent(), group.get(0)).equals(p))) {
+                throw refused(dd, "(" + dd.generation() + ") is deleted: only a normal end's delete of the oldest "
+                        + "generation is modelled");
+            }
+            delete(p);
+            if (state != null) {
+                mine.remove(p);
+            }
+        } else if (state != null && !"CATLG".equals(state)) {
+            mine.put(p, end);  // CATLG, or PASS until a later step says
+        }
+    }
+
+    /** The job is over: each generation it created is rolled in, in number order, or goes. */
+    private void rollIn(Map<Path, String> mine) {
+        Map<Path, List<Path>> active = new HashMap<>();
+        for (Path p : mine.keySet().stream().sorted().toList()) {
+            Path base = p.getParent();
+            List<Path> group = active.computeIfAbsent(base, b -> new ArrayList<>(numbers(b).stream()
+                    .map(n -> generation(b, n)).filter(g -> !mine.containsKey(g)).toList()));
+            if ("PASS".equals(mine.get(p))) {  // passed and never received: deleted at the end of the job
+                delete(p);
+            } else if (!"CATLG".equals(mine.get(p))) {  // its step failed before its disposition was applied
+                setAside("_UNRESOLVED", p);
+            } else {
+                Group entry = groups.get(root.relativize(base).toString());
+                if (entry != null && entry.empty() && group.size() >= entry.limit()) {
+                    group.forEach(old -> rollOff(old, entry));
+                    group.clear();
+                }
+                group.add(p);
+                while (entry != null && group.size() > entry.limit()) {
+                    rollOff(group.remove(0), entry);
+                }
+            }
+        }
+    }
+
+    private void rollOff(Path p, Group entry) {
+        if (entry.scratch()) {
+            delete(p);
+        } else {
+            setAside("_ROLLEDOFF", p);
+        }
+    }
+
+    /** A generation that leaves its group but not the disk. */
+    private void setAside(String where, Path p) {
+        try {
+            if (Files.exists(p)) {
+                Path to = root.resolve(where).resolve(root.relativize(p));
+                Files.createDirectories(to.getParent());
+                Files.move(p, to, StandardCopyOption.REPLACE_EXISTING);
+            }
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** The step is over: delete each temporary its DD ends with DELETE (coded, or no disposition on one the step
+     *  created). */
+    public void endStep(List<Dd> dds) {
+        endStep(dds, false);
+    }
+
+    /** `endStep`, saying whether the step abended: each generation's disposition is applied too. */
+    public void endStep(List<Dd> dds, boolean abended) {
+        for (Dd dd : dds) {
+            if (job.get() != null && relativeDd(dd)) {
+                endGeneration(dd, abended);
+            } else if (job.get() != null && dd.kind() == null && dd.dsn() != null && !temporary(dd)
+                    && "DELETE".equals(dd.endAfter(abended)) && !numbers(root.resolve(dd.dsn())).isEmpty()) {
+                throw refused(dd, "deletes a whole generation data group, which is not modelled");
+            }
+        }
+        for (Dd dd : dds) {
+            String end = dd.endAfter(abended);
+            if (temporary(dd) && ("DELETE".equals(end) || end == null
+                    && ("NEW".equals(dd.status()) || modCreated.get().contains(base(dd))))) {
+                deleteTemporary(dd);
+                if (job.get() != null) {
+                    held.getOrDefault(job.get(), new HashSet<>()).remove(base(dd));
+                }
+            }
+        }
+    }
+
+    /** A temporary ends as the whole data set: a partitioned one's members are separate files here, and deleting it
+     *  by one member's name deletes every member (and the data set's own file), never another data set's (#10086). */
+    private void deleteTemporary(Dd dd) {
+        Path p = path(dd);
+        delete(p);
+        Path dir = p.getParent();
+        String prefix = base(dd) + "(";
+        if (dir == null || !Files.isDirectory(dir)) {
+            return;
+        }
+        try (Stream<Path> all = Files.list(dir)) {
+            all.filter(f -> f.getFileName().toString().startsWith(prefix)).forEach(DatasetResolver::delete);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** The job execution is over: every temporary it still holds is deleted. */
+    public void endJob(long jobId) {
+        held.remove(jobId);
+        spools.remove(jobId);
+        Map<Path, String> mine = made.remove(jobId);
+        if (mine != null) {
+            rollIn(mine);
+        }
+        Path dir = temporaries(jobId);
+        if (!Files.isDirectory(dir)) {
+            return;
+        }
+        try (Stream<Path> all = Files.walk(dir)) {
+            all.sorted(Comparator.reverseOrder()).forEach(DatasetResolver::delete);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    private static boolean temporary(Dd dd) {
+        return dd.dsn() != null && dd.dsn().startsWith("&&");
+    }
+
+    /** The temporary a DD names: a member lives as long as its data set. */
+    private static String base(Dd dd) {
+        int member = dd.dsn().indexOf('(');
+        return member < 0 ? dd.dsn() : dd.dsn().substring(0, member);
+    }
+
+    private static UnsupportedOperationException refused(Dd dd, String why) {
+        return new UnsupportedOperationException(dd.name() + " (DSN=" + dd.dsn() + ") " + why + " (#4891)");
+    }
+
+    /** This job's file for a temporary, its directory there: a step opens it as it would any dataset. */
+    private Path ownTemporary(String dsn) {
+        try {
+            return Files.createDirectories(temporaries(job.get())).resolve(dsn);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    private Path temporaries(long jobId) {
+        return root.resolve("_TEMP").resolve("J" + jobId);
+    }
+
+    private static void delete(Path p) {
+        try {
+            Files.deleteIfExists(p);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
     }
 
     private int latest(Path gdg) {
+        List<Integer> all = numbers(gdg);
+        return all.isEmpty() ? 0 : all.get(all.size() - 1);
+    }
+
+    /** The generation numbers in a GDG base, oldest first. */
+    private List<Integer> numbers(Path gdg) {
         if (!Files.isDirectory(gdg)) {
-            return 0;
+            return List.of();
         }
         try (Stream<Path> gens = Files.list(gdg)) {
             return gens.map(p -> p.getFileName().toString()).filter(n -> n.matches("G\\d{4}V00"))
-                    .mapToInt(n -> Integer.parseInt(n.substring(1, 5))).max().orElse(0);
+                    .map(n -> Integer.parseInt(n.substring(1, 5))).sorted().toList();
         } catch (IOException e) {
             throw new UncheckedIOException(e);
         }

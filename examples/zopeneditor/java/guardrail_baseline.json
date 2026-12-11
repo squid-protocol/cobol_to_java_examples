@@ -102,20 +102,64 @@
     "src/main/java/com/gitgalaxy/modernized/batch/DatasetResolver.java": {
       "calls": [],
       "classes": [
-        "DatasetResolver"
+        "DatasetResolver",
+        "Group"
       ],
       "endpoints": [],
       "fields": [
-        "root"
+        "conflicting",
+        "createdHere",
+        "empty",
+        "groups",
+        "held",
+        "job",
+        "limit",
+        "made",
+        "modCreated",
+        "newest",
+        "root",
+        "running",
+        "scratch",
+        "spools"
       ],
       "kind": "other",
       "methods": [
         "DatasetResolver",
+        "allocate",
+        "allocateGeneration",
+        "base",
+        "bind",
+        "bound",
+        "concatenation",
+        "createEmpty",
+        "define",
+        "delete",
+        "deleteTemporary",
+        "empty",
+        "endGeneration",
+        "endJob",
+        "endStep",
+        "enter",
+        "generation",
+        "instream",
         "latest",
-        "path"
+        "numbers",
+        "ownTemporary",
+        "parts",
+        "path",
+        "refused",
+        "relative",
+        "relativeDd",
+        "rollIn",
+        "rollOff",
+        "setAside",
+        "spool",
+        "temporaries",
+        "temporary",
+        "unbind"
       ],
       "program": null,
-      "sha256": "86d8c777f14f61525a5e800cb0aa8a9ec500844836a5eb0cc9a3839c67b1eed9"
+      "sha256": "51c6775f5c0a72407b19fafab753ab7d4e6742067afa8b0671599f3778853a2b"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/Dd.java": {
       "calls": [],
@@ -124,22 +168,40 @@
       ],
       "endpoints": [],
       "fields": [
+        "abnormalEnd",
         "dsn",
         "generation",
+        "kind",
         "name",
         "normalEnd",
-        "status"
+        "output",
+        "parts",
+        "status",
+        "sysoutClass"
       ],
       "kind": "other",
-      "methods": [],
+      "methods": [
+        "Dd",
+        "concatenated",
+        "dummy",
+        "endAfter",
+        "instream",
+        "onAbend",
+        "spool",
+        "unbindable"
+      ],
       "program": null,
-      "sha256": "cddee76fa3e2501bf293421e3a17fcbb0632575009ef9ca473beb443742d05b5",
+      "sha256": "c8b85ffe04358bcaafeaaff8ee5d14dd1137ba48d43065d15e145b267241eec9",
       "string_fields": [
+        "abnormalEnd",
         "dsn",
         "generation",
+        "kind",
         "name",
         "normalEnd",
-        "status"
+        "output",
+        "status",
+        "sysoutClass"
       ]
     },
     "src/main/java/com/gitgalaxy/modernized/batch/JclConditions.java": {
@@ -154,12 +216,17 @@
       "methods": [
         "JclConditions",
         "bypass",
+        "bypassed",
         "compare",
         "holds",
+        "liftsAbendDefault",
+        "refused",
+        "startsAfterAbend",
+        "testsHold",
         "tokens"
       ],
       "program": null,
-      "sha256": "6d0103d06bae3606530ecd1ebc23452b31f5d9dc7b43ed88f7cc1cfa129c5d46"
+      "sha256": "c0587418549a6e2fb452bd47e73f7d62bded04e176f6acd79d01b17ebb5f9796"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/JclJobLauncher.java": {
       "calls": [],
@@ -187,20 +254,28 @@
       ],
       "endpoints": [],
       "fields": [
+        "allocating",
         "datasets",
+        "ifChains",
         "skipUnimplemented"
       ],
       "kind": "other",
       "methods": [
         "JclSteps",
+        "abends",
+        "bind",
+        "cardImages",
         "copy",
+        "dropping",
+        "ended",
         "guarded",
         "iefbr14",
+        "ifChain",
         "program",
         "utility"
       ],
       "program": null,
-      "sha256": "b538426162660f536e5b9b502151c32f620bf9919d29a95918c96ff4369ba3c7"
+      "sha256": "8eb8b8cd254f2c247b22eddc336efc2542acba153325c044ec4f9e4fedb46116"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/MainframeClock.java": {
       "calls": [],
@@ -245,6 +320,70 @@
       "program": null,
       "sha256": "89496064bdc81c6f7d45fe043f666d996b2c8ebda5fefb3533617c79177638bf"
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/WaziasmaJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "WaziasmaJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "waziasmaJob"
+      ],
+      "program": null,
+      "sha256": "49ab031bb5dc7a23727afc390787a5fbce4b61f774be65a65b4627a217a56faf"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/Zdeallc2JobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "Zdeallc2JobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "zdeallc2Job"
+      ],
+      "program": null,
+      "sha256": "825dbe75ffe745caa4efec6f255117c0090cd086000172662edf360bce875a67"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/ZdeallcJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "ZdeallcJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "zdeallcJob"
+      ],
+      "program": null,
+      "sha256": "88a254ca8065db45b351d6b55253517e86402f578d5a30bdb5cb1aa8c279d093"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/ZdepliaJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "ZdepliaJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "zdepliaJob"
+      ],
+      "program": null,
+      "sha256": "d6c855112020cfa0813391c3b7f0f18f96bb9f7905753638d14f54c8a270ad40"
+    },
     "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java": {
       "calls": [
         "JobRepository",
@@ -260,7 +399,7 @@
         "zdepsm1Job"
       ],
       "program": null,
-      "sha256": "90cc295a53b579911c8f861980c51a33fb5787abdd3bc9c71f5b7ecaa5cea001"
+      "sha256": "55b74e21452c4fe14a391255670815022c23f04625ae85c9c004fcaed52c135d"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/ZderunJobConfig.java": {
       "calls": [
@@ -277,7 +416,7 @@
         "zderunJob"
       ],
       "program": null,
-      "sha256": "954115426d16154896f50fcf376223d2150beea346f97070b023ccc561f8e9c3"
+      "sha256": "29656e46ff82566a6827aaf62a354d6b56d78b0a089c37a5ac596b9862246032"
     },
     "src/main/java/com/gitgalaxy/modernized/call/CobolRef.java": {
       "calls": [],
@@ -324,7 +463,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "e55acc6c480be78aa879f3a9058fbece875e6b90771968ba12d1ee9ad4069508",
+      "sha256": "d25f7c0c036abc7a102ce23dfd4505c465888487e67ccad8018d4b53bee28afe",
       "string_fields": [
         "custAddr",
         "custCity",
@@ -364,7 +503,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "b4447420fc0a64f7e9c1acb08d52702ee914decc0c4a9932cefe34eaaa5e0a07",
+      "sha256": "9b85475ee85b0b53e08d733d2c00af2b27ab6b20db643aaa44dc7095f9782367",
       "string_fields": [
         "custAddr",
         "custCity",
@@ -392,7 +531,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "1805a92aa1ee117a895fb34b404e7a2e3e3bb0d0fbeb61a929c5d734b3479295"
+      "sha256": "75db04e1d9e07b9e98593b162f3936cce92068c66e32ead545f66b4987a2490e"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/TransactionRecord.java": {
       "calls": [],
@@ -411,7 +550,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "c8750ba7db45e937bf9cd1fda6c18d733d1e0d2b68e1947f1b0a627f4f837395",
+      "sha256": "0f5dbb6d7a471dd49cf61e44af453dc697d1fc91a33862c298089fb119f71d82",
       "string_fields": [
         "tranAction",
         "tranCode",
@@ -437,7 +576,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "aa7a29b49caebbc2c9d3fcf8aba6fc4e6e11ec130dc0bb0d9ff469d59408a5e0",
+      "sha256": "6442345aa25d0ec0e7294f6cff899e1c37f53a5b5fa3e99b9ae5da893a7c4840",
       "string_fields": [
         "tranAction",
         "tranCode",
@@ -797,7 +936,7 @@
         "runBatch"
       ],
       "program": "COBOL/SAM1.cbl",
-      "sha256": "2938569bdd59a29e8fbcf1b2acd5b058b9ff638eb5cc28470f1dd45385b540fd"
+      "sha256": "627ce77dfa6206bd5a674683da348126ec0954e15cf22ff53cc743a1ebc09b7e"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CobolSam2Service.java": {
       "calls": [],
@@ -845,7 +984,7 @@
         "runBatch"
       ],
       "program": "multiroot/sam/SAM1.cbl",
-      "sha256": "6a24594b8322cc1abe56dfc157a2ed3ae8b919eed9948bd505e159df20131ed2"
+      "sha256": "f9b814773fe7facdcc6df436b145448413df7dd0442df21bb497f73c1e975e1a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/MultirootSamSam2Service.java": {
       "calls": [],
@@ -873,7 +1012,7 @@
         "runBatch"
       ],
       "program": "PLI/PSAM1.pli",
-      "sha256": "bc3b7ca3dcd3ce6743322d204f15d758a6f2572f9c20af528f579e748992a212"
+      "sha256": "792211cb85e4efbf0ad3deb1df707a96ed67b3aa6e38ae54befd7d9979cf71e4"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Psam1libService.java": {
       "calls": [],
@@ -907,7 +1046,7 @@
         "runBatch"
       ],
       "program": "COBOL/SAM1LIB.cbl",
-      "sha256": "f3c1443edd5b8702d892ae71383abd1b116cddd2c616a8dbc4427b64b152b0be"
+      "sha256": "87a2bdf80a66cc9d31bdf9ce4a93c94ff1e28a0bdb0d6e39b3c0d26f51c6db03"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Sam2Service.java": {
       "calls": [],

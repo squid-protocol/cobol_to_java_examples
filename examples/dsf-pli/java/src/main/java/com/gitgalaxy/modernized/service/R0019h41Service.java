@@ -126,7 +126,7 @@ public class R0019h41Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H41.pli:343 (paragraph R0019H) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL343(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 343", e);
@@ -135,7 +135,7 @@ public class R0019h41Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H41.pli:420 (paragraph R0019H) routes NOTFND to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL420(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND at line 420", e);
@@ -144,7 +144,7 @@ public class R0019h41Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H41.pli:420 (paragraph R0019H) routes ENDFILE to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL420(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND at line 420", e);
@@ -153,7 +153,7 @@ public class R0019h41Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H41.pli:603 (paragraph R0019H) routes EXPIRED to EXPIRED.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionExpiredL603(CicsConditionException e) {
         log.info("HANDLE CONDITION EXPIRED LABEL EXPIRED at line 603", e);
@@ -162,7 +162,7 @@ public class R0019h41Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H41.pli:755 (paragraph R0019H) routes ERROR to F999.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL755(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL F999 at line 755", e);
@@ -171,7 +171,7 @@ public class R0019h41Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H41.pli:1304 (paragraph P999_SLUTT) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1304(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1304", e);
@@ -180,7 +180,7 @@ public class R0019h41Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R0019H41.pli:1418 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1418() {

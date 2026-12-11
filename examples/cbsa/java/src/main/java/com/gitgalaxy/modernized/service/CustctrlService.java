@@ -22,7 +22,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 162 tests NORMAL,SYSIDERR
  * READ at line 178 tests NORMAL
  */

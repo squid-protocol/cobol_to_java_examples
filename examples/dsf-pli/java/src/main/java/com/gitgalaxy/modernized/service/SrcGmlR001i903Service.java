@@ -121,7 +121,7 @@ public class SrcGmlR001i903Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R001I903.pli:604 (paragraph R001I93): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL604() {
         throw new UnitOfWorkRollbackException("SRC__GML__R001I903", "src/GML/R001I903.pli:604");
@@ -129,7 +129,7 @@ public class SrcGmlR001i903Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I903.pli:261 (paragraph R001I93) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL261(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 261", e);
@@ -138,7 +138,7 @@ public class SrcGmlR001i903Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I903.pli:573 (paragraph R001I93) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL573(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 573", e);
@@ -147,7 +147,7 @@ public class SrcGmlR001i903Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001I903.pli:611 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL611() {
@@ -156,7 +156,7 @@ public class SrcGmlR001i903Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I903.pli:1569 (paragraph KONTROLL_INNTEKT) routes NOTFND to NOTFND1.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1569(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND1 at line 1569", e);
@@ -165,7 +165,7 @@ public class SrcGmlR001i903Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I903.pli:1630 (paragraph KONTROLL_INNTEKT) routes NOTFND to ALT_OK1.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1630(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL ALT_OK1 at line 1630", e);

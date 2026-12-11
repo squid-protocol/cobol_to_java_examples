@@ -345,7 +345,7 @@
         ],
         "field_testing": "open",
         "tested_on_private": 0,
-        "tested_on_public": 5
+        "tested_on_public": 8
       },
       "cics_resources": {
         "facts": [
@@ -496,7 +496,7 @@
         ],
         "field_testing": "open",
         "tested_on_private": 0,
-        "tested_on_public": 5
+        "tested_on_public": 8
       },
       "commarea_contracts": {
         "facts": [
@@ -559,7 +559,7 @@
         ],
         "field_testing": "open",
         "tested_on_private": 0,
-        "tested_on_public": 5
+        "tested_on_public": 8
       },
       "dynamic_call_targets": {
         "facts": [
@@ -583,7 +583,7 @@
         ],
         "field_testing": "open",
         "tested_on_private": 0,
-        "tested_on_public": 5
+        "tested_on_public": 8
       },
       "entry_points": {
         "facts": [
@@ -596,7 +596,7 @@
         ],
         "field_testing": "open",
         "tested_on_private": 0,
-        "tested_on_public": 5
+        "tested_on_public": 6
       },
       "entry_transactions": {
         "facts": [
@@ -612,7 +612,7 @@
         ],
         "field_testing": "open",
         "tested_on_private": 0,
-        "tested_on_public": 4
+        "tested_on_public": 5
       },
       "error_handlers": {
         "facts": [
@@ -639,7 +639,7 @@
         ],
         "field_testing": "field-tested",
         "tested_on_private": 0,
-        "tested_on_public": 6
+        "tested_on_public": 9
       },
       "interface": {
         "facts": {
@@ -3320,9 +3320,9 @@
           ],
           "parameters": []
         },
-        "field_testing": "open",
+        "field_testing": "field-tested",
         "tested_on_private": 0,
-        "tested_on_public": 6
+        "tested_on_public": 9
       },
       "navigation": {
         "facts": [
@@ -3365,7 +3365,7 @@
         ],
         "field_testing": "open",
         "tested_on_private": 0,
-        "tested_on_public": 4
+        "tested_on_public": 5
       },
       "screen_bindings": {
         "facts": [
@@ -3396,9 +3396,9 @@
             "verb": "SEND"
           }
         ],
-        "field_testing": "open",
+        "field_testing": "field-tested",
         "tested_on_private": 0,
-        "tested_on_public": 3
+        "tested_on_public": 5
       },
       "unchecked_responses": {
         "facts": [
@@ -3426,7 +3426,7 @@
         ],
         "field_testing": "field-tested",
         "tested_on_private": 0,
-        "tested_on_public": 6
+        "tested_on_public": 9
       },
       "units_of_work": {
         "facts": [
@@ -3449,7 +3449,7 @@
         ],
         "field_testing": "field-tested",
         "tested_on_private": 0,
-        "tested_on_public": 6
+        "tested_on_public": 9
       },
       "unresolved_calls": {
         "facts": [
@@ -3636,7 +3636,7 @@
         ],
         "field_testing": "field-tested",
         "tested_on_private": 0,
-        "tested_on_public": 6
+        "tested_on_public": 9
       }
     }
   },
@@ -3973,10 +3973,6 @@
         "symbol": "CoactupcService#rollbackL4099"
       }
     ]
-  },
-  "over_budget": {
-    "budget": 64000,
-    "tokens": 66669
   },
   "paragraphs": [
     {
@@ -4406,7 +4402,7 @@
     }
   ],
   "priority": {
-    "blast_radius": 3.363,
+    "blast_radius": 3.304,
     "callers": 1,
     "calls": 16,
     "of": 44,
@@ -7025,7 +7021,7 @@
     "Format and case-map with Locale.ROOT (String.format(Locale.ROOT, ...), toUpperCase(Locale.ROOT)): the default locale prints other digits (Arabic, Devanagari) and maps case differently (Turkish).",
     "Order and compare VSAM / DB2 keys by the source code page's bytes, as the mainframe does (lower case before upper, letters before digits): browse through the generated sort-key finders, and sort in Java with CobolRecords.sortKey(key, codePage), never by String.compareTo or the database's default collation (#3822).",
     "Compare alphanumeric operands (PIC X / A items, group items, alphanumeric literals and figurative constants) in IF, EVALUATE, PERFORM UNTIL and SEARCH WHEN only through the generated CobolCompare (compare, eq, gt, ge, lt, le), never String.compareTo or equals: it compares the code page's bytes as the mainframe does -- lower case before upper, letters before digits, so IF CUST-ID > 'A' is true for '1001' -- and pads the shorter operand with spaces ('AB' = 'AB  '). HIGH-VALUES / LOW-VALUES are CobolCompare.highValues(n) / lowValues(n). A numeric comparison stays BigDecimal.compareTo. A program that declares PROGRAM COLLATING SEQUENCE compares by that alphabet instead: flag it in a TODO (#3986).",
-    "A CICS program is ported into runTask(CicsTask task), one task per call (#3754): EIBCALEN = 0 is !task.hasCommarea(), EIBCALEN is task.eibcalen() (#4009: null = the whole record), DFHCOMMAREA is task.commarea(<its DTO>.class), EIBAID is task.aid() (ENTER, CLEAR, PF1-PF24, PA1-PA3), EIBTRMID is task.termid(), EIBTIME / EIBDATE / ASKTIME are task.now() (the task's dispatch time on the region's virtual clock, #3989), RECEIVE MAP is task.receive(map, mapset, <its screen>.class) (empty = MAPFAIL), SEND MAP is task.sendMap(map, mapset, screen, subfields, options...) (#4001: the screen holds each <f>O; CicsTask.MapSubfields each <f>A / <f>C / <f>H as its EBCDIC byte and <f>L = -1 for the cursor), SEND TEXT / SEND is task.sendText(from, length, options...), RETURN TRANSID COMMAREA LENGTH is task.returnTransid(transid, commarea, length), XCTL is task.xctl, LINK is task.link, ABEND is task.abend -- in the order the program does them, and the task ends at RETURN / XCTL / ABEND. A file READ is task.read(file, () -> <the service's generated read method>): its resp() is NORMAL (0), NOTFND (13) when the read finds nothing, or a condition the equivalence harness injects (NOTOPEN, IOERR, DISABLED, ...), and its resp2(); port every arm of the program's RESP handling (EVALUATE WS-RESP-CD ... WHEN OTHER) from it (#4023 follow-up). READ ... UPDATE is task.readForUpdate(file, lookup) (it holds the record for a REWRITE); WRITE FILE RIDFLD FROM is task.write(file, <whether the key is already in the file>, () -> <save the new record>): DUPREC (14) when it is; REWRITE FILE FROM is task.rewrite(file, () -> <save the changed record>): INVREQ (16) without a held record; each returns the RESP, and the injected conditions apply as for a READ. SYNCPOINT is task.syncpoint() and SYNCPOINT ROLLBACK task.rollback(), which undoes the task's file changes: save every change through these calls only -- what each file holds after the task is compared with the COBOL's. DELETE FILE RIDFLD is task.delete(file, <whether the key is there>, () -> <delete it>) (NOTFND 13 when not); DELETE FILE without RIDFLD is task.deleteHeld(file, () -> <delete the held record>). A browse: STARTBR is task.startbr(file, <RIDFLD as text>, <EQUAL given>, () -> <the file's keys, in key order, as a NavigableSet<String>>) (NOTFND 13 when no key qualifies); READNEXT / READPREV are task.readnext(file, <RIDFLD as text>) / task.readprev(file, ...), whose Browsed holds the RESP (ENDFILE 20 past either end) and the key read -- set RIDFLD to it and look the record up by it; ENDBR is task.endbr(file). The task keeps the browse's position and CICS's repositioning rules (a READPREV right after a READNEXT reads the same record again): pass RIDFLD exactly as the program holds it. ASKTIME ABSTIME is task.asktime(); FORMATTIME is CicsTask.formatDate(abstime, \"YYYYMMDD\" (or the form given), <DATESEP>) and CicsTask.formatTime(abstime, <TIMESEP>). ASSIGN APPLID / SYSID are task.assignApplid() / task.assignSysid() (the region's identity: never a literal). WRITEQ TD QUEUE FROM is task.writeqTd(queue, <the record as text, its full LENGTH>), which returns the RESP (QIDERR 44 for a queue the CSD does not define). INQUIRE PROGRAM(p) is task.inquireProgram(p): its RESP (NORMAL 0, PGMIDERR 27). A screen field shows what the symbolic map's O field would hold: text as moved, an edited PICTURE formatted as COBOL formats it. A COMMAREA is the generated DTO of its record; an area no generated DTO describes (a plain PIC X(n) item) is passed as a String of its n characters, or a byte[] of its EBCDIC bytes (#3989).",
+    "A CICS program is ported into runTask(CicsTask task), one task per call (#3754): EIBCALEN = 0 is !task.hasCommarea(), EIBCALEN is task.eibcalen() (#4009: null = the whole record), DFHCOMMAREA is task.commarea(<its DTO>.class), EIBAID is task.aid() (ENTER, CLEAR, PF1-PF24, PA1-PA3), EIBTRMID is task.termid(), EIBTIME / EIBDATE / ASKTIME are task.now() (the task's dispatch time on the region's virtual clock, #3989), RECEIVE MAP is task.receive(map, mapset, <its screen>.class) (empty = MAPFAIL), SEND MAP is task.sendMap(map, mapset, screen, subfields, options...) (#4001: the screen holds each <f>O; CicsTask.MapSubfields each <f>A / <f>C / <f>H as its EBCDIC byte and <f>L = -1 for the cursor), SEND TEXT / SEND is task.sendText(from, length, options...), RETURN TRANSID COMMAREA LENGTH is task.returnTransid(transid, commarea, length), XCTL is task.xctl, LINK is task.link, ABEND is task.abend -- in the order the program does them, and the task ends at RETURN / XCTL / ABEND. A file READ is task.read(file, () -> <the service's generated read method>): its resp() is NORMAL (0), NOTFND (13) when the read finds nothing, or a condition the equivalence harness injects (NOTOPEN, IOERR, DISABLED, ...), and its resp2(); port every arm of the program's RESP handling (EVALUATE WS-RESP-CD ... WHEN OTHER) from it (#4023 follow-up). READ ... UPDATE is task.readForUpdate(file, lookup) (it holds the record for a REWRITE); WRITE FILE RIDFLD FROM is task.write(file, <whether the key is already in the file>, () -> <save the new record>): DUPREC (14) when it is; REWRITE FILE FROM is task.rewrite(file, () -> <save the changed record>): INVREQ (16) without a held record; each returns the RESP, and the injected conditions apply as for a READ. SYNCPOINT is task.syncpoint() and SYNCPOINT ROLLBACK task.rollback(), which undoes the task's file changes: save every change through these calls only -- what each file holds after the task is compared with the COBOL's. DELETE FILE RIDFLD is task.delete(file, <whether the key is there>, () -> <delete it>) (NOTFND 13 when not); DELETE FILE without RIDFLD is task.deleteHeld(file, () -> <delete the held record>). A browse: STARTBR is task.startbr(file, <RIDFLD as text>, <EQUAL given>, () -> <the file's keys, in key order, as a NavigableSet<String>>) (NOTFND 13 when no key qualifies); READNEXT / READPREV are task.readnext(file, <RIDFLD as text>) / task.readprev(file, ...), whose Browsed holds the RESP (ENDFILE 20 past either end) and the key read -- set RIDFLD to it and look the record up by it; ENDBR is task.endbr(file). The task keeps the browse's position and CICS's repositioning rules (a READPREV right after a READNEXT reads the same record again): pass RIDFLD exactly as the program holds it. ASKTIME ABSTIME is task.asktime(); FORMATTIME is CicsTask.formatDate(abstime, \"YYYYMMDD\" (or the form given), <DATESEP>) and CicsTask.formatTime(abstime, <TIMESEP>). ASSIGN APPLID / SYSID are task.assignApplid() / task.assignSysid() (the region's identity: never a literal). WRITEQ TD QUEUE FROM is task.writeqTd(queue, <the record as text, its full LENGTH>), which returns the RESP (QIDERR 44 for a queue the CSD does not define). INQUIRE PROGRAM(p) is task.inquireProgram(p): its RESP (NORMAL 0, PGMIDERR 27). A screen field shows what the symbolic map's O field would hold: text as moved, an edited PICTURE formatted as COBOL formats it. A COMMAREA is the generated DTO of its record; an area no generated DTO describes (a plain PIC X(n) item) is passed as a String of its n characters, or a byte[] of its EBCDIC bytes (#3989); the COMMAREA of an EXEC CICS LINK to a program with a generated DTO is that DTO (the LINK rule below, #10645).",
     "CICS condition and abend handling (#3989): HANDLE CONDITION, IGNORE CONDITION, HANDLE AID and RESP are the program's own control flow -- port each transfer to its label as Java control flow. HANDLE ABEND LABEL is task.handleAbend(label) (CANCEL, RESET: handleAbendCancel / handleAbendReset), and PUSH / POP HANDLE are task.pushHandle() / popHandle() besides saving and restoring the program's own handler state. EXEC CICS ABEND is task.abend(abcode) and a condition that takes CICS's default action is task.abendOnCondition(condition): CicsTask searches the active abend exits from this program's level upward, as CICS does, records the ABEND, and returns the label to continue at when this program's own exit took it -- or null, and the program must then return from runTask at once. After task.link(...) returns, task.abendExit() is the label of this program's exit when an abend in a program below reached it (continue there), and task.ended() is true when the task was terminated (stop). Never throw an exception to model a CICS transfer: the services are @Transactional, so an exception out of one marks the whole task rollback-only.",
     "Dates and times only through java.time -- LocalDate, LocalDateTime, LocalTime and DateTimeFormatter with Locale.ROOT, in the ISO chronology -- never Calendar.getInstance(), new GregorianCalendar(), SimpleDateFormat or WeekFields.of(Locale.getDefault()): a th_TH default locale gives Buddhist-era years (2569), ja_JP_JP the Japanese imperial calendar, and US week fields start on Sunday. FUNCTION DAY-OF-WEEK and ACCEPT ... FROM DAY-OF-WEEK are Monday = 1 ... Sunday = 7, which is DayOfWeek.getValue() (#3833).",
     "Read the time only from the generated batch runtime's MainframeClock (now() for local, currentDate() for FUNCTION CURRENT-DATE) -- in a CICS task, from task.now() -- never from the system clock directly or ZoneId.systemDefault(): it is how a run is pinned to be compared with the original.",
@@ -7041,111 +7037,111 @@
     },
     "deliverable": {
       "bytes": 630,
-      "tokens": 144
+      "tokens": 158
     },
     "facts.calls": {
       "bytes": 759,
-      "tokens": 244
+      "tokens": 190
     },
     "facts.cics_file_lineage": {
       "bytes": 6818,
-      "tokens": 1958
+      "tokens": 1705
     },
     "facts.cics_resources": {
       "bytes": 4303,
-      "tokens": 1340
+      "tokens": 1076
     },
     "facts.commarea_contracts": {
       "bytes": 1570,
-      "tokens": 482
+      "tokens": 393
     },
     "facts.dynamic_call_targets": {
       "bytes": 470,
-      "tokens": 156
+      "tokens": 118
     },
     "facts.entry_points": {
       "bytes": 203,
-      "tokens": 68
+      "tokens": 51
     },
     "facts.entry_transactions": {
       "bytes": 327,
-      "tokens": 116
+      "tokens": 82
     },
     "facts.error_handlers": {
       "bytes": 586,
-      "tokens": 190
+      "tokens": 147
     },
     "facts.interface": {
-      "bytes": 77501,
-      "tokens": 20591
+      "bytes": 77509,
+      "tokens": 19378
     },
     "facts.navigation": {
       "bytes": 934,
-      "tokens": 328
+      "tokens": 234
     },
     "facts.screen_bindings": {
-      "bytes": 774,
-      "tokens": 271
+      "bytes": 782,
+      "tokens": 196
     },
     "facts.unchecked_responses": {
       "bytes": 576,
-      "tokens": 210
+      "tokens": 144
     },
     "facts.units_of_work": {
       "bytes": 471,
-      "tokens": 166
+      "tokens": 118
     },
     "facts.unresolved_calls": {
       "bytes": 275,
-      "tokens": 96
+      "tokens": 69
     },
     "facts.uow_handlers": {
       "bytes": 3737,
-      "tokens": 1125
+      "tokens": 935
     },
     "generated": {
       "bytes": 14317,
-      "tokens": 4421
+      "tokens": 3580
     },
     "paragraphs": {
       "bytes": 7364,
-      "tokens": 3004
+      "tokens": 1841
     },
     "program": {
       "bytes": 136,
-      "tokens": 57
+      "tokens": 34
     },
     "relations": {
       "bytes": 70257,
-      "tokens": 24237
+      "tokens": 17565
     },
     "rounding": {
       "bytes": 2,
       "tokens": 1
     },
     "rules": {
-      "bytes": 14825,
-      "tokens": 3822
+      "bytes": 14936,
+      "tokens": 3734
     },
     "source": {
       "bytes": 1783,
-      "tokens": 663
+      "tokens": 446
     },
     "status": {
       "bytes": 6,
-      "tokens": 3
+      "tokens": 2
     },
     "target": {
       "bytes": 3113,
-      "tokens": 866
+      "tokens": 779
     },
     "ticket": {
       "bytes": 15,
-      "tokens": 7
+      "tokens": 4
     },
     "trimmed": {
       "bytes": 217,
-      "tokens": 64
+      "tokens": 55
     },
     "version": {
       "bytes": 1,
@@ -7153,7 +7149,7 @@
     },
     "worklist": {
       "bytes": 1067,
-      "tokens": 330
+      "tokens": 267
     }
   },
   "source": {
@@ -7354,12 +7350,12 @@
   "ticket": "PORT-COACTUPC",
   "trimmed": [
     {
-      "bytes_after": 774,
-      "bytes_before": 104434,
+      "bytes_after": 782,
+      "bytes_before": 104442,
       "reason": "trimmed screen_bindings fields to references",
       "section": "facts.screen_bindings",
-      "tokens_after": 271,
-      "tokens_before": 28849
+      "tokens_after": 196,
+      "tokens_before": 26111
     }
   ],
   "version": 1,
@@ -7367,28 +7363,28 @@
     {
       "category": "transaction-split",
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0117",
+      "id": "WL-0115",
       "line": 191,
       "text": "split the transaction here"
     },
     {
       "category": "business-logic",
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0157",
+      "id": "WL-0155",
       "line": 111,
       "text": "port the PROCEDURE DIVISION: read task.hasCommarea() / task.commarea(..) / task.aid() / task.receive(map, ..), and record what the program does through the task -- sendMap, sendText, returnTransid, link, xctl, abend -- in the order it does it"
     },
     {
       "category": "business-logic",
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0158",
+      "id": "WL-0156",
       "line": 117,
       "text": "port the PROCEDURE DIVISION into this task"
     },
     {
       "category": "business-logic",
       "file": "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java",
-      "id": "WL-0159",
+      "id": "WL-0157",
       "line": 208,
       "text": "port paragraph ABEND-ROUTINE's logic"
     }

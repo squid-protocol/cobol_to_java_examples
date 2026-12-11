@@ -100,7 +100,7 @@ public class SrcGmlR0019d70Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/GML/R0019D70.pli:391 (paragraph R0019D).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL391() {
@@ -110,7 +110,7 @@ public class SrcGmlR0019d70Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0019D70.pli:274 (paragraph R0019D) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL274(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 274", e);

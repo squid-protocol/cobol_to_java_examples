@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.R001te01Service;
  * CICS program R001TE01 (src/GML/R001TE01.pli), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: COMMAREA (src/GML/R001TE01.pli, 6 bytes) -> R001te01Commarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/r001te01")

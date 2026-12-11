@@ -52,7 +52,7 @@ public class SrcR0010101Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010101.pli:79 (paragraph R00101) routes ERROR to FORTSETT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL79(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FORTSETT at line 79", e);

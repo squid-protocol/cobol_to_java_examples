@@ -8,17 +8,23 @@
 package com.gitgalaxy.modernized.batch;
 
 import java.io.IOException;
+import java.io.OutputStream;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
+import java.nio.file.StandardOpenOption;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.IntSupplier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.batch.core.BatchStatus;
 import org.springframework.batch.core.ExitStatus;
+import org.springframework.batch.core.JobExecution;
+import org.springframework.batch.core.JobExecutionListener;
 import org.springframework.batch.core.step.tasklet.Tasklet;
 import org.springframework.batch.item.ExecutionContext;
 import org.springframework.batch.repeat.RepeatStatus;
@@ -36,6 +42,9 @@ public class JclSteps {
     private static final Logger LOG = LoggerFactory.getLogger(JclSteps.class);
     private final DatasetResolver datasets;
     private final boolean skipUnimplemented;
+    private final Map<String, String[][]> ifChains = new ConcurrentHashMap<>();
+    private final ThreadLocal<List<Dd>> allocating = new ThreadLocal<>();
+
 
     public JclSteps(DatasetResolver datasets,
             @Value("${gitgalaxy.batch.skip-unimplemented:false}") boolean skipUnimplemented) {
@@ -43,9 +52,25 @@ public class JclSteps {
         this.skipUnimplemented = skipUnimplemented;
     }
 
+    /** The IF constructs a step sits in, outermost first: {line of the IF, its condition, "true" in its ELSE clause}. */
+    public void ifChain(String job, String jcl, String[][] chain) {
+        ifChains.put(job + "/" + jcl, chain);
+    }
+
     /** A step running a program of the estate: its service's runBatch, whose result is RETURN-CODE. */
     public Tasklet program(String name, String jcl, String jobCond, String cond, String ifCond, IntSupplier run) {
-        return guarded(jcl, jobCond, cond, ifCond, run);
+        return guarded(jcl, jobCond, cond, ifCond, () -> {
+            try {
+                return run.getAsInt();
+            } finally {
+                datasets.unbind();
+            }
+        });
+    }
+
+    /** The running step's DDs for the program it runs (and those it CALLs): concatenations as one entry each. */
+    public List<Dd> bind(List<Dd> dds) {
+        return datasets.bind(dds);
     }
 
     /** IEFBR14: does nothing; its DDs' DISP creates (NEW, or MOD when missing) or deletes (normal-end DELETE)
@@ -53,10 +78,10 @@ public class JclSteps {
     public Tasklet iefbr14(String name, String jcl, String jobCond, String cond, String ifCond, List<Dd> dds) {
         return guarded(jcl, jobCond, cond, ifCond, () -> {
             for (Dd dd : dds) {
-                Path p = datasets.path(dd);
-                if (p == null) {
+                if (dd.dsn() == null) {  // DUMMY / SYSOUT: nothing is created or deleted
                     continue;
                 }
+                Path p = datasets.path(dd);
                 try {
                     if ("DELETE".equals(dd.normalEnd())) {
                         Files.deleteIfExists(p);
@@ -77,23 +102,87 @@ public class JclSteps {
         return copy(name, jcl, jobCond, cond, ifCond, dds, "SYSUT1", "SYSUT2");
     }
 
-    /** IDCAMS REPRO INFILE(inDd) OUTFILE(outDd): copies the input data set's records to the output. */
+    /** IDCAMS REPRO INFILE(inDd) OUTFILE(outDd): copies the input data set's records to the output. A concatenated
+     *  input is read whole, its datasets in the order coded (#4891). A DUMMY input is at end of data at once, so
+     *  the output is left empty. A DISP=MOD output keeps its records and gets the input's after them, and is
+     *  created when missing (#10086). Refused with MOD: a member that already exists (IBM ends the job), and an
+     *  output that is also an input. */
     public Tasklet copy(String name, String jcl, String jobCond, String cond, String ifCond, List<Dd> dds,
             String inDd, String outDd) {
         return guarded(jcl, jobCond, cond, ifCond, () -> {
-            Path in = dds.stream().filter(d -> d.name().equals(inDd)).map(datasets::path).findFirst().orElse(null);
-            Path out = dds.stream().filter(d -> d.name().equals(outDd)).map(datasets::path).findFirst().orElse(null);
-            if (in == null || out == null) {
+            List<Path> in = dds.stream()
+                    .filter(d -> d.name().equals(inDd)  // UNBINDABLE stays in: path() refuses it by name
+                            && (d.dsn() != null || "DUMMY".equals(d.kind()) || "UNBINDABLE".equals(d.kind())
+                                    || "INSTREAM".equals(d.kind())))
+                    .map(d -> "INSTREAM".equals(d.kind()) ? cardImages(datasets.path(d)) : datasets.path(d))
+                    .toList();
+            Dd target = dds.stream()
+                    .filter(d -> d.name().equals(outDd) && (d.dsn() != null || "SYSOUT".equals(d.kind())))
+                    .findFirst()
+                    .orElse(null);
+            Path out = target == null ? null : datasets.path(target);
+            if (in.isEmpty() || out == null) {
                 LOG.warn("{}: {} / {} is not a dataset (in-stream, SYSOUT or DUMMY): nothing copied", jcl, inDd, outDd);
                 return 0;
             }
+            boolean mod = "MOD".equals(target.status());
             try {
+                if (mod && target.dsn().contains("(") && Files.exists(out)) {
+                    throw new UnsupportedOperationException(outDd + " (DSN=" + target.dsn() + ") is DISP=MOD on a "
+                            + "member that already exists: IBM ends the job (#10086)");
+                }
+                if (mod && Files.exists(out)) {
+                    for (Path p : in) {
+                        if (Files.isSameFile(p, out)) {
+                            throw new UnsupportedOperationException(outDd + " (DSN=" + target.dsn() + ") is DISP=MOD "
+                                    + "and also an input: appending a data set to itself is not modelled (#10086)");
+                        }
+                    }
+                }
                 Files.createDirectories(out.getParent() == null ? Path.of(".") : out.getParent());
-                Files.copy(in, out, StandardCopyOption.REPLACE_EXISTING);
+                if (in.size() == 1 && !mod) {
+                    Files.copy(in.get(0), out, StandardCopyOption.REPLACE_EXISTING);
+                } else {  // into a new file first: the output may be one of the inputs, or an input may be missing
+                    Path joined = Files.createTempFile(out.toAbsolutePath().getParent(), "concat", null);
+                    try (OutputStream o = Files.newOutputStream(joined)) {
+                        for (Path p : in) {
+                            Files.copy(p, o);
+                        }
+                    }
+                    if (mod) {
+                        try (OutputStream o = Files.newOutputStream(out, StandardOpenOption.CREATE,
+                                StandardOpenOption.APPEND)) {
+                            Files.copy(joined, o);
+                        }
+                        Files.delete(joined);
+                    } else {
+                        Files.move(joined, out, StandardCopyOption.REPLACE_EXISTING);
+                    }
+                }
             } catch (IOException e) {
                 throw new UncheckedIOException(e);
             }
             return 0;
+        });
+    }
+
+    /** #10492: in-stream cards (each padded to 80 by the generator) as the fixed records a copy of them writes. */
+    private static Path cardImages(Path lines) {
+        try {
+            String text = Files.readString(lines);
+            return Files.writeString(lines.resolveSibling(lines.getFileName() + ".F"), text.replace("\n", ""));
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+
+    /** A step IBM ends before it does its work (a DFSORT ICE043A, #8886): its RC is the one IBM ends it with, the
+     *  reason is logged, so COND / IF on it behave as in the chain. */
+    public Tasklet ended(String name, String jcl, String jobCond, String cond, String ifCond, int rc, String why) {
+        return guarded(jcl, jobCond, cond, ifCond, () -> {
+            LOG.warn("{} ended RC={}: {}", jcl, rc, why);
+            return rc;
         });
     }
 
@@ -115,16 +204,68 @@ public class JclSteps {
         return (contribution, chunk) -> {
             ExecutionContext ctx = chunk.getStepContext().getStepExecution().getJobExecution().getExecutionContext();
             Map<String, Integer> rcs = new LinkedHashMap<>((Map<String, Integer>) ctx.get("jcl.rc", Map.class, Map.of()));
-            if (JclConditions.bypass(jobCond, rcs) || JclConditions.bypass(cond, rcs)
-                    || !JclConditions.holds(ifCond, rcs)) {
+            Map<String, String> abends = new LinkedHashMap<>(
+                    (Map<String, String>) ctx.get("jcl.abend", Map.class, Map.of()));
+            Map<String, Boolean> frozen = new LinkedHashMap<>(
+                    (Map<String, Boolean>) ctx.get("jcl.if", Map.class, Map.of()));
+            String[][] chain = ifChains.get(chunk.getStepContext().getJobName() + "/" + jcl);
+            boolean bypassed = JclConditions.bypassed(jobCond, cond, ifCond, chain, rcs, abends, frozen);
+            ctx.put("jcl.if", frozen);  // an IF construct's result stays fixed for the rest of the job (IBM Example 9)
+            if (bypassed) {  // COND / IF; after an abend IBM bypasses unless EVEN / ONLY / IF ABEND says so
                 contribution.setExitStatus(new ExitStatus("BYPASSED"));
                 return RepeatStatus.FINISHED;
             }
-            int rc = run.getAsInt();
+            datasets.enter(chunk.getStepContext().getStepExecution().getJobExecutionId());
+            if (allocating.get() != null) {
+                datasets.allocate(allocating.get());
+            }
+            int rc;
+            try {
+                rc = run.getAsInt();
+            } catch (CobolAbend abend) {  // ABEND Unnnn: no return code; the job goes on as IBM's flush rules say
+                abends.put(jcl, abend.code());
+                ctx.put("jcl.abend", abends);
+                LOG.warn("{} ended ABEND {}: {}", jcl, abend.code(), abend.getMessage());
+                contribution.setExitStatus(new ExitStatus("ABEND " + abend.code()));
+                return RepeatStatus.FINISHED;
+            }
             rcs.put(jcl, rc);
             ctx.put("jcl.rc", rcs);
             contribution.setExitStatus(new ExitStatus("RC=" + rc));
             return RepeatStatus.FINISHED;
+        };
+    }
+
+    /** `step` with the lifetime of its temporaries and generations (#4891): allocated before it runs (refused outside
+     *  it), their dispositions applied after it. A bypassed step allocates none of its DDs. */
+    public Tasklet dropping(Tasklet step, List<Dd> dds) {
+        return (contribution, chunk) -> {
+            allocating.set(dds);
+            RepeatStatus status;
+            try {
+                status = step.execute(contribution, chunk);
+            } finally {
+                allocating.remove();
+            }
+            if (!"BYPASSED".equals(contribution.getExitStatus().getExitCode())) {
+                datasets.endStep(dds, contribution.getExitStatus().getExitCode().startsWith("ABEND"));
+            }
+            return status;
+        };
+    }
+
+    /** A job that had a step abend ends FAILED (ABEND Unnnn), though its later steps ran as IBM's flush rules say. */
+    public JobExecutionListener abends() {
+        return new JobExecutionListener() {
+            @Override
+            public void afterJob(JobExecution job) {
+                datasets.endJob(job.getId());
+                Map<?, ?> abended = job.getExecutionContext().get("jcl.abend", Map.class, Map.of());
+                if (!abended.isEmpty()) {
+                    job.setStatus(BatchStatus.FAILED);
+                    job.setExitStatus(new ExitStatus("ABEND " + abended.values().iterator().next()));
+                }
+            }
         };
     }
 }

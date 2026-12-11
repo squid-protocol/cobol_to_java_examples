@@ -41,8 +41,8 @@ import com.gitgalaxy.modernized.service.SrcR0019921Service;
  * TODO: callers also pass FEIL_STRUC (src/R001NO10.pli, 85 bytes) at src/R001NO10.pli:1781.
  * TODO: callers also pass FEIL_STRUC (src/R001TK44.pli, 85 bytes) at src/R001TK44.pli:38.
  * TODO: callers also pass FEIL_STRUC (src/R001TK46.pli, 85 bytes) at src/R001TK46.pli:38.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/src-r0019921")

@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * PL/I structure FNR_REG (src/GML/R0011003.pli), 16 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA SrcGmlR0019906 receives, as passed by LINK at src/GML/R0011003.pli:187, LINK at src/GML/R0011003.pli:327, LINK at src/GML/R0011003.pli:514, LINK at src/GML/R0011003.pli:838, LINK at src/GML/R0011003.pli:1059.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

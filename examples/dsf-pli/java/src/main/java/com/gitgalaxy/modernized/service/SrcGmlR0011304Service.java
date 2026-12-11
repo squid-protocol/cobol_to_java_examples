@@ -69,7 +69,7 @@ public class SrcGmlR0011304Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0011304.pli:180 (paragraph R00113): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL180() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0011304", "src/GML/R0011304.pli:180");
@@ -77,7 +77,7 @@ public class SrcGmlR0011304Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0011304.pli:94 (paragraph R00113) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL94(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 94", e);
@@ -86,7 +86,7 @@ public class SrcGmlR0011304Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0011304.pli:165 (paragraph R00113) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL165(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 165", e);
@@ -95,7 +95,7 @@ public class SrcGmlR0011304Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R0011304.pli:190 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL190() {

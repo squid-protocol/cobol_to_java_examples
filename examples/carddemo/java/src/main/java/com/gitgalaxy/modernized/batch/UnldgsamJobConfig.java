@@ -19,17 +19,18 @@ import org.springframework.transaction.PlatformTransactionManager;
 
 /** JCL job UNLDGSAM (app/app-authorization-ims-db2-mq/jcl/UNLDGSAM.JCL) as a Spring Batch job (#3622): its steps in JCL order,
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class UnldgsamJobConfig {
 
-    static final List<Dd> DDS_STEP01 = List.of(new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL.V151", "SHR", null, null), new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("DFSRESLB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.PSBLIB", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.DBDLIB", "SHR", null, null), new Dd("PASFILOP", "AWS.M2.CARDDEMO.PAUTDB.ROOT.GSAM", "OLD", "KEEP", null), new Dd("PADFILOP", "AWS.M2.CARDDEMO.PAUTDB.CHILD.GSAM", "OLD", "KEEP", null), new Dd("DDPAUTP0", "OEM.IMS.IMSP.PAUTHDB", "SHR", null, null), new Dd("DDPAUTX0", "OEM.IMS.IMSP.PAUTHDBX", "SHR", null, null), new Dd("DFSVSAMP", "OEMPP.IMS.V15R01MB.PROCLIB(DFSVSMDB)", "SHR", null, null));
+    static final List<Dd> DDS_STEP01 = List.of(new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("STEPLIB", "OEMA.IMS.IMSP.SDFSRESL.V151", "SHR", null, null), new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("DFSRESLB", "OEMA.IMS.IMSP.SDFSRESL", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.PSBLIB", "SHR", null, null), new Dd("IMS", "OEM.IMS.IMSP.DBDLIB", "SHR", null, null), new Dd("PASFILOP", "AWS.M2.CARDDEMO.PAUTDB.ROOT.GSAM", "OLD", "KEEP", null).onAbend("KEEP"), new Dd("PADFILOP", "AWS.M2.CARDDEMO.PAUTDB.CHILD.GSAM", "OLD", "KEEP", null).onAbend("KEEP"), new Dd("DDPAUTP0", "OEM.IMS.IMSP.PAUTHDB", "SHR", null, null), new Dd("DDPAUTX0", "OEM.IMS.IMSP.PAUTHDBX", "SHR", null, null), new Dd("DFSVSAMP", "OEMPP.IMS.V15R01MB.PROCLIB(DFSVSMDB)", "SHR", null, null), Dd.dummy("IMSLOGR"), Dd.dummy("IEFRDER"), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSUDUMP", "*", null), Dd.spool("IMSERR", "*", null));
 
     @Bean
     public Job unldgsamJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, DbunldgsService dbunldgsService) {
         return new JobBuilder("UNLDGSAM", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("STEP01", jobRepository)
-                        .tasklet(steps.utility("STEP01", "STEP01", null, null, null, "DBUNLDGS", "STEP01 runs DBUNLDGS through DFSRRC00, which uses the DFSRRC00 PARM position 14 ('N'), an IMS region option the oracle has no model of, which the DFSRRC00 model refuses -- not run: a utility step to port"), tx).build())
+                        .tasklet(steps.program("STEP01", "STEP01", null, null, null, () -> dbunldgsService.runBatch(steps.bind(DDS_STEP01), null)), tx).build())
                 .build();
     }
 }

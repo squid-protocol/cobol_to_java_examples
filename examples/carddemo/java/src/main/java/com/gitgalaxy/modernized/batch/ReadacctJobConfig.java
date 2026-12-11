@@ -19,16 +19,17 @@ import org.springframework.transaction.PlatformTransactionManager;
 
 /** JCL job READACCT (app/jcl/READACCT.jcl) as a Spring Batch job (#3622): its steps in JCL order,
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class ReadacctJobConfig {
 
-    static final List<Dd> DDS_PREDEL = List.of(new Dd("DD01", "AWS.M2.CARDDEMO.ACCTDATA.PSCOMP", "MOD", "DELETE", null), new Dd("DD02", "AWS.M2.CARDDEMO.ACCTDATA.ARRYPS", "MOD", "DELETE", null), new Dd("DD03", "AWS.M2.CARDDEMO.ACCTDATA.VBPS", "MOD", "DELETE", null));
-    static final List<Dd> DDS_STEP05 = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("ACCTFILE", "AWS.M2.CARDDEMO.ACCTDATA.VSAM.KSDS", "SHR", null, null), new Dd("OUTFILE", "AWS.M2.CARDDEMO.ACCTDATA.PSCOMP", "NEW", "CATLG", null), new Dd("ARRYFILE", "AWS.M2.CARDDEMO.ACCTDATA.ARRYPS", "NEW", "CATLG", null), new Dd("VBRCFILE", "AWS.M2.CARDDEMO.ACCTDATA.VBPS", "NEW", "CATLG", null));
+    static final List<Dd> DDS_PREDEL = List.of(new Dd("DD01", "AWS.M2.CARDDEMO.ACCTDATA.PSCOMP", "MOD", "DELETE", null).onAbend("DELETE"), new Dd("DD02", "AWS.M2.CARDDEMO.ACCTDATA.ARRYPS", "MOD", "DELETE", null).onAbend("DELETE"), new Dd("DD03", "AWS.M2.CARDDEMO.ACCTDATA.VBPS", "MOD", "DELETE", null).onAbend("DELETE"));
+    static final List<Dd> DDS_STEP05 = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("ACCTFILE", "AWS.M2.CARDDEMO.ACCTDATA.VSAM.KSDS", "SHR", null, null), new Dd("OUTFILE", "AWS.M2.CARDDEMO.ACCTDATA.PSCOMP", "NEW", "CATLG", null).onAbend("DELETE"), new Dd("ARRYFILE", "AWS.M2.CARDDEMO.ACCTDATA.ARRYPS", "NEW", "CATLG", null).onAbend("DELETE"), new Dd("VBRCFILE", "AWS.M2.CARDDEMO.ACCTDATA.VBPS", "NEW", "CATLG", null).onAbend("DELETE"), Dd.spool("SYSOUT", "*", null), Dd.spool("SYSPRINT", "*", null));
 
     @Bean
     public Job readacctJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, Cbact01cService cbact01cService) {
         return new JobBuilder("READACCT", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("PREDEL", jobRepository)
                         .tasklet(steps.iefbr14("PREDEL", "PREDEL", null, null, null, DDS_PREDEL), tx).build())
                 .next(new StepBuilder("STEP05", jobRepository)

@@ -18,8 +18,8 @@ import com.gitgalaxy.modernized.service.CocrdupcService;
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: DFHCOMMAREA (app/cbl/COCRDUPC.cbl, 489 bytes) -> CocrdupcCommarea.
  * TODO: callers also pass WS-COMMAREA (app/cbl/COCRDUPC.cbl, 2000 bytes) at app/cbl/COCRDUPC.cbl:554.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/cocrdupc")

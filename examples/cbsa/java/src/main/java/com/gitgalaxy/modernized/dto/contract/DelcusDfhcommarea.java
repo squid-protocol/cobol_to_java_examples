@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record DELCUS-COMMAREA (src/base/cobol_src/BNK1DCS.cbl), 261 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Delcus receives, as passed by LINK at src/base/cobol_src/BNK1DCS.cbl:969.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

@@ -3,7 +3,187 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "JOB WAZIASMA",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/ASMALLOC.jcl"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/WaziasmaJobConfig.java",
+      "kind": "batch-job",
+      "symbol": "WaziasmaJobConfig",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "ALLOCAT EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/ASMALLOC.jcl:44"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/WaziasmaJobConfig.java",
+      "kind": "batch-step",
+      "symbol": "WaziasmaJobConfig#ALLOCAT",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "DELETE EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/ASMALLOC.jcl:21"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/WaziasmaJobConfig.java",
+      "kind": "batch-step",
+      "symbol": "WaziasmaJobConfig#DELETE",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "JOB ZDEALLC",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/REXALLOC.jcl"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdeallc2JobConfig.java",
+      "kind": "batch-job",
+      "symbol": "Zdeallc2JobConfig",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "ALLOCAT EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/REXALLOC.jcl:41"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdeallc2JobConfig.java",
+      "kind": "batch-step",
+      "symbol": "Zdeallc2JobConfig#ALLOCAT",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "DELETE EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/REXALLOC.jcl:21"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdeallc2JobConfig.java",
+      "kind": "batch-step",
+      "symbol": "Zdeallc2JobConfig#DELETE",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "JOB ZDEALLC",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/ALLOCATE.jcl"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ZdeallcJobConfig.java",
+      "kind": "batch-job",
+      "symbol": "ZdeallcJobConfig",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "ALLOCAT EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/ALLOCATE.jcl:50"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ZdeallcJobConfig.java",
+      "kind": "batch-step",
+      "symbol": "ZdeallcJobConfig#ALLOCAT",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "DELETE EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/ALLOCATE.jcl:21"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ZdeallcJobConfig.java",
+      "kind": "batch-step",
+      "symbol": "ZdeallcJobConfig#DELETE",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "JOB ZDEPLIA",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/PLIALLOC.jcl"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ZdepliaJobConfig.java",
+      "kind": "batch-job",
+      "symbol": "ZdepliaJobConfig",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "ALLOCAT EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/PLIALLOC.jcl:50"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ZdepliaJobConfig.java",
+      "kind": "batch-step",
+      "symbol": "ZdepliaJobConfig#ALLOCAT",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "DELETE EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/PLIALLOC.jcl:21"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/ZdepliaJobConfig.java",
+      "kind": "batch-step",
+      "symbol": "ZdepliaJobConfig#DELETE",
+      "todos": []
+    },
+    {
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "JOB ZDEPSM1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -18,7 +198,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CMPPSAM1 EXEC IBMZPLI",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -29,13 +209,13 @@
       "kind": "batch-step",
       "symbol": "Zdepsm1JobConfig#CMPPSAM1",
       "todos": [
-        "TODO: CMPPSAM1 runs the utility IBMZPLI (its control statements are in SYSIN) -- a utility step to port"
+        "TODO: CMPPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
       ]
     },
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CMPPSAM2 EXEC IBMZPLI",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -46,13 +226,13 @@
       "kind": "batch-step",
       "symbol": "Zdepsm1JobConfig#CMPPSAM2",
       "todos": [
-        "TODO: CMPPSAM2 runs the utility IBMZPLI (its control statements are in SYSIN) -- a utility step to port"
+        "TODO: CMPPSAM2 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
       ]
     },
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "DELETE EXEC IEFBR14",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -62,12 +242,14 @@
       "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
       "kind": "batch-step",
       "symbol": "Zdepsm1JobConfig#DELETE",
-      "todos": []
+      "todos": [
+        "TODO: DELETE is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
+      ]
     },
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "LNKPSAM1 EXEC IEWL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -78,13 +260,13 @@
       "kind": "batch-step",
       "symbol": "Zdepsm1JobConfig#LNKPSAM1",
       "todos": [
-        "TODO: LNKPSAM1 runs the utility IEWL (its control statements are in SYSIN) -- a utility step to port"
+        "TODO: LNKPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
       ]
     },
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "RUNPSAM1 EXEC PSAM1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -94,12 +276,14 @@
       "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
       "kind": "batch-step",
       "symbol": "Zdepsm1JobConfig#RUNPSAM1",
-      "todos": []
+      "todos": [
+        "TODO: RUNPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
+      ]
     },
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "JOB ZDERUN",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -114,7 +298,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CMPLSAM1 EXEC IGYCRCTL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -131,7 +315,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CMPLSAM2 EXEC IGYCRCTL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -148,7 +332,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "DELETE EXEC IEFBR14",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -163,7 +347,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "LINKSAM1 EXEC IEWL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -180,7 +364,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "LINKSAM2 EXEC IEWL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -197,7 +381,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "SAM1 EXEC SAM1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -212,7 +396,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "record fields",
           "section": "interface",
           "source": "USING parameter 1 of CobolSam2."
@@ -226,7 +410,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ACCT-BALANCE @23+9",
           "ledger_field": "record fields",
           "section": "interface",
@@ -241,7 +425,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ADDR @37+20",
           "ledger_field": "record fields",
           "section": "interface",
@@ -256,7 +440,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-CITY @57+14",
           "ledger_field": "record fields",
           "section": "interface",
@@ -271,7 +455,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-COUNTRY @73+11",
           "ledger_field": "record fields",
           "section": "interface",
@@ -286,7 +470,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-DATA-1 @342+5",
           "ledger_field": "record fields",
           "section": "interface",
@@ -301,7 +485,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-DATA-2 @347+40",
           "ledger_field": "record fields",
           "section": "interface",
@@ -316,7 +500,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ID @0+5",
           "ledger_field": "record fields",
           "section": "interface",
@@ -331,7 +515,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-MONTH @84+108",
           "ledger_field": "record fields",
           "section": "interface",
@@ -346,7 +530,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-NAME @6+17",
           "ledger_field": "record fields",
           "section": "interface",
@@ -361,7 +545,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-NOTES @222+120",
           "ledger_field": "record fields",
           "section": "interface",
@@ -376,7 +560,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-OCCUPATION @192+30",
           "ledger_field": "record fields",
           "section": "interface",
@@ -391,7 +575,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ORDERS-YTD @32+5",
           "ledger_field": "record fields",
           "section": "interface",
@@ -406,7 +590,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-REC-TYPE @5+1",
           "ledger_field": "record fields",
           "section": "interface",
@@ -421,7 +605,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-STATE @71+2",
           "ledger_field": "record fields",
           "section": "interface",
@@ -436,7 +620,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "record fields",
           "section": "interface",
           "source": "USING parameter 1 of MultirootSamSam2."
@@ -450,7 +634,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ACCT-BALANCE @23+9",
           "ledger_field": "record fields",
           "section": "interface",
@@ -465,7 +649,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ADDR @37+20",
           "ledger_field": "record fields",
           "section": "interface",
@@ -480,7 +664,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-CITY @57+14",
           "ledger_field": "record fields",
           "section": "interface",
@@ -495,7 +679,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-COUNTRY @73+11",
           "ledger_field": "record fields",
           "section": "interface",
@@ -510,7 +694,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-DATA-1 @342+5",
           "ledger_field": "record fields",
           "section": "interface",
@@ -525,7 +709,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-DATA-2 @347+40",
           "ledger_field": "record fields",
           "section": "interface",
@@ -540,7 +724,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ID @0+5",
           "ledger_field": "record fields",
           "section": "interface",
@@ -555,7 +739,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-MONTH @84+108",
           "ledger_field": "record fields",
           "section": "interface",
@@ -570,7 +754,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-NAME @6+17",
           "ledger_field": "record fields",
           "section": "interface",
@@ -585,7 +769,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-NOTES @222+120",
           "ledger_field": "record fields",
           "section": "interface",
@@ -600,7 +784,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-OCCUPATION @192+30",
           "ledger_field": "record fields",
           "section": "interface",
@@ -615,7 +799,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-ORDERS-YTD @32+5",
           "ledger_field": "record fields",
           "section": "interface",
@@ -630,7 +814,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-REC-TYPE @5+1",
           "ledger_field": "record fields",
           "section": "interface",
@@ -645,7 +829,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CUST-STATE @71+2",
           "ledger_field": "record fields",
           "section": "interface",
@@ -660,7 +844,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "record fields",
           "section": "interface",
           "source": "USING parameter 5 of MultirootSamSam2."
@@ -674,7 +858,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CRUNCH-AVG @17+16",
           "ledger_field": "record fields",
           "section": "interface",
@@ -689,7 +873,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "CRUNCH-TOTAL @0+16",
           "ledger_field": "record fields",
           "section": "interface",
@@ -704,7 +888,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "record fields",
           "section": "interface",
           "source": "USING parameter 2 of CobolSam2."
@@ -718,7 +902,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-ACTION @21+8",
           "ledger_field": "record fields",
           "section": "interface",
@@ -733,7 +917,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-CODE @0+6",
           "ledger_field": "record fields",
           "section": "interface",
@@ -748,7 +932,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-FIELD-NAME @30+10",
           "ledger_field": "record fields",
           "section": "interface",
@@ -763,7 +947,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-FIELD-SS @41+2",
           "ledger_field": "record fields",
           "section": "interface",
@@ -778,7 +962,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-KEY @7+6",
           "ledger_field": "record fields",
           "section": "interface",
@@ -793,7 +977,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-UPDATE-DATA @44+36",
           "ledger_field": "record fields",
           "section": "interface",
@@ -808,7 +992,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "record fields",
           "section": "interface",
           "source": "USING parameter 2 of MultirootSamSam2."
@@ -822,7 +1006,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-ACTION @21+8",
           "ledger_field": "record fields",
           "section": "interface",
@@ -837,7 +1021,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-CODE @0+6",
           "ledger_field": "record fields",
           "section": "interface",
@@ -852,7 +1036,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-FIELD-NAME @30+10",
           "ledger_field": "record fields",
           "section": "interface",
@@ -867,7 +1051,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-FIELD-SS @41+2",
           "ledger_field": "record fields",
           "section": "interface",
@@ -882,7 +1066,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-KEY @7+6",
           "ledger_field": "record fields",
           "section": "interface",
@@ -897,7 +1081,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "item": "TRAN-UPDATE-DATA @44+36",
           "ledger_field": "record fields",
           "section": "interface",
@@ -912,7 +1096,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "dynamic call targets",
           "section": "dynamic_call_targets",
           "source": "COBOL/SAM1.cbl:304"
@@ -926,7 +1110,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "ZDERUN SAM1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -943,7 +1127,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "dynamic call targets",
           "section": "dynamic_call_targets",
           "source": "multiroot/sam/SAM1.cbl:338"
@@ -966,7 +1150,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "ZDEPSM1 RUNPSAM1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -983,7 +1167,7 @@
     {
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "ledger_field": "dynamic call targets",
           "section": "dynamic_call_targets",
           "source": "COBOL/SAM1LIB.cbl:287"
@@ -1009,17 +1193,17 @@
     "skeleton_version": 1
   },
   "summary": {
-    "artifacts": 67,
+    "artifacts": 79,
     "by_kind": {
       "batch-entry": 4,
-      "batch-job": 2,
-      "batch-step": 11,
+      "batch-job": 6,
+      "batch-step": 19,
       "commarea-dto": 5,
       "dispatch": 3,
       "dto-field": 42
     },
-    "facts": 65,
-    "todos": 11
+    "facts": 77,
+    "todos": 13
   },
   "version": 1
 }

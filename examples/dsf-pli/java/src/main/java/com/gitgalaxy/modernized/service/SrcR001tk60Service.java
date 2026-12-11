@@ -60,7 +60,7 @@ public class SrcR001tk60Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL282(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -69,7 +69,7 @@ public class SrcR001tk60Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL372(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -88,7 +88,7 @@ public class SrcR001tk60Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001TK60.pli:310 (paragraph R001T60): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL310() {
         throw new UnitOfWorkRollbackException("SRC__R001TK60", "src/R001TK60.pli:310");
@@ -96,7 +96,7 @@ public class SrcR001tk60Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK60.pli:106 (paragraph R001T60) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL106(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 106", e);

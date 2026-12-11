@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * PL/I structure FEIL_STRUC (src/R0011306.pli), 85 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA SrcR0019921 receives, as passed by LINK at src/R0011306.pli:521, LINK at src/R0011306.pli:559, LINK at src/R0011306.pli:597, LINK at src/R0011306.pli:633.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

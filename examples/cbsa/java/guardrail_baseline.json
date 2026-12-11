@@ -29,7 +29,7 @@
         "bankdataJob"
       ],
       "program": null,
-      "sha256": "a36eee66c39b23d27eb72d5ffb9c50ac98eec72f2938d7d95a35860eb3a2628f"
+      "sha256": "2cc26c38a2a89b1d79e4cb9b81aa0ba8490c79cc53b7017c2f0a1c711162406b"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/BatchJobController.java": {
       "calls": [],
@@ -116,23 +116,83 @@
         "status"
       ]
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/CrelibsJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "CrelibsJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "crelibsJob"
+      ],
+      "program": null,
+      "sha256": "6ff9a78778b26cd0bbbc3805a7a113cc3f165843d67cb877dff0f4983c9f3267"
+    },
     "src/main/java/com/gitgalaxy/modernized/batch/DatasetResolver.java": {
       "calls": [],
       "classes": [
-        "DatasetResolver"
+        "DatasetResolver",
+        "Group"
       ],
       "endpoints": [],
       "fields": [
-        "root"
+        "conflicting",
+        "createdHere",
+        "empty",
+        "groups",
+        "held",
+        "job",
+        "limit",
+        "made",
+        "modCreated",
+        "newest",
+        "root",
+        "running",
+        "scratch",
+        "spools"
       ],
       "kind": "other",
       "methods": [
         "DatasetResolver",
+        "allocate",
+        "allocateGeneration",
+        "base",
+        "bind",
+        "bound",
+        "concatenation",
+        "createEmpty",
+        "define",
+        "delete",
+        "deleteTemporary",
+        "empty",
+        "endGeneration",
+        "endJob",
+        "endStep",
+        "enter",
+        "generation",
+        "instream",
         "latest",
-        "path"
+        "numbers",
+        "ownTemporary",
+        "parts",
+        "path",
+        "refused",
+        "relative",
+        "relativeDd",
+        "rollIn",
+        "rollOff",
+        "setAside",
+        "spool",
+        "temporaries",
+        "temporary",
+        "unbind"
       ],
       "program": null,
-      "sha256": "15dfdaff88f66b568f9fea20f0d2ccf234990c1a52406cf03b12e04234a71f31"
+      "sha256": "e4ee158b66eb89c3d689ebc4ca6cc3ecb51ef04d0df8f7bc260510461ebad25e"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/Dd.java": {
       "calls": [],
@@ -141,22 +201,40 @@
       ],
       "endpoints": [],
       "fields": [
+        "abnormalEnd",
         "dsn",
         "generation",
+        "kind",
         "name",
         "normalEnd",
-        "status"
+        "output",
+        "parts",
+        "status",
+        "sysoutClass"
       ],
       "kind": "other",
-      "methods": [],
+      "methods": [
+        "Dd",
+        "concatenated",
+        "dummy",
+        "endAfter",
+        "instream",
+        "onAbend",
+        "spool",
+        "unbindable"
+      ],
       "program": null,
-      "sha256": "44f532a73924a2775945bfcacd34de7c397369cfcb7a5ae30c4f6be20c397a15",
+      "sha256": "a6a16242cd72035cb289416faac678f4f0d6f41a1addd51e054869bc7e1a15e3",
       "string_fields": [
+        "abnormalEnd",
         "dsn",
         "generation",
+        "kind",
         "name",
         "normalEnd",
-        "status"
+        "output",
+        "status",
+        "sysoutClass"
       ]
     },
     "src/main/java/com/gitgalaxy/modernized/batch/JclConditions.java": {
@@ -171,12 +249,17 @@
       "methods": [
         "JclConditions",
         "bypass",
+        "bypassed",
         "compare",
         "holds",
+        "liftsAbendDefault",
+        "refused",
+        "startsAfterAbend",
+        "testsHold",
         "tokens"
       ],
       "program": null,
-      "sha256": "3ec955f781efaa4458ea7d62f64ed7d2bc79afaac99b257eb0350b9755aefccc"
+      "sha256": "9197c8d16a251ec62aab30c26aea0e8b0bab9a19fb0f1b7cb2ed8abbbef0c939"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/JclJobLauncher.java": {
       "calls": [],
@@ -204,20 +287,34 @@
       ],
       "endpoints": [],
       "fields": [
+        "allocating",
+        "catalogs",
         "datasets",
+        "ifChains",
         "skipUnimplemented"
       ],
       "kind": "other",
       "methods": [
         "JclSteps",
+        "abends",
+        "bind",
+        "cardImages",
         "copy",
+        "dropping",
+        "ended",
+        "fixedCards",
         "guarded",
+        "guardedJob",
+        "idcams",
         "iefbr14",
+        "ifChain",
+        "loadSeededClusters",
         "program",
+        "sameRecords",
         "utility"
       ],
       "program": null,
-      "sha256": "242bd46236b0f44ccd3bfea4b474a5be1e0a79c08e99bd79c01334a86a9f6a0e"
+      "sha256": "fa2126595796cb692a2a0cd4abb88110e3d34220d59e547aac3219560a1cd47a"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/MainframeClock.java": {
       "calls": [],
@@ -328,7 +425,7 @@
         "resp"
       ],
       "program": null,
-      "sha256": "8af058c2c13c2fd98db51a795f96c292015ee44d51629c91b11075d3112053d1"
+      "sha256": "268d215488af85f10b24a1040573752b2b90579a2c59f9271dfc2c9b6422d6dd"
     },
     "src/main/java/com/gitgalaxy/modernized/cics/CicsTask.java": {
       "calls": [],
@@ -884,6 +981,7 @@
         "verifyPassword",
         "waitEvent",
         "waitExternal",
+        "waitedMillis",
         "webClose",
         "webConverse",
         "webEndBrowse",
@@ -961,7 +1059,7 @@
         "xctlOfLinkage"
       ],
       "program": null,
-      "sha256": "9d71fe38a555a8a9afabb2ecb4f3e0e8ccd02d91cdfb4ba1eac7824b0d8a2f2f",
+      "sha256": "01e42fa610369adf87de42c21b9910266bbd3705fa05e41c75fcd61c6bba0608",
       "string_fields": [
         "abcode",
         "aid",
@@ -1016,6 +1114,75 @@
         "xctlTarget"
       ]
     },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/job/Idcams.java": {
+      "calls": [],
+      "classes": [
+        "Idcams",
+        "Refused",
+        "Entry",
+        "Cluster",
+        "Aix",
+        "PathEntry",
+        "Gdg",
+        "Sequential",
+        "Vsam",
+        "Dummy",
+        "Sysout",
+        "Result",
+        "Op",
+        "Stmt",
+        "Cmd",
+        "SetMax",
+        "If",
+        "Step"
+      ],
+      "endpoints": [],
+      "fields": [
+        "cmp",
+        "els",
+        "num",
+        "ops",
+        "then",
+        "value",
+        "var",
+        "verb"
+      ],
+      "kind": "other",
+      "methods": [
+        "Idcams",
+        "cmpKey",
+        "commands",
+        "describe",
+        "entry",
+        "head",
+        "hex",
+        "hexRecords",
+        "hexRecordsOut",
+        "main",
+        "num",
+        "ops",
+        "pair",
+        "parse",
+        "parseBody",
+        "parseIf",
+        "parseOne",
+        "pathRecords",
+        "reclen",
+        "recordsOf",
+        "run",
+        "slice",
+        "toks",
+        "up",
+        "upAll"
+      ],
+      "program": null,
+      "sha256": "f23bbad4f705e3ada40a0a6421fb4a4101233472ad6336efaae57824b0cd4b24",
+      "string_fields": [
+        "cmp",
+        "var",
+        "verb"
+      ]
+    },
     "src/main/java/com/gitgalaxy/modernized/controller/AbndprocController.java": {
       "calls": [
         "AbndprocService"
@@ -1034,7 +1201,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/ABNDPROC.cbl",
-      "sha256": "2a4d62d22b501bce3a5272fd6124798da24bf2406ff9e1daca126da8b5aabb52"
+      "sha256": "c7a1752abf1f25f0a9cc9290bafa2c58498637c215001a97c9cddb0890550b3e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/AcctctrlController.java": {
       "calls": [
@@ -1054,7 +1221,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/ACCTCTRL.cbl",
-      "sha256": "74d83baadd61f0426461f91c615c0a37fcae9eeec4827b1dca652b7e2f3808dd"
+      "sha256": "1267f18b38e3b83934051ac5a226b21d66d20cbd32b9b13cb0b4f19f0f45bcbb"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1cacController.java": {
       "calls": [
@@ -1074,7 +1241,7 @@
         "transactionOCAC"
       ],
       "program": "src/base/cobol_src/BNK1CAC.cbl",
-      "sha256": "389e480dd41ec4eeb8f0c305379e5c60037f3d025bd5c501db2b896ff24241b5"
+      "sha256": "1114facb01b40ff9d9d2e5d6c0c809570a7c2587fe0a6be026a3a89bf6aed9aa"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1ccaController.java": {
       "calls": [
@@ -1094,7 +1261,7 @@
         "transactionOCCA"
       ],
       "program": "src/base/cobol_src/BNK1CCA.cbl",
-      "sha256": "82585958453e530b4ea409b5e617006c288f9a76d4d9135934f2187aa173d529"
+      "sha256": "fd19083c7b838a14208dc5d083af23a5aab9c77add1c6e0f03b7ca1ef04bd54b"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1ccsController.java": {
       "calls": [
@@ -1114,7 +1281,7 @@
         "transactionOCCS"
       ],
       "program": "src/base/cobol_src/BNK1CCS.cbl",
-      "sha256": "88675b2354a852132899afebcf65f63a67e393c34b85289216f9294eedfa4e37"
+      "sha256": "a9465ed7593b5e2c46d4bc0718aeaf0d2a918d0e942467df0ddb2b5e31d0a63c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1craController.java": {
       "calls": [
@@ -1134,7 +1301,7 @@
         "transactionOCRA"
       ],
       "program": "src/base/cobol_src/BNK1CRA.cbl",
-      "sha256": "92dfb484a62730fff96b3479dd8a03df676ca5178c430c5e1936df9fd7a68bc0"
+      "sha256": "d8ce1431bf1177f5074bdfe5f3b88182ec96f2f3ee645439bb146f316ab75d43"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1dacController.java": {
       "calls": [
@@ -1154,7 +1321,7 @@
         "transactionODAC"
       ],
       "program": "src/base/cobol_src/BNK1DAC.cbl",
-      "sha256": "75b58bfcd7081892c7738662b81a9f32ee306d7daef50a9a9d52288bcda531b0"
+      "sha256": "10f085eff5ad0712c157a394310c11f1cd58ee02c2f5d78aebae590eef73e6ba"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1dcsController.java": {
       "calls": [
@@ -1174,7 +1341,7 @@
         "transactionODCS"
       ],
       "program": "src/base/cobol_src/BNK1DCS.cbl",
-      "sha256": "4dafe2c79d4d1007144205d914500f173f1cb0cda78778cc4b6cb1f1cf68e248"
+      "sha256": "2e27b96c5a3c2ead8442efb6437c4b168bf628b7af4b9c65c03f60f5102b2e3d"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1tfnController.java": {
       "calls": [
@@ -1194,7 +1361,7 @@
         "transactionOTFN"
       ],
       "program": "src/base/cobol_src/BNK1TFN.cbl",
-      "sha256": "e0f56cfcd8056263feb2aa6cbb93ed85f793bd6960ca05d5140775cbc69c15af"
+      "sha256": "42ace1bd62989915d912e94bfe9e1172d9bb179ee28918b9ddbcdf3088498d03"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Bnk1uacController.java": {
       "calls": [
@@ -1214,7 +1381,7 @@
         "transactionOUAC"
       ],
       "program": "src/base/cobol_src/BNK1UAC.cbl",
-      "sha256": "79b7edb6e4293e39d3ce50d8bdadee36bdfc1e38373d1d82bdf2f98999b1339e"
+      "sha256": "6852920f35bcf7aa35ebc0f8e27bfeda359dbbcdfbf6fa02eecda0c529eb5d91"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/BnkmenuController.java": {
       "calls": [
@@ -1234,7 +1401,7 @@
         "transactionOMEN"
       ],
       "program": "src/base/cobol_src/BNKMENU.cbl",
-      "sha256": "bf3876923c66a3e786ae32973d026b8423081758c755443d6d0423d9561d67b0"
+      "sha256": "f7ebed1bbdf3621fc6e51bfffc06abc64dc18bcdfa0f94f1276e79d2b03894cd"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Crdtagy1Controller.java": {
       "calls": [
@@ -1254,7 +1421,7 @@
         "transactionOCR1"
       ],
       "program": "src/base/cobol_src/CRDTAGY1.cbl",
-      "sha256": "a1d6818e140b0cd0a2543f3f6049859cbdf3866050f807e7aa5376875f9c3326"
+      "sha256": "4585f09718e1ff0470c58a13f64e0cfb30349b29763aad7792f908358a7cdddc"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Crdtagy2Controller.java": {
       "calls": [
@@ -1274,7 +1441,7 @@
         "transactionOCR2"
       ],
       "program": "src/base/cobol_src/CRDTAGY2.cbl",
-      "sha256": "11193b1053c715838dd773fa2af3a3d3ed41c7bfd8bae9e9f81f2a155acf2a5f"
+      "sha256": "67c76ac2f6abd88db86bd08a4ffa16169d06b8aec9482a710cb9b921152aaed7"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Crdtagy3Controller.java": {
       "calls": [
@@ -1294,7 +1461,7 @@
         "transactionOCR3"
       ],
       "program": "src/base/cobol_src/CRDTAGY3.cbl",
-      "sha256": "a773af4fffe713b7fc47f8badf4611ac2e25875582cc12d780537b693c2700da"
+      "sha256": "e9768a2504b8594c55e24f8e6503dff065b68820fb8d4ebc709bc4f7a04e4b0c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Crdtagy4Controller.java": {
       "calls": [
@@ -1314,7 +1481,7 @@
         "transactionOCR4"
       ],
       "program": "src/base/cobol_src/CRDTAGY4.cbl",
-      "sha256": "5860c73f3900466f830e735a3ddcb61f64c5e8d09045b0ab605f9d8cc54ea3a4"
+      "sha256": "70dd03d33910939dbcd910292c279763a29ac93dac65e7be0714b2721e14e122"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Crdtagy5Controller.java": {
       "calls": [
@@ -1334,7 +1501,7 @@
         "transactionOCR5"
       ],
       "program": "src/base/cobol_src/CRDTAGY5.cbl",
-      "sha256": "8455da2f2bef6964d978fb8110b949f94f487f3eccd5307f33b82a679abfc383"
+      "sha256": "fc00aefa82dc5edc4a243deb6aa6be68f8bf53ecf81527c1072e13fa9c91785e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CreaccController.java": {
       "calls": [
@@ -1354,7 +1521,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/CREACC.cbl",
-      "sha256": "1c66c6bec3c84cc620ed7e47ca8de16e2e12ebea63cec0253f7fbee160139e3d"
+      "sha256": "b42d4724db1f3a7bf86f094a434ff0d038d32360e518fc96ea10083e2cfd5ec0"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CrecustController.java": {
       "calls": [
@@ -1374,7 +1541,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/CRECUST.cbl",
-      "sha256": "6906b207125c3165fda5be4a6a5adb3bfebb22fdc93c97ed591e5d15deaf8dc1"
+      "sha256": "c64e63951e945ea889d16307466d2486f0c5993cabea6200e927a17d5be818ad"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CustctrlController.java": {
       "calls": [
@@ -1394,7 +1561,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/CUSTCTRL.cbl",
-      "sha256": "8b782735255bf07a89cf938e613283ef09735902d0e47d2227dfd72bd9d16d0e"
+      "sha256": "a9de754ce59652fa954dac8c22158641781eca1358a883f164e57e90a5642a73"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/DbcrfunController.java": {
       "calls": [
@@ -1414,7 +1581,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/DBCRFUN.cbl",
-      "sha256": "4f62f956beb200fd0ec85c1dbe09237feca8467118d3b361eb4a7fd0440b087f"
+      "sha256": "2ff337b61d2bc410fae98222af56832f3209f63e2719f964ae568d21917cdb2c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/DelaccController.java": {
       "calls": [
@@ -1434,7 +1601,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/DELACC.cbl",
-      "sha256": "953f80b2cf1df01bc5bc79d067f89d862c10d0cccc6adde3de0a74f9d2ae8ace"
+      "sha256": "e252c3bd88c693ac92a4c7438a78a4c37fafd29df23613ca19fc2b38971530b0"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/DelcusController.java": {
       "calls": [
@@ -1454,7 +1621,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/DELCUS.cbl",
-      "sha256": "9f91586ed9b90ffeb9413af1f631453973561ca971af299d041092acb5b43d68"
+      "sha256": "5c2a374f4b534a018efbbaeeece7ddd365f4823dd8771adf870956684ebd02e1"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/GetcompyController.java": {
       "calls": [
@@ -1474,7 +1641,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/GETCOMPY.cbl",
-      "sha256": "1c186944f9f7a04a881eafa4cabd1d18bcdb73753b0d89e03241761afd2ebeca"
+      "sha256": "7dd081995182858ae88eba8de82a8396c927316103e52a54709f0a445d9e2538"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/GetscodeController.java": {
       "calls": [
@@ -1494,7 +1661,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/GETSCODE.cbl",
-      "sha256": "69a5947be6c56eee494d98d0109477243f6c5ca0f2b51e1dc840219a47a782b8"
+      "sha256": "9df0a5eb64b72bc39987a2ceb5e000137754474d7b426792fb31d1351b1dd3e9"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/InqaccController.java": {
       "calls": [
@@ -1514,7 +1681,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/INQACC.cbl",
-      "sha256": "092bd8c9259b1aeeb1b674e0ec5b2874e77724a31a3c6e0879df1c2d03d55a07"
+      "sha256": "92546f1b26e6d1d19485b69b09a591a799b8598276b587cf72f1dfffba50073c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/InqacccuController.java": {
       "calls": [
@@ -1534,7 +1701,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/INQACCCU.cbl",
-      "sha256": "7f655acc5a0d51032e2a1d3e43b3c2d5518364111fa0af216e5a92c8260810a4"
+      "sha256": "5faf49132a6d62e74fa81db456586516221ca8742fca39616ba270703931c46a"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/InqcustController.java": {
       "calls": [
@@ -1554,7 +1721,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/INQCUST.cbl",
-      "sha256": "4e23dd9903e5051c5d71d9d75da2c25bde574f2b13ce7d576aabd429222d8e9d"
+      "sha256": "35cff7f65ba9f0e27b7518030246d1ecc96306c54dd8b7748552f4777d392480"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/UpdaccController.java": {
       "calls": [
@@ -1574,7 +1741,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/UPDACC.cbl",
-      "sha256": "2d5390c044ac421098305e43cfca5ee7cef7e95699478cbc3c6eaccf0981e3ef"
+      "sha256": "65b9ddaa4abb456dd641276d39e6eef87a6b09d00b0e67410cdacfc29b727f71"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/UpdcustController.java": {
       "calls": [
@@ -1594,7 +1761,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/UPDCUST.cbl",
-      "sha256": "1f9158bed90fdbc65c87826282929b19d3e9796346bd6da67657d247b70dc147"
+      "sha256": "330e490ce04c74946fd60c670820dbe66c31ee51f7b10a6dffc0c692f40b1c6d"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/XfrfunController.java": {
       "calls": [
@@ -1614,7 +1781,7 @@
         "link"
       ],
       "program": "src/base/cobol_src/XFRFUN.cbl",
-      "sha256": "b5f053207381a37136e6fd29ed15305438a92e9e468cdda4120e52259724331d"
+      "sha256": "412f86e6cee1be0538352e8e5910bc4d48867bddd38ee100eca9aa4287b200b2"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/AbndprocDfhcommareaDto.java": {
       "calls": [],
@@ -3106,7 +3273,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "756c1fe0426da4da0df7514ce956e3c2e5260b90493f887848422b8d1703ebd2",
+      "sha256": "04bdeb6e5e2426818bb755e336c73a5001ea3f30d9fba2aec5f7670e4dbaff3d",
       "string_fields": [
         "abndApplid",
         "abndCode",
@@ -3135,7 +3302,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "74ee0277f862efaca83087064bfef40e0b02e2e4c78e059731efccbb5582c04f",
+      "sha256": "e7c7ae027a17d6e68c72298b39f7183df92a3901748e958e3086d06200c5396e",
       "string_fields": [
         "accountControlEyeCatcher",
         "accountControlFailCode",
@@ -3157,7 +3324,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "358de681475a62964b1933d754a0ddadabf7e14b26a61fce6c00ea2b7110662a",
+      "sha256": "28c9ff06d7b9a6bdf5fd2f63b1530e218ae00bd679f6d1685b2b4383e592a838",
       "string_fields": [
         "wsCommAcctype"
       ]
@@ -3179,7 +3346,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "bdbef06f9224f7ede4e83fc2719c441e67b7d19fc2fc79e496cf32e0f098b4fe",
+      "sha256": "688722994ad4f312ef4a72b989ccf04bf0c653e06686e1bb50d3f609620cf77b",
       "string_fields": [
         "wsCommAddr",
         "wsCommCustno",
@@ -3201,7 +3368,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "b5fe70b2e789745de7bad4c1bd5f97cb6955d74a34b75fd228134358b63322a6",
+      "sha256": "ac8746219ebe299eec8e9e5c178d0c0ff5caf4046c4be42779359fa95d0dfff9",
       "string_fields": [
         "wsCommData"
       ]
@@ -3220,7 +3387,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "9af4c35fb54ea85fd7377901f2c7e279de35e1afca1bfca1f0481a0b5b451f72",
+      "sha256": "89676e2c8104de920fb3b64031be46cb0af8943693d403dd0df2642d8b5ba29c",
       "string_fields": [
         "wsCommAccno",
         "wsCommSign"
@@ -3253,7 +3420,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "f079e71bba1054f28b451a8049d37d99e3cf2cbad393b0b8b370f058d7bf525a",
+      "sha256": "6ef0041e91a634b405c446ab0cf721590314416407f9ada4a03a35f756fcfe2d",
       "string_fields": [
         "wsCommAccType",
         "wsCommCustno",
@@ -3288,7 +3455,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "1400ff533d39926e4be11a025bf1d7e589def0655c2cc6396373be5d3e66244e",
+      "sha256": "eb4e0efe1f132a0384a3f89b2f1b77626297599bce71f301e627c4dbc9990e8c",
       "string_fields": [
         "wsCommAddr",
         "wsCommCustno",
@@ -3314,7 +3481,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "5768b8c01a4022ac8068d52ec939dd678a09bab0eaaea8f64f2465d87ce67c0e"
+      "sha256": "68b314b8f8903cc5e46a5dd93a0dccccf49097bec0a0319d7e945773e70baf10"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Bnk1uacDfhcommarea.java": {
       "calls": [],
@@ -3341,7 +3508,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "328cc55bb363a8a945cceb88674785d0793f104a1d257c9f3efe97c59efb34f2",
+      "sha256": "57256b20bd641c493c5f063d17600bbb36c9dab6e93c953f138bcbbf9b5a5e6c",
       "string_fields": [
         "commAccType",
         "commCustno",
@@ -3363,7 +3530,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "39e5ac54c187406bfca50344d268dec578850bcf7b7b21ba0a43cf31de43dd96",
+      "sha256": "9e4c66728c852fda8ef214fd9923159afe6b413e4654f4a365ccba3b3581207e",
       "string_fields": [
         "communicationArea"
       ]
@@ -3380,7 +3547,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "44b8b4617e6a85779250cf5086255b7b3ec7e10ca946fb65ce213d80c16f8070"
+      "sha256": "1a5d3ad7137e982ab5c8a09cefb24dc14cecbc9e5ba588dff76ac0b5895d3a91"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy1ChannelOut.java": {
       "calls": [],
@@ -3394,7 +3561,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "f7febb5aca43f65abadac997ddf5ce699fc27a3ff2817ced48c7f89d449754f1"
+      "sha256": "a7be873fe42f721966c7c97608e9a29c4ca16d097f11e1f61274f05cde5c2a89"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy1WsContIn.java": {
       "calls": [],
@@ -3417,7 +3584,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "879f52507a5eeb9b82645a08aff563bf3595d375eda88607eec898722a6afad7",
+      "sha256": "80ca50be2348760f09045db33105d85b06357993cef8ef74b255cc9d986c5500",
       "string_fields": [
         "wsContInAddress",
         "wsContInEyecatcher",
@@ -3438,7 +3605,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "c9226f5a0efd65c33496986922b4d7809ef7f9a35e62ba1edc7965cda4a2531a"
+      "sha256": "f283d683ab82c617792e2716ea2ef2d0ff3c224e52406ec6459871678ee89869"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy2ChannelOut.java": {
       "calls": [],
@@ -3452,7 +3619,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "47734453e45634128e67fba7d86e5f30121af468bd88023ec016c4b71551bb81"
+      "sha256": "c07c6ad9280d4f38916be4adef30ea94c0b451ea7def57ac395015ac16713d3f"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy2WsContIn.java": {
       "calls": [],
@@ -3475,7 +3642,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "8a3f3e70574ec33acaa2568f83cf51baedeb0e9fa2ebb91c430f11cb18056b4d",
+      "sha256": "d615fdd0ed6dd9c0d0e2ec8b2839b5d3aa113104bfa471602021069f12badcf8",
       "string_fields": [
         "wsContInAddress",
         "wsContInEyecatcher",
@@ -3496,7 +3663,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "a430aad1843c106261554e1e9447ffc72678ac6a0e4d4d632bd0cf5245ff3b43"
+      "sha256": "aecd495f44a14d281e24ddb7f6dbfab5c7248d1a854e11874e7d0dcf9c4720cb"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy3ChannelOut.java": {
       "calls": [],
@@ -3510,7 +3677,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "79bc921fdd9e83347a26bf2fcd8f987ebb2ed33d68cfef304e7dc29eb738d93f"
+      "sha256": "abd1878a34d0dd1ce57d3d507786fa4da01a3313c8ea6a5d024d92c451ba9509"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy3WsContIn.java": {
       "calls": [],
@@ -3533,7 +3700,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "bdf6b747eee24dfa84f39e87f142f4eb876481abd7618efcf4ea128002a81fca",
+      "sha256": "65dba7515eadd195cd147f331c2a50bd1d4b978fc9ada1ad5ed659c418fa293e",
       "string_fields": [
         "wsContInAddress",
         "wsContInEyecatcher",
@@ -3554,7 +3721,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "e315f692140bc069d706b22e83f7c8f52dedc522c59ce0a2454d1b5110f8aaed"
+      "sha256": "079dc299e93bb99cb2a7e97661594c0e293840b7baff22dd29662d21df965b2e"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy4ChannelOut.java": {
       "calls": [],
@@ -3568,7 +3735,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "d5443d54734d8ed804be3b56f0bf6c4289f5d2449c36c6aa7cecb5662935aec4"
+      "sha256": "573e7f2bdd6744e609825383026ecad44655dfdca7a2c7626561072c041f4e81"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy4WsContIn.java": {
       "calls": [],
@@ -3591,7 +3758,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "bf564e56121714bce9233e3b729990c85d31ba039ec9921b108326cb7c52ce19",
+      "sha256": "84be5fe37515196eb3cf81ffd722979b0353ff1eb11370165ac7492c0b60f10f",
       "string_fields": [
         "wsContInAddress",
         "wsContInEyecatcher",
@@ -3612,7 +3779,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "c1cb82779f859a0b838dece8cd23f116f104ea71b720f321e0aa1303b02cfbd4"
+      "sha256": "999ab237ed21c722030485fe3f6b6bede020d63d10c4c1db34e3b82454d59880"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy5ChannelOut.java": {
       "calls": [],
@@ -3626,7 +3793,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "7f8b0e04b870adaca5a098590b9e3662ef5419f6679c20185f46030602439a19"
+      "sha256": "2aba8db7cc7cbc997744128c63befd104969a7ef52e1602b4d03458a13493156"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Crdtagy5WsContIn.java": {
       "calls": [],
@@ -3649,7 +3816,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "a7fc4f88c1403ea87017a3629e4d10145d65bf082dc5a3114726f6970a7b6687",
+      "sha256": "1f14572e80580c20a369eaff10f03d62768123036c4f8130c933526c8e3faf56",
       "string_fields": [
         "wsContInAddress",
         "wsContInEyecatcher",
@@ -3683,7 +3850,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "338b19a334d5ac21ce4a488b26f380fb3d67c231478f3225c42eda9e5766da81",
+      "sha256": "946d515677766f21fac3f3a5920fcf6ab1ad02985b8427b6afb21f3df5d74017",
       "string_fields": [
         "subpgmAccType",
         "subpgmEyecatcher",
@@ -3712,7 +3879,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "8f01ce5c69d7f5b3227ce6a099f31fa49685c654aa8e284fe9d1f911742019c4",
+      "sha256": "52fac461f1407e13115d7f6ac23ea23ac41696890fc117a06998610dabc09b82",
       "string_fields": [
         "subpgmAddress",
         "subpgmEyecatcher",
@@ -3739,7 +3906,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "17352f04613dcbf3cecee51cd9ebe44fae1dd6ceda2db9e3bb3d1989a5b3ae0b",
+      "sha256": "d4325af936bb09083ae5dcad5d595402a2d67087144c01f2087132e24cff1245",
       "string_fields": [
         "customerControlEyecatcher",
         "customerControlFailCode",
@@ -3769,7 +3936,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "8323e4a6fa7160f30112b2889b08337ef7871f289eb507280c6c9d5de48ff891",
+      "sha256": "631e5804064002afff485ed17973def190fc80d8585f1de50308572d9770b44f",
       "string_fields": [
         "subpgmAccno",
         "subpgmApplid",
@@ -3811,7 +3978,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "db7992c4f5e3ed53235ef4015c96952bc3d44798f24e06b04a29884d07ad82c9",
+      "sha256": "58576fc532a8633c629065e3598769fea369f16cf076bcb61f0f5d8bb376dff2",
       "string_fields": [
         "parmsSubpgmAccType",
         "parmsSubpgmCustno",
@@ -3848,7 +4015,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "960e20fad9558b3d0c883d584aefcca564ea2f6a338d78a8df55fd3709864bfa",
+      "sha256": "cbea60acbc573cdcc0d28e7b422b517388e75e7e02f83909780bb906c6595765",
       "string_fields": [
         "commAddr",
         "commCustno",
@@ -3871,7 +4038,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "d324d3fcd13478633ca4d380b661b9c527d4a319ef7b1c6ed74b59ac916ca5c9",
+      "sha256": "24c91b0f4943f7bacf82b78713e37a8488543086dfdcce9f881384f2f6399889",
       "string_fields": [
         "companyName"
       ]
@@ -3888,7 +4055,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "35a3e4af58d7c8f9bfe2180b47c192ad3fd73fbe6209ed48b8526559cce27eda",
+      "sha256": "effea1f33b04f09c6624cda075116fa6a6463a0fa3a6f1516f2c5aad9a633ef1",
       "string_fields": [
         "sortcode"
       ]
@@ -3918,7 +4085,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "08b85b3f7db7a72e4800fa904435e60418a9412b0bcc58e87b87c68f327f12e7",
+      "sha256": "3814d9b6ce66378da07150cad790397529a6626cb546e97f1282a0a1141c77af",
       "string_fields": [
         "inqaccAccType",
         "inqaccEye",
@@ -3955,7 +4122,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "1fd47dd6492d5aafb72edadbbe0683c35a32750ba6f472771ebdee8d1c620a8b",
+      "sha256": "1647d6445d9fc52a42bffa36fd8fe365c781400f5ce161c6ef081e2f22e94b05",
       "string_fields": [
         "commAccType",
         "commCustno",
@@ -3993,7 +4160,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "a046399fc6d2ecab201334cf4169f8a8302529e80a82821dbb05e226f17a8756",
+      "sha256": "5c89e8ac3c1618d379c1bdd6a1cfab0ab6d4a5895f778b5eebf8934966d3521a",
       "string_fields": [
         "inqcustAddr",
         "inqcustEye",
@@ -4028,7 +4195,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "766d154329d0eb3cc65100809408e53fb7eda34f27e6f7f886c7579775729ebb",
+      "sha256": "5781b76232870cf099b05abd60ca4270839f65119733a2409e777dcfd29129c9",
       "string_fields": [
         "commAccType",
         "commCustno",
@@ -4058,7 +4225,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "7bf03d3047e860356326e1acae066c01e7ba4b7397f072984ffdb14ba0c5cfab",
+      "sha256": "2505edba8f3571267a0591927d5d2d8a76eb011ab26e3e177aee77ce97d61731",
       "string_fields": [
         "commAddr",
         "commCustno",
@@ -4091,7 +4258,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "50d70f93acd02ef6ad9aa360f6983f7af205c22fc3a1683632809bd9d0ac18c1",
+      "sha256": "69d08885df4643e6d880c58f63b24e9eb1380a2a8a0131721cf9db73bf7c4d37",
       "string_fields": [
         "subpgmFailCode",
         "subpgmSuccess"
@@ -4120,7 +4287,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "bfc004c1d734a13b95ae9a5847741e154b0f2ae42d87bff07d50151ad2bff4a6",
+      "sha256": "fc2340e288e0aa318c3e1ffc6d9fea9809d0d0cba7c842533286f514094e1828",
       "string_fields": [
         "accountCustomerNumber",
         "accountEyecatcher",
@@ -4143,7 +4310,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "56b59b114ad1ef7c4cdd7a889127a3bb74ef3ddee2b0697d7cbcc50c21f9dddf",
+      "sha256": "6ee8e4d8b7b0bf6be13592d68d4b129e1a35507c5bcb867a7190251166aa5a28",
       "string_fields": [
         "controlName",
         "controlValueStr"
@@ -4169,7 +4336,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "fd0685a43a174f52c1193ffa9ca85904f21bd80a66ebf088b98d6458d29ff6fc",
+      "sha256": "7d7851d19cb0b0464698e5041934f5a7b875e030914c3416490c715cd6b040e8",
       "string_fields": [
         "proctranDate",
         "proctranDesc",
@@ -4203,7 +4370,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "5bede83b9ec1bab7ea5f4a75eb395e24a4a8efaf7c6c73ac94c8e883c3d2f4e0",
+      "sha256": "8e51bff4d009b64e7dc76dfb0177ab8f24a8cfee20f80d34d24046bf2f7b9ee5",
       "string_fields": [
         "company",
         "custno",
@@ -4248,7 +4415,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "f2b76791e0b2e6221f4081ee11b43ab3a0489d94829d28195a00560040533d65",
+      "sha256": "7332dfa26b3360a3dbe150f560ea2d52c78b43538be10901347285756620cd3f",
       "string_fields": [
         "accno",
         "acctyp",
@@ -4308,7 +4475,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "5e22ae9c9c91bc7e95955b144824ef10ab4a751abd48c48ad1dc15ba96ae56aa",
+      "sha256": "b1264d07350b056e444e7c8b7295d51a0ba565b5114ece77a7ee240f1c0abc1d",
       "string_fields": [
         "christn",
         "company",
@@ -4357,7 +4524,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "62064e7c5791b95b6b0d79597d7d63df31dbe7f967a11d58346f47c06eb37fbe",
+      "sha256": "0e8a2c46cc7dffd88b2b713c906a065e8b18db7a600d6530250d7acdc30c06b5",
       "string_fields": [
         "accno",
         "actbal",
@@ -4408,7 +4575,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "90afce6f464347403f3723232265baf330574bfbd10d6b6650f70e13c4412a75",
+      "sha256": "ad1e91c59f92bd2ab6cf0228c20866c9a899ac5058f42824f499155791492d92",
       "string_fields": [
         "accno",
         "accno2",
@@ -4467,7 +4634,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "76c0560b8ceb739959ebf34d3ac263ae83319eaa49a4a88af4f567c04acb1040",
+      "sha256": "aac25ffd409b792af807609813509fd0e671f2784654dcc378687e85a8cc3958",
       "string_fields": [
         "company",
         "credsc",
@@ -4509,7 +4676,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "60d3c638bba36e8a77a26783620171aaaf638a1eea3cc5ee4d67b0f81499294c",
+      "sha256": "001407bb55c6fbf6cfed200a8106fcbca026a678a51587b4ac8a116d21a33ca4",
       "string_fields": [
         "action",
         "company",
@@ -4548,7 +4715,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "185ba39de2fb05cf2e6a2275652e41a4b5bdebefd62443f5a6f9f91df3b09209",
+      "sha256": "9c2b55a282fa237cb75559f32b4c2490b97bc59a448f469517a88915df38fc5c",
       "string_fields": [
         "amt",
         "company",
@@ -4604,7 +4771,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "e262497110dc45dab57541e21d72ef6b93e6f40ad2cadad527f2e0346eb006a2",
+      "sha256": "9f1e8dbb419a8b414c0c418774873aedebed2010d871f980b3750fbbd247b123",
       "string_fields": [
         "accno",
         "accno2",
@@ -5511,7 +5678,7 @@
         "updateL992Xfrfun"
       ],
       "program": null,
-      "sha256": "8fdba1037de5e894dcd91137b1b9bd19f3d1cc764712df8309c13b3a3f4b5ceb"
+      "sha256": "57924ebfa82ff15a42c47a10680bcea4cb5f997585595c8462d6b3f369f33bf9"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/ControlRepository.java": {
       "calls": [],
@@ -5535,7 +5702,7 @@
         "updateL694Creacc"
       ],
       "program": null,
-      "sha256": "07f98fbf3457d17111e10663b9cecb580af546e028269a842e5acb50f7946768"
+      "sha256": "3d37a44dae45498a53f3cfe066e80d1026cc14aadfde08247c07fa19a6dc5b07"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/Db2Dates.java": {
       "calls": [],
@@ -5563,6 +5730,32 @@
       "program": null,
       "sha256": "6cc3a540204e7f2a99b304516203df7f780ce77b4c70b1087e440765282c215f"
     },
+    "src/main/java/com/gitgalaxy/modernized/repository/db2/Db2Faults.java": {
+      "calls": [],
+      "classes": [
+        "Db2Faults",
+        "Fault"
+      ],
+      "endpoints": [],
+      "fields": [
+        "sqlcode",
+        "sqlerrd3",
+        "sqlstate",
+        "token"
+      ],
+      "kind": "repository",
+      "methods": [
+        "Db2Faults",
+        "at",
+        "withFaults"
+      ],
+      "program": null,
+      "sha256": "bfb8b0f8a4dda6412b751ce39748353fc54e17a4dbd665f6b20155368078e6b1",
+      "string_fields": [
+        "sqlstate",
+        "token"
+      ]
+    },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/ProctranRepository.java": {
       "calls": [],
       "classes": [
@@ -5583,7 +5776,7 @@
         "insertL969Creacc"
       ],
       "program": null,
-      "sha256": "8ff0c3cd3e7a08581b4d6d1265777291207835a567b3b7d790b56e4861c04da1"
+      "sha256": "025b40acc1d368289cdacef7a80335ee80fac81a7093867b508ff80a7cfd92f6"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/vsam/OutputDataRepository.java": {
       "calls": [
@@ -5633,7 +5826,7 @@
         "writeAbndfile"
       ],
       "program": "src/base/cobol_src/ABNDPROC.cbl",
-      "sha256": "f8cc3f53e99b0fa0dd5660e07e0727ed072f6726801162b9b271eb145c0a628f"
+      "sha256": "aaa530fe69a528b8cf33d0905d508b52ab68cd826b6dae47019b89d6b5dc712c"
     },
     "src/main/java/com/gitgalaxy/modernized/service/AcctctrlService.java": {
       "calls": [
@@ -5654,7 +5847,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/ACCTCTRL.cbl",
-      "sha256": "18cf5da78425927dab87f1ce94646a83ca065d8f1bef56c8bc557421cc2a2463"
+      "sha256": "08c2018da0bb39f780d67b16c848143b4182dd068be5bffd7f119cded42206fd"
     },
     "src/main/java/com/gitgalaxy/modernized/service/BankdataService.java": {
       "calls": [
@@ -5680,7 +5873,7 @@
         "writeCustomerFile"
       ],
       "program": "src/base/cobol_src/BANKDATA.cbl",
-      "sha256": "26624d0e07381e16e779a92eec49d0c42a4d5ca6c7193cd16af169e1ed5039d3"
+      "sha256": "b1403d696251484408864a81ec4e7d6119a3e63022b2a3a24fc12f31092f549b"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1cacService.java": {
       "calls": [
@@ -5710,7 +5903,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1CAC.cbl",
-      "sha256": "8604195d015058dd9ad18740d1612c1e7ec195ef6b52382ee6f99b26e91ca6d8"
+      "sha256": "824fd86151b3745865b47a381d81d2e0409c09649ababc31505352c1cfc13a01"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1ccaService.java": {
       "calls": [],
@@ -5737,7 +5930,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1CCA.cbl",
-      "sha256": "7cf3d8b4b38f7391444e497fabd4b0d94456fde5aa23f3ae8368d0ca6fa8ec39"
+      "sha256": "cf051e408f57750cc8394533a96a7793bda0b73f6b1b5f63f427bc1a20481b69"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1ccsService.java": {
       "calls": [
@@ -5772,7 +5965,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1CCS.cbl",
-      "sha256": "a3407a90dfff893ce61a2445a3a89f17ba6117a72eff30ce3b5c3fd6493144d1"
+      "sha256": "02d4ccee3f39b136c9d9841f86e97188eee8b55c1667c8f1faeca8dfee44374f"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1craService.java": {
       "calls": [
@@ -5802,7 +5995,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1CRA.cbl",
-      "sha256": "202b03d81d647d50537fe2bfa5bca6c8270e9e33bd53aafc08a4f690a1b0baa0"
+      "sha256": "bd5231f0434bbfc9377d91385f77bba29b1a7f71bf74e4d06536905c51805af6"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1dacService.java": {
       "calls": [
@@ -5835,7 +6028,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1DAC.cbl",
-      "sha256": "b1fc3557424e288a5aa1ef582c7ab2ba8815619e974f7ef1d82ee59dd408518d"
+      "sha256": "6e58810de814a609818fe740f3882d8499fc156375bd370fab05204beee7618d"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1dcsService.java": {
       "calls": [
@@ -5877,7 +6070,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1DCS.cbl",
-      "sha256": "6fb5a3e865d8bb73a624166836f2bdff09658d9991ba07710f2d8a5303e716d7"
+      "sha256": "e1bada5ba176e3971c60edb3017dc36c434b337d0ad832e0f8609507ee78562a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1tfnService.java": {
       "calls": [
@@ -5907,7 +6100,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1TFN.cbl",
-      "sha256": "1b3f2eec6ef354d9a39a26d443955a5393883416db2c09bdfcb2a26d4cdf550a"
+      "sha256": "39d1cda84fef82857fb6f7c7e0b1602f3c3433aeb01e69e84a2f4ead0b50ddab"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Bnk1uacService.java": {
       "calls": [
@@ -5941,7 +6134,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNK1UAC.cbl",
-      "sha256": "777a23085a10f00984ea21fff7553a087d85f06a869f90746b6102466e7bd989"
+      "sha256": "683dcb090611b7f3141a549b18b8fde676d386cd2adab9d6b2bdd1f9c864f1f1"
     },
     "src/main/java/com/gitgalaxy/modernized/service/BnkmenuService.java": {
       "calls": [],
@@ -5974,7 +6167,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/BNKMENU.cbl",
-      "sha256": "8b72e6895528426b68616ef633b7452ac6337d28b107cedb0b0292273fa89d79"
+      "sha256": "d4d7a298feddb056c86a5aaa501b6e0920ab6fcc6aff4b67857bd2f3ac85771b"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Crdtagy1Service.java": {
       "calls": [],
@@ -5991,7 +6184,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/CRDTAGY1.cbl",
-      "sha256": "7369a1cc7b7f39d9ad5f2d5dadb3d021746b8fed2cfd40d9893764d308d11894"
+      "sha256": "1ec4894933a0ab738dd31a641819f63f11751a1066872c3196c0cb95392e95bf"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Crdtagy2Service.java": {
       "calls": [],
@@ -6008,7 +6201,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/CRDTAGY2.cbl",
-      "sha256": "d970f33292637c4354eb5a062de1d62e6ae97f10ab66a883c9ecda1a93d0d52b"
+      "sha256": "e48c18b22108bda61e50a80bb50f052be4661f730772e2c96649179534780c5d"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Crdtagy3Service.java": {
       "calls": [],
@@ -6025,7 +6218,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/CRDTAGY3.cbl",
-      "sha256": "6a14cb17e71818c3cb2cd9e1cbb2f587415992b291c14770a16badd95c47ea38"
+      "sha256": "675086e36519c574fb54e4fe585ce24d0810004ae74dcc5da89b54b6495fd891"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Crdtagy4Service.java": {
       "calls": [],
@@ -6042,7 +6235,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/CRDTAGY4.cbl",
-      "sha256": "5b8ab06b67e9ee1e284ecf82c502bfcd594c8828a3d3c45ce24e9cfbd1677adb"
+      "sha256": "947c5a264aee9592119c985e967dd90fde1bdb6a03e26768ecf39ded91a6738b"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Crdtagy5Service.java": {
       "calls": [],
@@ -6059,7 +6252,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/CRDTAGY5.cbl",
-      "sha256": "6b6a0b18b7a4b3f0d1aaca09a68009478900458f9a2a8d9b34c0929f4c37599c"
+      "sha256": "92269f267244f47628bbd5a496915a5da9cfc755ba5c8e9f0ee786d141107b8c"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CreaccService.java": {
       "calls": [
@@ -6100,7 +6293,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/CREACC.cbl",
-      "sha256": "32d5bbcef93391c125a008a8429ce51ff5d21f7644c9fca4a8a312dd3a08452b"
+      "sha256": "1218833e5c6efb8b4c068f779e55dad7265f8cd2f328108ebdadc1ea96280bc3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CrecustService.java": {
       "calls": [
@@ -6128,7 +6321,7 @@
         "writeCustomer"
       ],
       "program": "src/base/cobol_src/CRECUST.cbl",
-      "sha256": "24cc674ac02032cb0961988ad8df793fb44b75fcb2b6a8ef51c5fd9b873cac2e"
+      "sha256": "6b20955d50c1995a6bebc4778e8313f1ff8b35c19928eaecd8efe23968eb0cab"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CustctrlService.java": {
       "calls": [
@@ -6150,7 +6343,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/CUSTCTRL.cbl",
-      "sha256": "80b25321dc4d532ca6f04f0c2c7a3ac667d295ae8883ebd882e4423144df47f1"
+      "sha256": "ecdb8a9345332705a1bce4ac5df6eb43633b88d807ae72daae7e6b04027abbcc"
     },
     "src/main/java/com/gitgalaxy/modernized/service/DbcrfunService.java": {
       "calls": [
@@ -6181,7 +6374,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/DBCRFUN.cbl",
-      "sha256": "051075034cf54aba994a221c5fcb154280d49315c9880071d610d0a38e00c1b8"
+      "sha256": "1d97317b0b31789683dffcc0fe98e075c5b7ea411bea93efe42703f16f30eb8f"
     },
     "src/main/java/com/gitgalaxy/modernized/service/DelaccService.java": {
       "calls": [
@@ -6207,7 +6400,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/DELACC.cbl",
-      "sha256": "204fa527614b0250fb88d97a4abd75a1c801d22945cc49d3d0a2a496819c3ca2"
+      "sha256": "27d59d59b3a5e0846d19429dd2d283db08ff0af5962a3822e5c262a7a9f520db"
     },
     "src/main/java/com/gitgalaxy/modernized/service/DelcusService.java": {
       "calls": [
@@ -6245,7 +6438,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/DELCUS.cbl",
-      "sha256": "5f9b5dc7c27926126303beed32e46601f34ca8e52d8ad6ad8f08c32c74a9bcec"
+      "sha256": "8595236fa202b0046473e72f881fd8cfc8c28fe8d0956672ca1a752d2d8e096b"
     },
     "src/main/java/com/gitgalaxy/modernized/service/GetcompyService.java": {
       "calls": [],
@@ -6316,7 +6509,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/INQACC.cbl",
-      "sha256": "8c4d35eaccf814278096594e796ef46624eb444314f83c114d07fba7dfa0083a"
+      "sha256": "6261fe418acf83e12d606b4298dd3068abe3240cc1de7f41e5a395395c2b60a7"
     },
     "src/main/java/com/gitgalaxy/modernized/service/InqacccuService.java": {
       "calls": [
@@ -6354,7 +6547,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/INQACCCU.cbl",
-      "sha256": "9f29f7cb344389eaef23ae4043f3aba56cd519447bf8602091394215a3e27f29"
+      "sha256": "85a3df42ac0a1a60b20ff73c754b155f4960417be91d8afa878aeaa7d07caaf5"
     },
     "src/main/java/com/gitgalaxy/modernized/service/InqcustService.java": {
       "calls": [
@@ -6383,7 +6576,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/INQCUST.cbl",
-      "sha256": "5e8862328734f306d59ac6878fe41b244ef58e58f287c1cf75bfdbcf6ee2d443"
+      "sha256": "0d958c787212d6494073cc766323b77d697feae12300347e1b6868569079fdb4"
     },
     "src/main/java/com/gitgalaxy/modernized/service/UpdaccService.java": {
       "calls": [
@@ -6404,7 +6597,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/UPDACC.cbl",
-      "sha256": "1c1e374f5652ebf298bc4f0832c99019f14e53629483ea48ed6fe39f04915bc0"
+      "sha256": "b212356f39a37a45d8b2ee8cf5eeb14056165d8ca1798bb57c02047d0df57932"
     },
     "src/main/java/com/gitgalaxy/modernized/service/UpdcustService.java": {
       "calls": [
@@ -6427,7 +6620,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/UPDCUST.cbl",
-      "sha256": "162c229caaaadcbb95604e9817761d78c634253bf04f7a7ad27ea3a5c1cd796c"
+      "sha256": "bb91ea6440e85d52714a1ed9c9c8c0bb985ad8af68d9606d3eb92fe0c1f4f4c4"
     },
     "src/main/java/com/gitgalaxy/modernized/service/XfrfunService.java": {
       "calls": [
@@ -6490,7 +6683,7 @@
         "runTask"
       ],
       "program": "src/base/cobol_src/XFRFUN.cbl",
-      "sha256": "f42c7fac39e3f91c8f8a3cf19a14fb939b32b3891f30223d4126c519ac685eaf"
+      "sha256": "f3114212c940e3c1ecdaed7c0b7b7db0b0266933869672b94e6a1c380d53d21f"
     },
     "src/main/java/com/gitgalaxy/modernized/util/CobolCompare.java": {
       "calls": [],

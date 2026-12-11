@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map BNK1CD of mapset BNK1CDM (src/base/bms_src/BNK1CDM.bms): the screen as a view model (#3619).
  * SEND at src/base/cobol_src/BNK1CRA.cbl:649, src/base/cobol_src/BNK1CRA.cbl:723, src/base/cobol_src/BNK1CRA.cbl:797; RECEIVE at src/base/cobol_src/BNK1CRA.cbl:370.
  * One property per named field (symbolic map BNK1CDI / BNK1CDO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

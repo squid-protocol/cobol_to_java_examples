@@ -76,7 +76,7 @@ public class SrcGmlR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010422.pli:103 (paragraph R001B1) routes NOTFND to NOTFND_VT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL103(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VT at line 103", e);
@@ -85,7 +85,7 @@ public class SrcGmlR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010422.pli:115 (paragraph R001B1) routes NOTFND to NOTFND_VN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL115(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VN at line 115", e);
@@ -94,7 +94,7 @@ public class SrcGmlR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010422.pli:126 (paragraph R001B1) routes NOTFND to NOTFND_VT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL126(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VT at line 126", e);
@@ -103,7 +103,7 @@ public class SrcGmlR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0010422.pli:129 (paragraph R001B1) routes ENDFILE to NOTFND_VN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL129(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND_VN at line 129", e);

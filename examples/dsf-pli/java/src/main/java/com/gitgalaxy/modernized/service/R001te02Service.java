@@ -98,7 +98,7 @@ public class R001te02Service {
     // TODO: this program uses UTLINJE1 (80 bytes); the entity follows FEIL_MELD (61 bytes) -- map one onto the other
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:164 (paragraph TESTPG) routes ENDFILE to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL164(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL GÅUT at line 164", e);
@@ -107,7 +107,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:164 (paragraph TESTPG) routes NOTFND to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL164(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL GÅUT at line 164", e);
@@ -116,7 +116,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:250 (paragraph TESTPG) routes ENDFILE to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL250(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL GÅUT at line 250", e);
@@ -125,7 +125,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:250 (paragraph TESTPG) routes NOTFND to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL250(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL GÅUT at line 250", e);
@@ -134,7 +134,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:276 (paragraph TESTPG) routes ENDFILE to TE12C.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL276(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL TE12C at line 276", e);
@@ -143,7 +143,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:307 (paragraph TESTPG) routes ENDFILE to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL307(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL GÅUT at line 307", e);
@@ -152,7 +152,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:307 (paragraph TESTPG) routes NOTFND to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL307(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL GÅUT at line 307", e);
@@ -161,7 +161,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:328 (paragraph TESTPG) routes ENDFILE to SKRIV.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL328(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SKRIV at line 328", e);
@@ -170,7 +170,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:468 (paragraph TESTPG) routes NOTFND to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL468(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL GÅUT at line 468", e);
@@ -179,7 +179,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:503 (paragraph TESTPG) routes ENDFILE to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL503(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL GÅUT at line 503", e);
@@ -188,7 +188,7 @@ public class R001te02Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TE02.pli:503 (paragraph TESTPG) routes NOTFND to GÅUT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL503(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL GÅUT at line 503", e);

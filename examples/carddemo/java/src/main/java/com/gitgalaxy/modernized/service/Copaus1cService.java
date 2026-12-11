@@ -18,7 +18,7 @@ import com.gitgalaxy.modernized.exception.*;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * LINK at line 248 tests NORMAL
  * TODO: the RESP of RECEIVE at line 400 (paragraph RECEIVE-AUTHVIEW-SCREEN) is never tested
  * Screens (#3619): Copau1aScreen.
@@ -131,7 +131,7 @@ public class Copaus1cService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsPgmAuthFraudL248(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -140,14 +140,14 @@ public class Copaus1cService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchCdemoToProgramL367(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
 
     /**
      * EXEC CICS SYNCPOINT at app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl:558 (paragraph TAKE-SYNCPOINT).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL558() {
@@ -157,7 +157,7 @@ public class Copaus1cService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl:566 (paragraph ROLL-BACK): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL566() {
         throw new UnitOfWorkRollbackException("COPAUS1C", "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl:566");

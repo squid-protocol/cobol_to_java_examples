@@ -181,7 +181,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001NO10.pli:444 (paragraph R001NO1): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL444() {
         throw new UnitOfWorkRollbackException("SRC__R001NO10", "src/R001NO10.pli:444");
@@ -189,7 +189,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/R001NO10.pli:651 (paragraph R001NO1).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL651() {
@@ -199,7 +199,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001NO10.pli:1515 (paragraph P080_FEIL_I_BEH): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1515() {
         throw new UnitOfWorkRollbackException("SRC__R001NO10", "src/R001NO10.pli:1515");
@@ -207,7 +207,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001NO10.pli:1979 (paragraph P999_SLUTT): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1979() {
         throw new UnitOfWorkRollbackException("SRC__R001NO10", "src/R001NO10.pli:1979");
@@ -215,7 +215,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:429 (paragraph R001NO1) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL429(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 429", e);
@@ -224,7 +224,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:452 (paragraph R001NO1) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL452(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 452", e);
@@ -233,7 +233,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:559 (paragraph R001NO1) routes ENDFILE to ENDINP.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL559(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL ENDINP at line 559", e);
@@ -242,7 +242,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:561 (paragraph R001NO1) routes NOTFND to NOTFOUND2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL561(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFOUND2 at line 561", e);
@@ -251,7 +251,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1126 (paragraph P020_LES_LOGG) routes NOTFND to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1126(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND at line 1126", e);
@@ -260,7 +260,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1126 (paragraph P020_LES_LOGG) routes ENDFILE to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL1126(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND at line 1126", e);
@@ -269,7 +269,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1170 (paragraph P020_LES_LOGG) routes NOTFND to NOTFND2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1170(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND2 at line 1170", e);
@@ -278,7 +278,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1170 (paragraph P020_LES_LOGG) routes ENDFILE to NOTFND2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL1170(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND2 at line 1170", e);
@@ -287,7 +287,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1265 (paragraph P050_SKRIV_NORFEIL) routes ERROR to P060_S999.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1265(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL P060_S999 at line 1265", e);
@@ -296,7 +296,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1272 (paragraph P050_SKRIV_NORFEIL) routes ERROR to P060_S999.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1272(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL P060_S999 at line 1272", e);
@@ -305,7 +305,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1403 (paragraph P060_INPUTKONTROLL_MAP) routes EXPIRED to EXPIRED.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionExpiredL1403(CicsConditionException e) {
         log.info("HANDLE CONDITION EXPIRED LABEL EXPIRED at line 1403", e);
@@ -314,7 +314,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:1944 (paragraph P999_SLUTT) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1944(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1944", e);
@@ -323,7 +323,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001NO10.pli:2026 (paragraph P999_SLUTT) routes ERROR to STA99.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2026(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL STA99 at line 2026", e);
@@ -332,7 +332,7 @@ public class SrcR001no10Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001NO10.pli:2078 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL2078() {

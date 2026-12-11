@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record ABNDINFO-REC (src/base/cobol_src/BNKMENU.cbl), 681 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Abndproc receives, as passed by LINK at src/base/cobol_src/BNKMENU.cbl:225, LINK at src/base/cobol_src/BNKMENU.cbl:337, LINK at src/base/cobol_src/BNKMENU.cbl:441, LINK at src/base/cobol_src/BNKMENU.cbl:513, LINK at src/base/cobol_src/BNKMENU.cbl:586, LINK at src/base/cobol_src/BNKMENU.cbl:659, LINK at src/base/cobol_src/BNKMENU.cbl:732, LINK at src/base/cobol_src/BNKMENU.cbl:805, LINK at src/base/cobol_src/BNKMENU.cbl:878, LINK at src/base/cobol_src/BNKMENU.cbl:952, LINK at src/base/cobol_src/BNKMENU.cbl:1034, LINK at src/base/cobol_src/BNKMENU.cbl:1109, LINK at src/base/cobol_src/BNKMENU.cbl:1186, LINK at src/base/cobol_src/BNKMENU.cbl:1265.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

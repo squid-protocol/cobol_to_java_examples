@@ -45,7 +45,7 @@ public class SrcR0016501Service {
 
     /**
      * EXEC CICS ABEND ABCODE(TRY) at src/R0016501.pli:201 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendTryL201() {

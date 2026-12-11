@@ -18,12 +18,13 @@ import com.gitgalaxy.modernized.dto.contract.InqcustDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.AccountRepository;
 import com.gitgalaxy.modernized.repository.db2.ControlRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.ProctranRepository;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * LINK at line 304 tests NORMAL
  * ENQ at line 390 tests NORMAL
  * DEQ at line 412 tests NORMAL
@@ -98,7 +99,7 @@ public class CreaccService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL508(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -107,7 +108,7 @@ public class CreaccService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL586(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -116,7 +117,7 @@ public class CreaccService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL674(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -125,7 +126,7 @@ public class CreaccService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL751(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -134,14 +135,14 @@ public class CreaccService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1055(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS ABEND ABCODE(HNCS) at src/base/cobol_src/CREACC.cbl:517 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHncsL517() {
@@ -150,7 +151,7 @@ public class CreaccService {
 
     /**
      * EXEC CICS ABEND ABCODE(HNCS) at src/base/cobol_src/CREACC.cbl:595 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHncsL595() {
@@ -159,7 +160,7 @@ public class CreaccService {
 
     /**
      * EXEC CICS ABEND ABCODE(HNCS) at src/base/cobol_src/CREACC.cbl:683 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHncsL683() {
@@ -168,7 +169,7 @@ public class CreaccService {
 
     /**
      * EXEC CICS ABEND ABCODE(HNCS) at src/base/cobol_src/CREACC.cbl:760 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHncsL760() {
@@ -177,7 +178,7 @@ public class CreaccService {
 
     /**
      * EXEC CICS ABEND ABCODE(HWPT) at src/base/cobol_src/CREACC.cbl:1059 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHwptL1059() {

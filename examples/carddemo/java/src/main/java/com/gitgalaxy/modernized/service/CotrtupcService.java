@@ -15,11 +15,12 @@ import com.gitgalaxy.modernized.cics.CicsTask;
 import com.gitgalaxy.modernized.dto.contract.CotrtupcCommarea;
 import com.gitgalaxy.modernized.dto.screen.CtrtupaScreen;
 import com.gitgalaxy.modernized.exception.*;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.TransactionTypeRepository;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of RECEIVE at line 642 (paragraph 1100-RECEIVE-MAP) is never tested
  * TODO: the RESP of SEND at line 1433 (paragraph 3400-SEND-SCREEN) is never tested
  * TODO: the RESP of SEND at line 1684 (paragraph ABEND-ROUTINE) is never tested
@@ -136,14 +137,14 @@ public class CotrtupcService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchCdemoToProgramL457(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
 
     /**
      * EXEC CICS SYNCPOINT at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:453 (paragraph 0000-MAIN).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL453() {
@@ -153,7 +154,7 @@ public class CotrtupcService {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1557 (paragraph 9600-WRITE-PROCESSING).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL1557() {
@@ -163,7 +164,7 @@ public class CotrtupcService {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1606 (paragraph 9700-INSERT-RECORD).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL1606() {
@@ -173,7 +174,7 @@ public class CotrtupcService {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1637 (paragraph 9800-DELETE-PROCESSING).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL1637() {
@@ -183,7 +184,7 @@ public class CotrtupcService {
 
     /**
      * EXEC CICS HANDLE ABEND at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:348 (paragraph 0000-MAIN) routes abends to ABEND-ROUTINE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL348(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL ABEND-ROUTINE at line 348", e);
@@ -192,7 +193,7 @@ public class CotrtupcService {
 
     /**
      * EXEC CICS ABEND ABCODE(ABEND-CODE) at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1695 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendAbendcodeL1695() {

@@ -19,8 +19,8 @@ import com.gitgalaxy.modernized.service.Lgupol01Service;
  * COMMAREA: COMM-AREA (base/src/lgtestp1.cbl, 32500 bytes) -> Lgupol01Dfhcommarea.
  * TODO: callers also pass COMM-AREA (base/src/lgtestp2.cbl, 32500 bytes) at base/src/lgtestp2.cbl:198.
  * TODO: callers also pass COMM-AREA (base/src/lgtestp3.cbl, 32500 bytes) at base/src/lgtestp3.cbl:196.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgupol01")

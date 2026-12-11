@@ -19,21 +19,22 @@ import org.springframework.transaction.PlatformTransactionManager;
 
 /** JCL job BANKDATA (etc/install/base/installjcl/BANKDATA.jcl) as a Spring Batch job (#3622): its steps in JCL order,
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class BankdataJobConfig {
 
-    static final List<Dd> DDS_BANKDAT0 = List.of();
-    static final List<Dd> DDS_BANKDAT1 = List.of();
-    static final List<Dd> DDS_BANKDAT5 = List.of(new Dd("STEPLIB", "@BANK_DBRMLIB@", "SHR", null, null), new Dd("STEPLIB", "@BANK_LOADLIB@", "SHR", null, null), new Dd("STEPLIB", "@DB2_HLQ@.SDSNLOAD", "SHR", null, null), new Dd("VSAM", "@BANK_PREFIX@.CUSTOMER", "SHR", null, null));
+    static final List<Dd> DDS_BANKDAT0 = List.of(Dd.spool("SYSOUT", "*", null), Dd.spool("SYSPRINT", "*", null));
+    static final List<Dd> DDS_BANKDAT1 = List.of(Dd.spool("SYSOUT", "*", null), Dd.spool("SYSPRINT", "*", null));
+    static final List<Dd> DDS_BANKDAT5 = List.of(new Dd("STEPLIB", "@BANK_DBRMLIB@", "SHR", null, null), new Dd("STEPLIB", "@BANK_LOADLIB@", "SHR", null, null), new Dd("STEPLIB", "@DB2_HLQ@.SDSNLOAD", "SHR", null, null), new Dd("VSAM", "@BANK_PREFIX@.CUSTOMER", "SHR", null, null), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSABOUT", "*", null), Dd.spool("SYSDBOUT", "*", null), Dd.spool("DISPLAY", "*", null), Dd.spool("SYSOUT", "*", null), Dd.spool("SYSTSPRT", "*", null));
 
     @Bean
     public Job bankdataJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, BankdataService bankdataService) {
         return new JobBuilder("BANKDATA", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("BANKDAT0", jobRepository)
-                        .tasklet(steps.utility("BANKDAT0", "BANKDAT0", null, null, null, "IDCAMS", "BANKDAT0 runs IDCAMS, which uses more than one IDCAMS command, which the IDCAMS model refuses -- not run as a record copy: a utility step to port"), tx).build())
+                        .tasklet(steps.idcams("BANKDAT0", "BANKDAT0", null, null, null, DDS_BANKDAT0, "  DELETE @BANK_PREFIX@.ABNDFILE\n  SET MAXCC=0\n  DEFINE CLUSTER (NAME(@BANK_PREFIX@.ABNDFILE)-\n                     CYL(6 6) -\n                     KEYS(12 0) -\n                     RECORDSIZE(681 681) -\n                     SHAREOPTIONS(2 3) -\n                     INDEXED -\n                     LOG(NONE) -\n                     REUSE -\n                     FREESPACE(3 3))-\n            DATA (NAME(@BANK_PREFIX@.ABNDFLE.DATA) -\n                 ) -\n            INDEX (NAME(@BANK_PREFIX@.ABNDFILE.INDEX) -\n                 )"), tx).build())
                 .next(new StepBuilder("BANKDAT1", jobRepository)
-                        .tasklet(steps.utility("BANKDAT1", "BANKDAT1", null, null, null, "IDCAMS", "BANKDAT1 runs IDCAMS, which uses more than one IDCAMS command, which the IDCAMS model refuses -- not run as a record copy: a utility step to port"), tx).build())
+                        .tasklet(steps.idcams("BANKDAT1", "BANKDAT1", null, null, null, DDS_BANKDAT1, "  DELETE @BANK_PREFIX@.CUSTOMER\n  SET MAXCC=0\n   DEFINE CLUSTER (NAME(@BANK_PREFIX@.CUSTOMER)-\n                      CYL(50 50) -\n                      KEYS(16 4) -\n                      RECORDSIZE(259,259) -\n                      SHAREOPTIONS(2 3) -\n                      INDEXED -\n                       -\n                      LOG(UNDO) -\n                       -\n                       -\n                     ) -\n             DATA (NAME(@BANK_PREFIX@.CUSTOMER.DATA) -\n                  ) -\n             INDEX (NAME(@BANK_PREFIX@.CUSTOMER.INDEX) -\n                  )"), tx).build())
                 .next(new StepBuilder("BANKDAT5", jobRepository)
                         .tasklet(steps.utility("BANKDAT5", "BANKDAT5", null, null, null, "BANKDATA", "BANKDAT5 runs BANKDATA through IKJEFT01, which uses the DSN operand 'SYSTEM(@DB2_SUBSYSTE' (a TSO / DSN subcommand the oracle has no model of), which the IKJEFT01 model refuses -- not run: a utility step to port"), tx).build())
                 .build();

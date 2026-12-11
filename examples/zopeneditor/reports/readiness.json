@@ -7,232 +7,167 @@
       "2": 0,
       "3": 0,
       "4": 0,
-      "none": 5
+      "none": 2
     },
     "mixed": 0,
-    "programs": 5,
+    "programs": 2,
     "tells": {}
   },
   "features": {
     "compile_options": {
       "ARITH: COMPAT": {
-        "count": 5,
+        "count": 2,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "INTDATE: ANSI": {
-        "count": 5,
+        "count": 2,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "NUMPROC: NOPFD": {
-        "count": 5,
+        "count": 2,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "TRUNC: STD": {
-        "count": 5,
+        "count": 2,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       }
     },
     "data_types": {
       "BINARY": {
-        "count": 5,
+        "count": 2,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "EDITED": {
-        "count": 12,
+        "count": 3,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "PACKED": {
-        "count": 51,
+        "count": 17,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       }
     },
     "statements": {
       "ACCEPT": {
-        "count": 12,
+        "count": 4,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "ARITH": {
-        "count": 25,
+        "count": 7,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "CALL": {
-        "count": 3,
+        "count": 1,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "CLOSE": {
-        "count": 9,
+        "count": 3,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "COMPUTE": {
-        "count": 36,
+        "count": 15,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "CONTINUE": {
-        "count": 11,
-        "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
-        ]
-      },
-      "DISPLAY": {
-        "count": 36,
-        "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
-        ]
-      },
-      "EVALUATE": {
-        "count": 24,
-        "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
-        ]
-      },
-      "GOBACK": {
         "count": 5,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
+        ]
+      },
+      "DISPLAY": {
+        "count": 12,
+        "programs": [
+          "COBOL/SAM1.cbl"
+        ]
+      },
+      "EVALUATE": {
+        "count": 10,
+        "programs": [
+          "COBOL/SAM1.cbl",
+          "COBOL/SAM2.cbl"
+        ]
+      },
+      "GOBACK": {
+        "count": 2,
+        "programs": [
+          "COBOL/SAM1.cbl",
+          "COBOL/SAM2.cbl"
         ]
       },
       "IF": {
-        "count": 70,
+        "count": 25,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
-        ]
-      },
-      "INITIALIZE": {
-        "count": 1,
-        "programs": [
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "MOVE": {
-        "count": 243,
+        "count": 83,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "OPEN": {
-        "count": 3,
+        "count": 1,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "PERFORM": {
-        "count": 100,
+        "count": 35,
         "programs": [
           "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "COBOL/SAM2.cbl",
-          "multiroot/sam/SAM1.cbl",
-          "multiroot/sam/SAM2.cbl"
+          "COBOL/SAM2.cbl"
         ]
       },
       "READ": {
-        "count": 6,
+        "count": 2,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "WRITE": {
-        "count": 32,
+        "count": 9,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       },
       "unknown": {
-        "count": 19,
+        "count": 6,
         "programs": [
-          "COBOL/SAM1.cbl",
-          "COBOL/SAM1LIB.cbl",
-          "multiroot/sam/SAM1.cbl"
+          "COBOL/SAM1.cbl"
         ]
       }
     }
@@ -255,40 +190,7 @@
       "era": null,
       "kind": "cobol",
       "mixed": false,
-      "name": "COBOL/SAM1LIB.cbl",
-      "refusal": "CopyAmbiguous",
-      "status": "parsed",
-      "tells": [],
-      "translation": "refused"
-    },
-    {
-      "earliest": null,
-      "era": null,
-      "kind": "cobol",
-      "mixed": false,
       "name": "COBOL/SAM2.cbl",
-      "refusal": "CopyAmbiguous",
-      "status": "parsed",
-      "tells": [],
-      "translation": "refused"
-    },
-    {
-      "earliest": null,
-      "era": null,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "multiroot/sam/SAM1.cbl",
-      "refusal": "CopyAmbiguous",
-      "status": "parsed",
-      "tells": [],
-      "translation": "refused"
-    },
-    {
-      "earliest": null,
-      "era": null,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "multiroot/sam/SAM2.cbl",
       "refusal": "CopyAmbiguous",
       "status": "parsed",
       "tells": [],
@@ -301,25 +203,25 @@
     "ranked": [
       {
         "one_away": 0,
-        "only": 5,
+        "only": 2,
         "only_by_era": {
-          "none": 5
+          "none": 2
         },
         "rule": "refused: CopyAmbiguous",
-        "touched": 5
+        "touched": 2
       }
     ]
   },
   "schema": "gitgalaxy-assess/1",
-  "tool_version": "2.4.9.dev334+gacd547e89.d20260901",
+  "tool_version": "2.9.2.dev492+gfaea7488f",
   "totals": {
     "assembler_members": 0,
-    "parsed": 5,
-    "programs": 5,
+    "parsed": 2,
+    "programs": 2,
     "refused_by_family": 0,
     "translation": {
       "holes": 0,
-      "refused": 5,
+      "refused": 2,
       "whole": 0
     },
     "unparsed": 0

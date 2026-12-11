@@ -18,8 +18,8 @@ import com.gitgalaxy.modernized.service.InqaccService;
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: INQACC-COMMAREA (src/base/cobol_copy/INQACC.cpy, 103 bytes) -> InqaccDfhcommarea.
  * TODO: callers also pass DFHCOMMAREA (src/base/cobol_src/BNK1UAC.cbl, 103 bytes) at src/base/cobol_src/BNK1UAC.cbl:767.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/inqacc")

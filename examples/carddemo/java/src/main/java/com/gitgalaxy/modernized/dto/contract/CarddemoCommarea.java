@@ -25,7 +25,7 @@ import java.math.BigDecimal;
  * Bytes 0-159 of the COMMAREA Cotrtlic reads: MOVE DFHCOMMAREA(1:LENGTH OF CARDDEMO-COMMAREA) at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:527.
  * Bytes 0-159 of the COMMAREA Cotrtupc reads: MOVE DFHCOMMAREA(1:LENGTH OF CARDDEMO-COMMAREA) at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:376.
  * Bytes 0-159 of the COMMAREA Cousr01c reads: MOVE DFHCOMMAREA(1:EIBCALEN) at app/cbl/COUSR01C.cbl:82.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

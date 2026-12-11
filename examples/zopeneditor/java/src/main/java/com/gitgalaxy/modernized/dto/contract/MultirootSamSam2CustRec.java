@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * COBOL record CUST-REC (multiroot/sam/SAM2.cbl), 387 bytes, from GitGalaxy's verified skeleton.
  * USING parameter 1 of MultirootSamSam2.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

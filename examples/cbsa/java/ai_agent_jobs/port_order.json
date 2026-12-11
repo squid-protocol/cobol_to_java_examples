@@ -1,6 +1,6 @@
 [
   {
-    "blast_radius": 9.058,
+    "blast_radius": 9.053,
     "callers": 23,
     "calls": 1,
     "file": "src/base/cobol_src/ABNDPROC.cbl",
@@ -9,7 +9,7 @@
     "ticket": "ABNDPROC_port_ticket.md"
   },
   {
-    "blast_radius": 2.122,
+    "blast_radius": 2.121,
     "callers": 4,
     "calls": 5,
     "file": "src/base/cobol_src/INQCUST.cbl",
@@ -18,7 +18,7 @@
     "ticket": "INQCUST_port_ticket.md"
   },
   {
-    "blast_radius": 2.087,
+    "blast_radius": 2.086,
     "callers": 3,
     "calls": 9,
     "file": "src/base/cobol_src/INQACCCU.cbl",
@@ -27,7 +27,7 @@
     "ticket": "INQACCCU_port_ticket.md"
   },
   {
-    "blast_radius": 2.118,
+    "blast_radius": 2.117,
     "callers": 2,
     "calls": 6,
     "file": "src/base/cobol_src/INQACC.cbl",
@@ -36,7 +36,7 @@
     "ticket": "INQACC_port_ticket.md"
   },
   {
-    "blast_radius": 1.903,
+    "blast_radius": 1.902,
     "callers": 2,
     "calls": 9,
     "file": "src/base/cobol_src/DELACC.cbl",
@@ -45,7 +45,7 @@
     "ticket": "DELACC_port_ticket.md"
   },
   {
-    "blast_radius": 2.974,
+    "blast_radius": 2.972,
     "callers": 1,
     "calls": 2,
     "file": "src/base/cobol_src/GETSCODE.cbl",
@@ -54,7 +54,7 @@
     "ticket": "GETSCODE_port_ticket.md"
   },
   {
-    "blast_radius": 2.834,
+    "blast_radius": 2.832,
     "callers": 1,
     "calls": 6,
     "file": "src/base/cobol_src/BANKDATA.cbl",
@@ -63,7 +63,7 @@
     "ticket": "BANKDATA_port_ticket.md"
   },
   {
-    "blast_radius": 2.183,
+    "blast_radius": 2.182,
     "callers": 1,
     "calls": 1,
     "file": "src/base/cobol_src/GETCOMPY.cbl",
@@ -72,7 +72,7 @@
     "ticket": "GETCOMPY_port_ticket.md"
   },
   {
-    "blast_radius": 1.966,
+    "blast_radius": 1.965,
     "callers": 1,
     "calls": 14,
     "file": "src/base/cobol_src/CREACC.cbl",
@@ -81,7 +81,7 @@
     "ticket": "CREACC_port_ticket.md"
   },
   {
-    "blast_radius": 1.966,
+    "blast_radius": 1.965,
     "callers": 1,
     "calls": 8,
     "file": "src/base/cobol_src/CRECUST.cbl",
@@ -90,7 +90,7 @@
     "ticket": "CRECUST_port_ticket.md"
   },
   {
-    "blast_radius": 1.966,
+    "blast_radius": 1.965,
     "callers": 1,
     "calls": 8,
     "file": "src/base/cobol_src/DBCRFUN.cbl",
@@ -99,7 +99,7 @@
     "ticket": "DBCRFUN_port_ticket.md"
   },
   {
-    "blast_radius": 1.966,
+    "blast_radius": 1.965,
     "callers": 1,
     "calls": 8,
     "file": "src/base/cobol_src/XFRFUN.cbl",
@@ -108,7 +108,7 @@
     "ticket": "XFRFUN_port_ticket.md"
   },
   {
-    "blast_radius": 1.857,
+    "blast_radius": 1.856,
     "callers": 1,
     "calls": 5,
     "file": "src/base/cobol_src/UPDACC.cbl",
@@ -117,7 +117,7 @@
     "ticket": "UPDACC_port_ticket.md"
   },
   {
-    "blast_radius": 1.695,
+    "blast_radius": 1.694,
     "callers": 1,
     "calls": 13,
     "file": "src/base/cobol_src/DELCUS.cbl",
@@ -126,7 +126,7 @@
     "ticket": "DELCUS_port_ticket.md"
   },
   {
-    "blast_radius": 1.695,
+    "blast_radius": 1.694,
     "callers": 1,
     "calls": 4,
     "file": "src/base/cobol_src/UPDCUST.cbl",
@@ -135,7 +135,7 @@
     "ticket": "UPDCUST_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/ACCTCTRL.cbl",
@@ -144,7 +144,7 @@
     "ticket": "ACCTCTRL_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/BNK1CAC.cbl",
@@ -153,7 +153,7 @@
     "ticket": "BNK1CAC_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 4,
     "file": "src/base/cobol_src/BNK1CCA.cbl",
@@ -162,7 +162,7 @@
     "ticket": "BNK1CCA_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/BNK1CCS.cbl",
@@ -171,7 +171,7 @@
     "ticket": "BNK1CCS_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/BNK1CRA.cbl",
@@ -180,7 +180,7 @@
     "ticket": "BNK1CRA_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 5,
     "file": "src/base/cobol_src/BNK1DAC.cbl",
@@ -189,7 +189,7 @@
     "ticket": "BNK1DAC_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 8,
     "file": "src/base/cobol_src/BNK1DCS.cbl",
@@ -198,7 +198,7 @@
     "ticket": "BNK1DCS_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/BNK1TFN.cbl",
@@ -207,7 +207,7 @@
     "ticket": "BNK1TFN_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 4,
     "file": "src/base/cobol_src/BNK1UAC.cbl",
@@ -216,7 +216,7 @@
     "ticket": "BNK1UAC_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 2,
     "file": "src/base/cobol_src/BNKMENU.cbl",
@@ -225,7 +225,7 @@
     "ticket": "BNKMENU_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/CRDTAGY1.cbl",
@@ -234,7 +234,7 @@
     "ticket": "CRDTAGY1_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/CRDTAGY2.cbl",
@@ -243,7 +243,7 @@
     "ticket": "CRDTAGY2_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/CRDTAGY3.cbl",
@@ -252,7 +252,7 @@
     "ticket": "CRDTAGY3_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/CRDTAGY4.cbl",
@@ -261,7 +261,7 @@
     "ticket": "CRDTAGY4_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/CRDTAGY5.cbl",
@@ -270,7 +270,7 @@
     "ticket": "CRDTAGY5_port_ticket.md"
   },
   {
-    "blast_radius": 1.532,
+    "blast_radius": 1.531,
     "callers": 0,
     "calls": 3,
     "file": "src/base/cobol_src/CUSTCTRL.cbl",

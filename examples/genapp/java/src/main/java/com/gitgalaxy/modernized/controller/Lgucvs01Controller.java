@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Lgucvs01Service;
  * CICS program LGUCVS01 (base/src/lgucvs01.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: DFHCOMMAREA (base/src/lgucdb01.cbl, 32500 bytes) -> Lgucvs01Dfhcommarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgucvs01")

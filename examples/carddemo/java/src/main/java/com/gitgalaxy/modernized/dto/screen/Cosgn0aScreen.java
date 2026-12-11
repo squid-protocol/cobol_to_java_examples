@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map COSGN0A of mapset COSGN00 (app/bms/COSGN00.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COSGN00C.cbl:151; RECEIVE at app/cbl/COSGN00C.cbl:110.
  * One property per named field (symbolic map COSGN0AI / COSGN0AO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

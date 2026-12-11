@@ -56,8 +56,8 @@ import com.gitgalaxy.modernized.service.LgstsqService;
  * TODO: callers also pass ERROR-MSG (base/src/lgupdb01.cbl, 87 bytes) at base/src/lgupdb01.cbl:515.
  * TODO: callers also pass ERROR-MSG (base/src/lgupol01.cbl, 45 bytes) at base/src/lgupol01.cbl:181.
  * TODO: callers also pass ERROR-MSG (base/src/lgupvs01.cbl, 101 bytes) at base/src/lgupvs01.cbl:187.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgstsq")

@@ -29,7 +29,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * WRITE at line 1775 tests DISABLED,DUPREC,ILLOGIC,INVREQ,IOERR,ISCINVREQ,LENGERR,NORMAL,NOSPACE,NOTAUTH,NOTFND,NOTOPEN,SYSIDERR
  * Screens (#3619): none resolved.
  * TODO: SEND MAP S0013H (mapset S0013H3) at src/R0019H31.pli:389: no single BMS source defines it (candidates: none in the repository)
@@ -151,7 +151,7 @@ public class R0019h31Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H31.pli:299 (paragraph R0019H) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL299(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 299", e);
@@ -160,7 +160,7 @@ public class R0019h31Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H31.pli:372 (paragraph R0019H) routes NOTFND to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL372(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND at line 372", e);
@@ -169,7 +169,7 @@ public class R0019h31Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H31.pli:372 (paragraph R0019H) routes ENDFILE to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL372(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND at line 372", e);
@@ -178,7 +178,7 @@ public class R0019h31Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H31.pli:548 (paragraph R0019H) routes EXPIRED to EXPIRED.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionExpiredL548(CicsConditionException e) {
         log.info("HANDLE CONDITION EXPIRED LABEL EXPIRED at line 548", e);
@@ -187,7 +187,7 @@ public class R0019h31Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H31.pli:721 (paragraph R0019H) routes ERROR to F999.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL721(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL F999 at line 721", e);
@@ -196,7 +196,7 @@ public class R0019h31Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H31.pli:967 (paragraph R0019H) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL967(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 967", e);
@@ -205,7 +205,7 @@ public class R0019h31Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H31.pli:1815 (paragraph P999_SLUTT) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1815(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1815", e);

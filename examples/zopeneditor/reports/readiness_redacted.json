@@ -7,232 +7,167 @@
       "2": 0,
       "3": 0,
       "4": 0,
-      "none": 5
+      "none": 2
     },
     "mixed": 0,
-    "programs": 5,
+    "programs": 2,
     "tells": {}
   },
   "features": {
     "compile_options": {
       "ARITH: COMPAT": {
-        "count": 5,
+        "count": 2,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "INTDATE: ANSI": {
-        "count": 5,
+        "count": 2,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "NUMPROC: NOPFD": {
-        "count": 5,
+        "count": 2,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "TRUNC: STD": {
-        "count": 5,
+        "count": 2,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       }
     },
     "data_types": {
       "BINARY": {
-        "count": 5,
+        "count": 2,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "EDITED": {
-        "count": 12,
+        "count": 3,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "PACKED": {
-        "count": 51,
+        "count": 17,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       }
     },
     "statements": {
       "ACCEPT": {
-        "count": 12,
+        "count": 4,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "ARITH": {
-        "count": 25,
+        "count": 7,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "CALL": {
-        "count": 3,
+        "count": 1,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "CLOSE": {
-        "count": 9,
+        "count": 3,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "COMPUTE": {
-        "count": 36,
+        "count": 15,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "CONTINUE": {
-        "count": 11,
+        "count": 5,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "DISPLAY": {
-        "count": 36,
+        "count": 12,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "EVALUATE": {
-        "count": 24,
+        "count": 10,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "GOBACK": {
-        "count": 5,
+        "count": 2,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "IF": {
-        "count": 70,
+        "count": 25,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
-        ]
-      },
-      "INITIALIZE": {
-        "count": 1,
-        "programs": [
-          "P-755838cb057e"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "MOVE": {
-        "count": 243,
+        "count": 83,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "OPEN": {
-        "count": 3,
+        "count": 1,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "PERFORM": {
-        "count": 100,
+        "count": 35,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-4d8b02d17cf4",
-          "P-755838cb057e",
-          "P-f6dd847bf789"
+          "P-72d94d2dfef6",
+          "P-ee4c96099ed7"
         ]
       },
       "READ": {
-        "count": 6,
+        "count": 2,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "WRITE": {
-        "count": 32,
+        "count": 9,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       },
       "unknown": {
-        "count": 19,
+        "count": 6,
         "programs": [
-          "P-3951e7198794",
-          "P-43f37dd7080a",
-          "P-755838cb057e"
+          "P-72d94d2dfef6"
         ]
       }
     }
@@ -244,7 +179,7 @@
       "era": null,
       "kind": "cobol",
       "mixed": false,
-      "name": "P-3951e7198794",
+      "name": "P-72d94d2dfef6",
       "refusal": "CopyAmbiguous",
       "status": "parsed",
       "tells": [],
@@ -255,40 +190,7 @@
       "era": null,
       "kind": "cobol",
       "mixed": false,
-      "name": "P-43f37dd7080a",
-      "refusal": "CopyAmbiguous",
-      "status": "parsed",
-      "tells": [],
-      "translation": "refused"
-    },
-    {
-      "earliest": null,
-      "era": null,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "P-4d8b02d17cf4",
-      "refusal": "CopyAmbiguous",
-      "status": "parsed",
-      "tells": [],
-      "translation": "refused"
-    },
-    {
-      "earliest": null,
-      "era": null,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "P-755838cb057e",
-      "refusal": "CopyAmbiguous",
-      "status": "parsed",
-      "tells": [],
-      "translation": "refused"
-    },
-    {
-      "earliest": null,
-      "era": null,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "P-f6dd847bf789",
+      "name": "P-ee4c96099ed7",
       "refusal": "CopyAmbiguous",
       "status": "parsed",
       "tells": [],
@@ -301,25 +203,25 @@
     "ranked": [
       {
         "one_away": 0,
-        "only": 5,
+        "only": 2,
         "only_by_era": {
-          "none": 5
+          "none": 2
         },
         "rule": "refused: CopyAmbiguous",
-        "touched": 5
+        "touched": 2
       }
     ]
   },
   "schema": "gitgalaxy-assess/1",
-  "tool_version": "2.4.9.dev334+gacd547e89.d20260901",
+  "tool_version": "2.9.2.dev492+gfaea7488f",
   "totals": {
     "assembler_members": 0,
-    "parsed": 5,
-    "programs": 5,
+    "parsed": 2,
+    "programs": 2,
     "refused_by_family": 0,
     "translation": {
       "holes": 0,
-      "refused": 5,
+      "refused": 2,
       "whole": 0
     },
     "unparsed": 0

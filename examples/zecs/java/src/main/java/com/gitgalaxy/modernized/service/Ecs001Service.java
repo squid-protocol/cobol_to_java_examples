@@ -15,7 +15,7 @@ import com.gitgalaxy.modernized.cics.CicsTask;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * RECEIVE at line 99 tests NORMAL
  * WEB at line 191 tests NORMAL
  * WEB at line 259 tests NORMAL

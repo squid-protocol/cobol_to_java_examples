@@ -148,7 +148,7 @@ public class R001hl21Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001HL21.pli:346 (paragraph R0019H) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL346(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 346", e);
@@ -157,7 +157,7 @@ public class R001hl21Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001HL21.pli:422 (paragraph R0019H) routes NOTFND to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL422(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND at line 422", e);
@@ -166,7 +166,7 @@ public class R001hl21Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001HL21.pli:422 (paragraph R0019H) routes ENDFILE to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL422(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND at line 422", e);
@@ -175,7 +175,7 @@ public class R001hl21Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001HL21.pli:605 (paragraph R0019H) routes EXPIRED to EXPIRED.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionExpiredL605(CicsConditionException e) {
         log.info("HANDLE CONDITION EXPIRED LABEL EXPIRED at line 605", e);
@@ -184,7 +184,7 @@ public class R001hl21Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001HL21.pli:780 (paragraph R0019H) routes ERROR to F999.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL780(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL F999 at line 780", e);
@@ -193,7 +193,7 @@ public class R001hl21Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001HL21.pli:1556 (paragraph P999_SLUTT) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1556(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1556", e);
@@ -202,7 +202,7 @@ public class R001hl21Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001HL21.pli:1670 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1670() {

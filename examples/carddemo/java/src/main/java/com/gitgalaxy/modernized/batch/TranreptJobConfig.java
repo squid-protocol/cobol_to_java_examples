@@ -8,6 +8,7 @@
 package com.gitgalaxy.modernized.batch;
 
 import com.gitgalaxy.modernized.service.Cbtrn03cService;
+import com.gitgalaxy.modernized.service.DfsortStepTranreptStep05rService;
 import java.util.List;
 import org.springframework.batch.core.Job;
 import org.springframework.batch.core.job.builder.JobBuilder;
@@ -28,23 +29,24 @@ import org.springframework.transaction.PlatformTransactionManager;
  *  Dataset flow: reads AWS.M2.CARDDEMO.TRANSACT.BKUP (step STEP05R), produced by samples/jcl/REPRTEST.jcl step PRC001.
  *  Dataset flow: reads AWS.M2.CARDDEMO.TRANSACT.DALY (step STEP10R), produced by app/proc/TRANREPT.prc step STEP05R.
  *  Dataset flow: reads AWS.M2.CARDDEMO.TRANSACT.DALY (step STEP10R), produced by samples/jcl/SORTTEST.jcl step STEP05R.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class TranreptJobConfig {
 
-    static final List<Dd> DDS_STEP05R_PRC001 = List.of(new Dd("SYSIN", "&CNTLLIB(REPROCT)", "SHR", null, null));
-    static final List<Dd> DDS_STEP05R = List.of(new Dd("SORTIN", "AWS.M2.CARDDEMO.TRANSACT.BKUP", "SHR", null, "+1"), new Dd("SORTOUT", "AWS.M2.CARDDEMO.TRANSACT.DALY", "NEW", "CATLG", "+1"));
-    static final List<Dd> DDS_STEP10R = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("TRANFILE", "AWS.M2.CARDDEMO.TRANSACT.DALY", "SHR", null, "+1"), new Dd("CARDXREF", "AWS.M2.CARDDEMO.CARDXREF.VSAM.KSDS", "SHR", null, null), new Dd("TRANTYPE", "AWS.M2.CARDDEMO.TRANTYPE.VSAM.KSDS", "SHR", null, null), new Dd("TRANCATG", "AWS.M2.CARDDEMO.TRANCATG.VSAM.KSDS", "SHR", null, null), new Dd("DATEPARM", "AWS.M2.CARDDEMO.DATEPARM", "SHR", null, null), new Dd("TRANREPT", "AWS.M2.CARDDEMO.TRANREPT", "NEW", "CATLG", "+1"));
+    static final List<Dd> DDS_STEP05R_PRC001 = List.of(Dd.spool("SYSPRINT", "*", null), new Dd("FILEIN", "AWS.M2.CARDDEMO.TRANSACT.VSAM.KSDS", "SHR", null, null), new Dd("FILEOUT", "AWS.M2.CARDDEMO.TRANSACT.BKUP", "NEW", "CATLG", "+1").onAbend("DELETE"), new Dd("SYSIN", "AWS.M2.CARDDEMO.CNTL(REPROCT)", "SHR", null, null));
+    static final List<Dd> DDS_STEP05R = List.of(new Dd("SORTIN", "AWS.M2.CARDDEMO.TRANSACT.BKUP", "SHR", null, "+1"), Dd.spool("SYSOUT", "*", null), new Dd("SORTOUT", "AWS.M2.CARDDEMO.TRANSACT.DALY", "NEW", "CATLG", "+1").onAbend("DELETE"));
+    static final List<Dd> DDS_STEP10R = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), Dd.spool("SYSOUT", "*", null), Dd.spool("SYSPRINT", "*", null), new Dd("TRANFILE", "AWS.M2.CARDDEMO.TRANSACT.DALY", "SHR", null, "+1"), new Dd("CARDXREF", "AWS.M2.CARDDEMO.CARDXREF.VSAM.KSDS", "SHR", null, null), new Dd("TRANTYPE", "AWS.M2.CARDDEMO.TRANTYPE.VSAM.KSDS", "SHR", null, null), new Dd("TRANCATG", "AWS.M2.CARDDEMO.TRANCATG.VSAM.KSDS", "SHR", null, null), new Dd("DATEPARM", "AWS.M2.CARDDEMO.DATEPARM", "SHR", null, null), new Dd("TRANREPT", "AWS.M2.CARDDEMO.TRANREPT", "NEW", "CATLG", "+1").onAbend("DELETE"));
 
     @Bean
-    public Job tranreptJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, Cbtrn03cService cbtrn03cService) {
+    public Job tranreptJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, Cbtrn03cService cbtrn03cService, DfsortStepTranreptStep05rService dfsortStepTranreptStep05rService) {
         return new JobBuilder("TRANREPT", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("STEP05R.PRC001", jobRepository)
                         .tasklet(steps.utility("STEP05R.PRC001", "STEP05R.PRC001", null, null, null, "IDCAMS", "STEP05R.PRC001 runs IDCAMS, which its SYSIN is a dataset of control statements (not read) -- not run as a record copy: a utility step to port"), tx).build())
                 .next(new StepBuilder("STEP05R", jobRepository)
-                        .tasklet(steps.utility("STEP05R", "STEP05R", null, null, null, "SORT", "STEP05R runs SORT, which is a DFSORT SORT the model lowers, but the job facts carry no record length (LRECL) to lower it -- not run: a utility step to port"), tx).build())
+                        .tasklet(steps.dropping(steps.program("STEP05R", "STEP05R", null, null, null, () -> dfsortStepTranreptStep05rService.runBatch(DDS_STEP05R, null)), DDS_STEP05R), tx).build())
                 .next(new StepBuilder("STEP10R", jobRepository)
-                        .tasklet(steps.program("STEP10R", "STEP10R", null, null, null, () -> cbtrn03cService.runBatch(DDS_STEP10R, null)), tx).build())
+                        .tasklet(steps.dropping(steps.program("STEP10R", "STEP10R", null, null, null, () -> cbtrn03cService.runBatch(DDS_STEP10R, null)), DDS_STEP10R), tx).build())
                 .build();
     }
 }

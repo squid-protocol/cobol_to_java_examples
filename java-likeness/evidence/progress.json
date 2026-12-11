@@ -1,0 +1,2335 @@
+{
+ "commit": "929158cf0",
+ "components": {
+  "capabilities": {
+   "groups": [
+    "COBOL language",
+    "Code pages and national text",
+    "CICS",
+    "Data and messaging",
+    "Batch",
+    "Other languages"
+   ],
+   "register": {
+    "entries": 154,
+    "refused": 74
+   },
+   "rows": [
+    {
+     "done": 62,
+     "found": "",
+     "group": "COBOL language",
+     "have": "statements, numerics, editing, functions, files",
+     "name": "Statements and data",
+     "note": "",
+     "of": 110,
+     "state": "partial",
+     "unit": "rules match IBM"
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "COBOL language",
+     "have": "8 tables, 71 rules, 153 test vectors, 162 matrix cells",
+     "name": "Runtime spec tables",
+     "note": "part of the rules above: depth, not extra rules",
+     "of": null,
+     "state": "works",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "Gap found by Blind 1: 28 of 29 first-contact misses were copybooks (#8074, #8111)",
+     "group": "COBOL language",
+     "have": "17 member layouts the engine and translator both resolve",
+     "name": "Copybook search",
+     "note": "extensionless and program-extension members, lowercase, nested COPY, OF library, deep directories",
+     "of": null,
+     "state": "works",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "Gap found by the census rehearsal: 2 programs needed it (#7524)",
+     "group": "COBOL language",
+     "have": "translated from IBM's text; GnuCOBOL has no JSON, so no oracle backs it (register X77: ASSUMED)",
+     "name": "JSON GENERATE / PARSE",
+     "note": "",
+     "of": null,
+     "state": "partial",
+     "unit": ""
+    },
+    {
+     "done": 20,
+     "found": "",
+     "group": "Code pages and national text",
+     "have": "15 single-byte national pages, 5 double-byte",
+     "name": "EBCDIC code pages",
+     "note": "US, European, Arabic, Hebrew, Greek, Turkish; Japanese, Chinese, Korean",
+     "of": 20,
+     "state": "works",
+     "unit": "in the Java too"
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Code pages and national text",
+     "have": "10 source dialects in 7 EBCDIC pages",
+     "name": "Cultural dialects",
+     "note": "comma decimal point, pound / euro / rupee signs, lakh grouping, rounding, Lilian dates; 0 failing cells (Cultural Gauntlet)",
+     "of": null,
+     "state": "works",
+     "unit": ""
+    },
+    {
+     "done": 15,
+     "found": "",
+     "group": "Code pages and national text",
+     "have": "members as raw exported mainframe bytes",
+     "name": "Multicultural test estate",
+     "note": "EBCDIC incl. Arabic and Japanese DBCS, Shift-JIS, UTF-8 with and without BOM",
+     "of": 15,
+     "state": "works",
+     "unit": "traps read right"
+    },
+    {
+     "done": 60,
+     "found": "",
+     "group": "CICS",
+     "have": "programs in the burned estates",
+     "name": "Commands the estates use",
+     "note": "",
+     "of": 68,
+     "state": "partial",
+     "unit": "modelled on both runtimes"
+    },
+    {
+     "done": 107,
+     "found": "",
+     "group": "CICS",
+     "have": "every command IBM's reference lists",
+     "name": "All CICS commands",
+     "note": "",
+     "of": 257,
+     "state": "partial",
+     "unit": "modelled; the rest refused by name"
+    },
+    {
+     "done": 981,
+     "found": "",
+     "group": "CICS",
+     "have": "177 refused by name",
+     "name": "Command options",
+     "note": "",
+     "of": 1158,
+     "state": "partial",
+     "unit": "accepted"
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "CICS",
+     "have": "FCT, PCT, PPT, DCT, TST, SIT, SRT, JCT, TCT, MCT, PLT, DSNCRCT",
+     "name": "Macro resource tables",
+     "note": "12 tables read into the resource map; not run",
+     "of": null,
+     "state": "extract",
+     "unit": ""
+    },
+    {
+     "done": 12,
+     "found": "Tested by Blind 1: its 17 SQL statements all translated at first contact; the rest pinned (#8075, #8146)",
+     "group": "Data and messaging",
+     "have": "8 verbs refused by name",
+     "name": "Db2 embedded SQL",
+     "note": "18 more IBM statement keywords, beyond the modelled ones, each refused by name, never dropped",
+     "of": 14,
+     "state": "partial",
+     "unit": "rules match IBM"
+    },
+    {
+     "done": 13,
+     "found": "",
+     "group": "Data and messaging",
+     "have": "date, time and condition services",
+     "name": "LE callable services",
+     "note": "",
+     "of": 21,
+     "state": "partial",
+     "unit": "rules match IBM"
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Data and messaging",
+     "have": "keyed read, write and browse, in 16 equivalence cases",
+     "name": "VSAM KSDS",
+     "note": "",
+     "of": null,
+     "state": "works",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Data and messaging",
+     "have": "keyed access through a path",
+     "name": "VSAM alternate index",
+     "note": "",
+     "of": null,
+     "state": "partial",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Data and messaging",
+     "have": "browse by relative byte address under CICS",
+     "name": "VSAM ESDS",
+     "note": "",
+     "of": null,
+     "state": "partial",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Data and messaging",
+     "have": "relative record access",
+     "name": "VSAM RRDS",
+     "note": "refused by name, not missing",
+     "of": null,
+     "state": "refused",
+     "unit": ""
+    },
+    {
+     "done": 5,
+     "found": "",
+     "group": "Data and messaging",
+     "have": "0 of 7 rules match IBM; CICS calls only",
+     "name": "IBM MQ",
+     "note": "",
+     "of": 25,
+     "state": "partial",
+     "unit": "calls modelled"
+    },
+    {
+     "done": 3,
+     "found": "",
+     "group": "Data and messaging",
+     "have": "calls run on our own model, so no rule matches yet",
+     "name": "IMS DL/I",
+     "note": "",
+     "of": 16,
+     "state": "partial",
+     "unit": "rules match IBM"
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Batch",
+     "have": "SORT, MERGE, COPY, INCLUDE, OMIT, OUTREC; 4 key formats",
+     "name": "DFSORT",
+     "note": "6 sort equivalence cases",
+     "of": null,
+     "state": "partial",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Batch",
+     "have": "REPRO and plain copies; other commands refused",
+     "name": "IDCAMS, IEBGENER",
+     "note": "",
+     "of": null,
+     "state": "partial",
+     "unit": ""
+    },
+    {
+     "done": 184,
+     "found": "",
+     "group": "Batch",
+     "have": "run or bypass per step (COND), CardDemo's 8 COND jobs: 34 of 34 answers",
+     "name": "JCL step flow",
+     "note": "answers written from IBM's manuals before the evaluator ran; plus 56 ASSUMED scenarios (a stated assumption, not IBM text), 56 reproduced",
+     "of": 184,
+     "state": "works",
+     "unit": "IBM-written scenarios"
+    },
+    {
+     "done": 102,
+     "found": "",
+     "group": "Batch",
+     "have": "dataflow/scenarios.json: 6 of 6 agree (file has 7); fixture/scenarios.json: 8 of 8 agree (file has 14); gdg/scenarios.json: 18 of 20 agree (file has 67); proc/scenarios.json: 15 of 15 agree (file has 46); restart/scenarios.json: 21 of 21 agree (file has 25); carddemo/scenarios.json: 34 of 34 agree (file has 34); 170 scenarios in 12 answer files not run on the box",
+     "name": "JCL on MVS 3.8J (tier 2)",
+     "note": "not checked on 3.8J: IF / THEN / ELSE, JCLLIB, INCLUDE, SET, modern DFSORT / ICETOOL, Enterprise COBOL, CICS",
+     "of": 104,
+     "state": "works",
+     "unit": "scenarios agreeing on the box"
+    },
+    {
+     "done": 8,
+     "found": "",
+     "group": "Batch",
+     "have": "151 jobs read in 222 JCL members; 20 depend on COND / IF",
+     "name": "JCL in the real codebases",
+     "note": "sizes recorded from the pinned corpora (estate_size.py)",
+     "of": 20,
+     "state": "partial",
+     "unit": "COND jobs answer-checked"
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Batch",
+     "have": "38 multi-step job case",
+     "name": "JCL job execution",
+     "note": "the programs' steps are wired by the case, not yet run from the JCL",
+     "of": null,
+     "state": "partial",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Other languages",
+     "have": "21 opcodes, the zECS subset",
+     "name": "HLASM assembler",
+     "note": "",
+     "of": null,
+     "state": "partial",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Other languages",
+     "have": "SEND MAP, RECEIVE MAP",
+     "name": "BMS maps",
+     "note": "",
+     "of": null,
+     "state": "works",
+     "unit": ""
+    },
+    {
+     "done": null,
+     "found": "",
+     "group": "Other languages",
+     "have": "scanned, never translated",
+     "name": "PL/I",
+     "note": "no translator code",
+     "of": null,
+     "state": "none",
+     "unit": ""
+    }
+   ],
+   "zos": {
+    "measured": 0,
+    "of": 204
+   }
+  },
+  "cics": {
+   "burned_commands": 68,
+   "modelled_both_runtimes": 60,
+   "not_modelled": 8,
+   "not_modelled_commands": [
+    "(unlisted) ASKTIME NOHANDLE",
+    "(unlisted) GET",
+    "(unlisted) INQUIRE",
+    "(unlisted) INQUIRE URIMAP",
+    "(unlisted) SET",
+    "(unlisted) SYNCPOINT NOHANDLE",
+    "(unparsed)",
+    "SOAPFAULT CREATE"
+   ],
+   "spec": {
+    "engine_only": 0,
+    "entries": 257,
+    "full": 107,
+    "name_only": 150
+   },
+   "unlisted_or_unparsed": 7
+  },
+  "cobolrt_rules": {
+   "families": {
+    "CBL": {
+     "ASSUMED": 4,
+     "DIFFERS": 14,
+     "MATCHED": 28,
+     "REFUSED": 3
+    },
+    "CICS": {
+     "ASSUMED": 15,
+     "DIFFERS": 3,
+     "MATCHED": 8,
+     "REFUSED": 1
+    },
+    "DATA": {
+     "ASSUMED": 1,
+     "MATCHED": 4
+    },
+    "DLI": {
+     "ASSUMED": 11,
+     "DIFFERS": 2,
+     "MATCHED": 3
+    },
+    "DSNT": {
+     "ASSUMED": 1,
+     "MATCHED": 1
+    },
+    "EDIT": {
+     "DIFFERS": 1,
+     "MATCHED": 4
+    },
+    "FILE": {
+     "ASSUMED": 2,
+     "REFUSED": 1
+    },
+    "FUNC": {
+     "ASSUMED": 2,
+     "DIFFERS": 2,
+     "MATCHED": 7,
+     "REFUSED": 1
+    },
+    "HFP": {
+     "ASSUMED": 4,
+     "DIFFERS": 1,
+     "MATCHED": 8,
+     "REFUSED": 1
+    },
+    "IDC": {
+     "MATCHED": 6
+    },
+    "LE": {
+     "ASSUMED": 8,
+     "MATCHED": 13
+    },
+    "MQ": {
+     "ASSUMED": 5,
+     "DIFFERS": 1,
+     "REFUSED": 1
+    },
+    "MVS": {
+     "ASSUMED": 1
+    },
+    "NUM": {
+     "DIFFERS": 5,
+     "MATCHED": 4,
+     "REFUSED": 4
+    },
+    "SORT": {
+     "MATCHED": 5,
+     "REFUSED": 2
+    },
+    "SQL": {
+     "ASSUMED": 2,
+     "MATCHED": 12
+    },
+    "SYS": {
+     "MATCHED": 2
+    }
+   },
+   "measured_on_zos": 0,
+   "rules": 204,
+   "status": {
+    "ASSUMED": 56,
+    "DIFFERS": 29,
+    "MATCHED": 105,
+    "REFUSED": 14
+   }
+  },
+  "crucibles": {
+   "cics_crucible": {
+    "programs": 127,
+    "ref": "v0.19.0 (d0e7ebe9)",
+    "scenarios": 309
+   },
+   "estate_crucible": {
+    "horrors": 144,
+    "levels": [
+     {
+      "about": "JCL and batch utilities",
+      "app": "BDLD",
+      "built": 20,
+      "built_pct": 100.0,
+      "constructs": 20,
+      "first_run": {
+       "date": "2026-11-04",
+       "engine": "997dd1fb6",
+       "key": "v0.7.0",
+       "scan": {
+        "fail": [
+         "H-0071",
+         "H-0083",
+         "H-0085"
+        ],
+        "horrors": 21,
+        "pass": 18,
+        "why": "JCLLIB order libraries read as dataset references (gitgalaxy#7693, fixed after the run)"
+       },
+       "source": "gitgalaxy#7702 (scan), gitgalaxy#7065 (translate)",
+       "translate": {
+        "detail": "BDLDRPT 8/8 statements; BDLDDB2 15/16, the hole is its EXEC SQL (stub-only run, no generated Db2 repository); BDLDCKP refused, LayoutError: DATA DIVISION does not parse near expanded line 11 (the I-O-CONTROL RERUN program)",
+        "engine": "a50e79393",
+        "holes": 1,
+        "programs": 3,
+        "refused": 1,
+        "whole": 1
+       }
+      },
+      "horrors": 26,
+      "issues": [
+       4891,
+       4890
+      ],
+      "jobs": 19,
+      "latest_translate": {
+       "date": "2026-12-07",
+       "detail": "development data, not the first-time number. BDLDRPT, BDLDDB2 and BDLDCKP all translate whole. Not like for like with the first run: that was a stub-only run with no generated Db2 repository (BDLDDB2's EXEC SQL was its hole), this one builds the estate first; BDLDCKP (the I-O-CONTROL RERUN program) is no longer refused. Translate only (det_survey.py --no-compile): nothing run or proven",
+       "engine": "f33d19a11",
+       "holes": 0,
+       "key": "v0.11.0",
+       "programs": 3,
+       "refused": 0,
+       "statements": 34,
+       "translated": 34,
+       "whole": 3
+      },
+      "name": "Batch Badlands",
+      "next": [],
+      "pass": 26,
+      "programs": 5,
+      "region": 1
+     },
+     {
+      "about": "VSAM AIX, ESDS, RRDS",
+      "app": "AIXA",
+      "built": 20,
+      "built_pct": 100.0,
+      "constructs": 20,
+      "first_run": {
+       "date": "2026-11-20",
+       "engine": "d4598ae21",
+       "key": "v0.8.0",
+       "scan": {
+        "fail": [],
+        "horrors": 12,
+        "pass": 12,
+        "why": "every AIXA horror (H-0076..H-0082, H-0106..H-0110) passes; outside the horrors, one phantom call edge in AIXARRS (2000-COPY to 2100-REPLACE)"
+       },
+       "source": "gitgalaxy#7065",
+       "translate": {
+        "detail": "whole: AIXAESD 16/16, AIXAESU 13/13, AIXAKS2 30/30. Holes: AIXACIC 9/11 (CICS READ RBA, READ RRN not modelled), AIXAKSD 42/43 (the alternate-key START), AIXARRD 8/12 and AIXARRS 11/20 (ORGANIZATION RELATIVE file verbs, START KEY NOT, DELETE). Translate only, onto the generated h2 project: nothing run or proven",
+        "engine": "d4598ae21",
+        "holes": 4,
+        "programs": 7,
+        "refused": 0,
+        "whole": 3
+       }
+      },
+      "horrors": 22,
+      "issues": [
+       4894
+      ],
+      "jobs": 6,
+      "latest_translate": {
+       "date": "2026-12-07",
+       "detail": "development data, not the first-time number. whole: AIXAESD, AIXAESU, AIXAKS2, AIXAKS3, AIXAMOD, AIXAUXF, AIXAUXR. The 9 with holes are the CICS READ RBA / READ RRN, the alternate-key START and the RELATIVE-file verbs of the first run, plus the programs added since. Translate only (det_survey.py --no-compile): nothing run or proven",
+       "engine": "f33d19a11",
+       "holes": 9,
+       "key": "v0.11.0",
+       "programs": 16,
+       "refused": 0,
+       "statements": 318,
+       "translated": 286,
+       "whole": 7
+      },
+      "name": "Alternate Index Archipelago",
+      "next": [],
+      "pass": 22,
+      "programs": 16,
+      "region": 2
+     },
+     {
+      "about": "IBM MQ, deeper",
+      "app": "MQSA",
+      "built": 23,
+      "built_pct": 95.8,
+      "constructs": 24,
+      "first_run": {
+       "date": "2026-11-21",
+       "engine": "d00f3016d",
+       "key": "v0.8.0",
+       "scan": {
+        "fail": [],
+        "horrors": 13,
+        "pass": 13,
+        "why": "every MQSA horror (H-0086..H-0093, H-0100, H-0101, H-0114..H-0116) passes"
+       },
+       "source": "gitgalaxy#7065",
+       "translate": {
+        "detail": "no program whole; every one has its MQI calls as holes (batch MQ: MQCONN / MQCONNX / MQOPEN / MQGET / MQPUT / MQPUT1 / MQCMIT / MQINQ / MQSET / MQCLOSE / MQDISC outside CICS, register W5 / W6, not modelled): MQSACNX 13/17, MQSADYN 17/22, MQSAGET 25/32, MQSAINQ 13/18, MQSAPUT 24/31, MQSAREP 9/12, MQSASET 13/18, MQSATRG 20/25. Translate only, bare stub: nothing run or proven. The 14 COBOL members counted at that run were the 8 programs and 6 copybooks",
+        "engine": "d00f3016d",
+        "holes": 8,
+        "programs": 8,
+        "refused": 0,
+        "whole": 0
+       }
+      },
+      "horrors": 25,
+      "issues": [
+       4892
+      ],
+      "jobs": 2,
+      "latest_translate": {
+       "date": "2026-12-07",
+       "detail": "development data, not the first-time number. No program whole: every one still has its batch MQI calls as holes (MQCONN, MQOPEN and the rest outside CICS: a connection of its own, register W6, not modelled). Translate only (det_survey.py --no-compile): nothing run or proven",
+       "engine": "f33d19a11",
+       "holes": 21,
+       "key": "v0.11.0",
+       "programs": 21,
+       "refused": 0,
+       "statements": 501,
+       "translated": 384,
+       "whole": 0
+      },
+      "name": "Warlords of the Message Seas",
+      "next": [
+       "MQSTAT (no IBM page read confirms it on z/OS)"
+      ],
+      "pass": 25,
+      "programs": 38,
+      "region": 3
+     },
+     {
+      "about": "IMS DL/I and TM",
+      "app": "HKEP",
+      "built": 6,
+      "built_pct": 66.7,
+      "constructs": 9,
+      "first_run": {
+       "date": "2026-11-21",
+       "engine": "d00f3016d",
+       "key": "v0.8.0",
+       "scan": {
+        "fail": [
+         "H-0096",
+         "H-0117",
+         "H-0118",
+         "H-0119"
+        ],
+        "horrors": 7,
+        "pass": 3,
+        "why": "the ims_gen reader keeps no row for the HKEP DBD / PSB macros: 14 ims_gen rows missing (DBD, SEGM, FIELD, LCHILD, PCB, PSB, SENSEG); outside the horrors, HKEPWALK's 1000-SCAN self-PERFORM edge is missing"
+       },
+       "source": "gitgalaxy#7065",
+       "translate": {
+        "detail": "HKEPFIND 4/4, HKEPWALK 10/10 statements on a bare stub (the DL/I calls are plain CALLs here); the DBD / PSB assembler members are not translated. Translate only: nothing run or proven",
+        "engine": "d00f3016d",
+        "holes": 0,
+        "programs": 2,
+        "refused": 0,
+        "whole": 2
+       }
+      },
+      "horrors": 7,
+      "issues": [
+       4893
+      ],
+      "jobs": 0,
+      "latest_translate": null,
+      "name": "The Hierarchy Keep",
+      "next": [
+       "EXEC DLI",
+       "a DFSRRC00 batch step",
+       "IMS TM and MFS"
+      ],
+      "pass": 7,
+      "programs": 2,
+      "region": 4
+     }
+    ],
+    "pass": 142,
+    "ref": "v0.11.0"
+   }
+  },
+  "det_mutation": {
+   "estates": {
+    "aws-mainframe-modernization-carddemo": {
+     "caught": 6151,
+     "closed": 6,
+     "closed_caught": 587,
+     "closed_survived": 266,
+     "equivalent": 2184,
+     "l5": 6,
+     "measured": 25,
+     "mutants": 29964,
+     "programs": 44,
+     "raw_pct": 51.7,
+     "ready": 0,
+     "sampled": 12369,
+     "sampled_pct": 41.3,
+     "survived": 5740,
+     "unreachable": 210
+    },
+    "cics-async-api-credit-card-application-example": {
+     "caught": 4070,
+     "closed": 3,
+     "closed_caught": 118,
+     "closed_survived": 433,
+     "equivalent": 751,
+     "l5": 3,
+     "measured": 10,
+     "mutants": 5521,
+     "programs": 10,
+     "raw_pct": 74.8,
+     "ready": 0,
+     "sampled": 5521,
+     "sampled_pct": 100.0,
+     "survived": 1369,
+     "unreachable": 71
+    },
+    "cics-banking-sample-application-cbsa": {
+     "caught": 3752,
+     "closed": 4,
+     "closed_caught": 928,
+     "closed_survived": 916,
+     "equivalent": 2814,
+     "l5": 4,
+     "measured": 23,
+     "mutants": 47898,
+     "programs": 31,
+     "raw_pct": 42.9,
+     "ready": 0,
+     "sampled": 9046,
+     "sampled_pct": 18.9,
+     "survived": 4992,
+     "unreachable": 826
+    },
+    "cics-genapp": {
+     "caught": 2706,
+     "closed": 0,
+     "closed_caught": 0,
+     "closed_survived": 0,
+     "equivalent": 1014,
+     "l5": 0,
+     "measured": 11,
+     "mutants": 10370,
+     "programs": 31,
+     "raw_pct": 26.6,
+     "ready": 0,
+     "sampled": 10370,
+     "sampled_pct": 100.0,
+     "survived": 7466,
+     "unreachable": 0
+    },
+    "dbb-mortgage-application": {
+     "caught": 322,
+     "closed": 0,
+     "closed_caught": 0,
+     "closed_survived": 0,
+     "equivalent": 6,
+     "l5": 0,
+     "measured": 2,
+     "mutants": 648,
+     "programs": 6,
+     "raw_pct": 50.6,
+     "ready": 0,
+     "sampled": 648,
+     "sampled_pct": 100.0,
+     "survived": 314,
+     "unreachable": 0
+    },
+    "example-health-apis": {
+     "caught": 0,
+     "closed": 0,
+     "closed_caught": 0,
+     "closed_survived": 0,
+     "equivalent": 0,
+     "l5": 0,
+     "measured": 0,
+     "mutants": 0,
+     "programs": 29,
+     "raw_pct": null,
+     "ready": 0,
+     "sampled": 0,
+     "sampled_pct": null,
+     "survived": 0,
+     "unreachable": 0
+    },
+    "zecs": {
+     "caught": 1183,
+     "closed": 0,
+     "closed_caught": 0,
+     "closed_survived": 0,
+     "equivalent": 859,
+     "l5": 0,
+     "measured": 4,
+     "mutants": 2445,
+     "programs": 7,
+     "raw_pct": 50.3,
+     "ready": 0,
+     "sampled": 2444,
+     "sampled_pct": 100.0,
+     "survived": 1167,
+     "unreachable": 362
+    }
+   },
+   "test_estates": {
+    "cics-crucible": {
+     "caught": 6594,
+     "closed": 0,
+     "closed_caught": 0,
+     "closed_survived": 0,
+     "equivalent": 3992,
+     "l5": 0,
+     "measured": 69,
+     "mutants": 36274,
+     "programs": 139,
+     "raw_pct": 29.9,
+     "ready": 0,
+     "sampled": 22384,
+     "sampled_pct": 61.7,
+     "survived": 15439,
+     "unreachable": 324
+    }
+   },
+   "total": {
+    "caught": 18184,
+    "closed": 13,
+    "closed_caught": 1633,
+    "closed_survived": 1615,
+    "equivalent": 7628,
+    "l5": 13,
+    "measured": 75,
+    "mutants": 96846,
+    "programs": 158,
+    "raw_pct": 46.3,
+    "ready": 0,
+    "sampled": 40398,
+    "sampled_pct": 41.7,
+    "survived": 21048,
+    "unreachable": 1469
+   }
+  },
+  "mutation": {
+   "adjusted_kill_pct": 86.8,
+   "adjusted_total": 4100,
+   "killed": 3559,
+   "ports": 59,
+   "raw_kill_pct": 68.0,
+   "raw_total": 5232
+  },
+  "translator": {
+   "of": 158,
+   "whole": 154
+  }
+ },
+ "eras": {
+  "0": {
+   "l2_plus": 0,
+   "l4_plus": 0,
+   "programs": 0
+  },
+  "1": {
+   "l2_plus": 11,
+   "l4_plus": 11,
+   "programs": 11
+  },
+  "2": {
+   "l2_plus": 93,
+   "l4_plus": 93,
+   "programs": 94
+  },
+  "3": {
+   "l2_plus": 14,
+   "l4_plus": 14,
+   "programs": 16
+  },
+  "4": {
+   "l2_plus": 23,
+   "l4_plus": 20,
+   "programs": 24
+  },
+  "none": {
+   "l2_plus": 13,
+   "l4_plus": 13,
+   "programs": 13
+  }
+ },
+ "eras_undated": {},
+ "format": "gitgalaxy-progress/1",
+ "fresh": {
+  "blind": [
+   {
+    "accounted": null,
+    "basis": 29,
+    "days": 0.4,
+    "draw": 1,
+    "estate": "example-health-apis",
+    "first_contact": "2026-11-07 10:32 PM",
+    "first_try": {
+     "closed": "2026-11-12",
+     "eligible": 28,
+     "engine": "v2.12.0",
+     "judged": 28,
+     "proven_final": 28,
+     "proven_first": 23,
+     "trial": "trial-001"
+    },
+    "key": "blind-trial-1",
+    "l1": {
+     "days_to_now": 5.4,
+     "first": 0,
+     "first_total": 29,
+     "now": 28,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       4,
+       25
+      ],
+      [
+       5,
+       25
+      ],
+      [
+       81,
+       28
+      ]
+     ],
+     "prs_to_now": 81,
+     "total": 29
+    },
+    "l1_milestone": {
+     "days": 0.4,
+     "prs": 5,
+     "total": 29,
+     "value": 25
+    },
+    "l2": {
+     "days_to_now": 3.1,
+     "first": 0,
+     "first_total": 29,
+     "now": 28,
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       41,
+       2
+      ],
+      [
+       43,
+       4
+      ],
+      [
+       44,
+       6
+      ],
+      [
+       45,
+       9
+      ],
+      [
+       46,
+       12
+      ],
+      [
+       48,
+       13
+      ],
+      [
+       49,
+       14
+      ],
+      [
+       50,
+       16
+      ],
+      [
+       51,
+       17
+      ],
+      [
+       52,
+       18
+      ],
+      [
+       53,
+       22
+      ],
+      [
+       54,
+       23
+      ],
+      [
+       56,
+       25
+      ],
+      [
+       60,
+       28
+      ],
+      [
+       81,
+       28
+      ]
+     ],
+     "prs_to_now": 60,
+     "total": 29
+    },
+    "name": "Blind estate 1 of 17: ibm/example-health-apis (#8073)"
+   }
+  ],
+  "census": [
+   {
+    "accounted": {
+     "days_to_now": 2.3,
+     "first": 21,
+     "first_total": 40,
+     "now": 37,
+     "points": [
+      [
+       15,
+       21
+      ],
+      [
+       33,
+       22
+      ],
+      [
+       39,
+       24
+      ],
+      [
+       50,
+       36
+      ],
+      [
+       56,
+       36
+      ],
+      [
+       63,
+       36
+      ],
+      [
+       79,
+       35
+      ],
+      [
+       89,
+       36
+      ],
+      [
+       95,
+       36
+      ],
+      [
+       99,
+       37
+      ],
+      [
+       108,
+       37
+      ]
+     ],
+     "prs_to_now": 99,
+     "total": 39
+    },
+    "basis": 39,
+    "days": 3.3,
+    "first_contact": "2026-11-04 1:46 PM",
+    "key": "census-mock-trial",
+    "l1": {
+     "days_to_now": 3.3,
+     "first": 8,
+     "first_total": 40,
+     "now": 13,
+     "points": [
+      [
+       0,
+       8
+      ],
+      [
+       3,
+       8
+      ],
+      [
+       9,
+       8
+      ],
+      [
+       15,
+       8
+      ],
+      [
+       33,
+       8
+      ],
+      [
+       39,
+       8
+      ],
+      [
+       50,
+       11
+      ],
+      [
+       56,
+       11
+      ],
+      [
+       63,
+       11
+      ],
+      [
+       79,
+       11
+      ],
+      [
+       89,
+       11
+      ],
+      [
+       95,
+       12
+      ],
+      [
+       99,
+       12
+      ],
+      [
+       108,
+       13
+      ]
+     ],
+     "prs_to_now": 108,
+     "total": 39
+    },
+    "l1_milestone": {
+     "days": 2.2,
+     "prs": 104,
+     "total": 39,
+     "value": 12
+    },
+    "name": "Census mock trial (#7709)"
+   }
+  ],
+  "planned": 17
+ },
+ "issues": {
+  "as_of": "2026-12-10T22:34:50Z",
+  "core": {
+   "closed": 280,
+   "open": 12,
+   "total": 292
+  },
+  "core_last_window": {
+   "closed": 10,
+   "net_closed": 1,
+   "opened": 9
+  },
+  "core_milestone": {
+   "closed": 51,
+   "number": 28,
+   "open": 0,
+   "total": 51
+  },
+  "epics": {
+   "4890": "open",
+   "4891": "open",
+   "4892": "open",
+   "4893": "open",
+   "4894": "open"
+  },
+  "eta": "84 days",
+  "frontier": {
+   "closed": 161,
+   "found_last_window": 2,
+   "open": 75,
+   "total": 236
+  },
+  "frontier_milestone": {
+   "closed": 14,
+   "number": 30,
+   "open": 24,
+   "total": 38
+  },
+  "infra": {
+   "closed": 567,
+   "open": 45,
+   "total": 612
+  },
+  "measured": true,
+  "milestones": [
+   {
+    "closed": 13,
+    "number": 1,
+    "open": 0,
+    "title": "v2.3.1 \u00b7 Respawn \ud83e\ude79 \u2014 Data Integrity & Security Hotfix",
+    "total": 13
+   },
+   {
+    "closed": 26,
+    "number": 2,
+    "open": 0,
+    "title": "v2.4.0 \u00b7 Multiplayer Mode \ud83c\udfae \u2014 Native on the Big Four VCS Platforms",
+    "total": 26
+   },
+   {
+    "closed": 68,
+    "number": 4,
+    "open": 0,
+    "title": "v2.5.0 \u00b7 Precision Strike \u2694\ufe0f \u2014 AppSec & Keyword Co-occurrence",
+    "total": 68
+   },
+   {
+    "closed": 12,
+    "number": 5,
+    "open": 10,
+    "title": "The Aerospace Expansion",
+    "total": 22
+   },
+   {
+    "closed": 40,
+    "number": 6,
+    "open": 0,
+    "title": "Side Quests \ud83d\uddfa\ufe0f",
+    "total": 40
+   },
+   {
+    "closed": 170,
+    "number": 7,
+    "open": 0,
+    "title": "v2.4.6 \u00b7 Training Montage \ud83c\udfcb\ufe0f \u2014 The Extraction Gauntlets",
+    "total": 170
+   },
+   {
+    "closed": 260,
+    "number": 8,
+    "open": 0,
+    "title": "v2.4.9 \u00b7 Hitbox Accuracy \ud83c\udfaf \u2014 Measured Against Tree-sitter & ctags",
+    "total": 260
+   },
+   {
+    "closed": 3,
+    "number": 10,
+    "open": 0,
+    "title": "Enter the Mainframe \ud83d\udda5\ufe0f \u2014 COBOL, JCL, CICS & Family",
+    "total": 3
+   },
+   {
+    "closed": 206,
+    "number": 11,
+    "open": 0,
+    "title": "Language Select \ud83d\udde3\ufe0f \u2014 The Keyword Rosetta",
+    "total": 206
+   },
+   {
+    "closed": 87,
+    "number": 12,
+    "open": 0,
+    "title": "Yes, but can it go faster...?",
+    "total": 87
+   },
+   {
+    "closed": 13,
+    "number": 13,
+    "open": 0,
+    "title": "Scorekeeper \ud83d\udccb \u2014 CICS vs Hand-Scored Ground Truth",
+    "total": 13
+   },
+   {
+    "closed": 113,
+    "number": 14,
+    "open": 22,
+    "title": "Compiler call-graph comparison",
+    "total": 135
+   },
+   {
+    "closed": 62,
+    "number": 15,
+    "open": 0,
+    "title": "World Tour \ud83c\udf0d \u2014 GitGalaxy Tours the Globe",
+    "total": 62
+   },
+   {
+    "closed": 0,
+    "number": 17,
+    "open": 3,
+    "title": "Achievement Unlocked: Source Code Optional \ud83c\udfc6",
+    "total": 3
+   },
+   {
+    "closed": 36,
+    "number": 18,
+    "open": 0,
+    "title": "Run Verified \u2705 \u2014 Pics or It Didn't Port",
+    "total": 36
+   },
+   {
+    "closed": 18,
+    "number": 19,
+    "open": 0,
+    "title": "New Challenger Approaches \ud83e\udd4a \u2014 Fresh Estates",
+    "total": 18
+   },
+   {
+    "closed": 7,
+    "number": 20,
+    "open": 0,
+    "title": "Nightmare Mode \ud83d\udc80 \u2014 The Crucibles",
+    "total": 7
+   },
+   {
+    "closed": 3,
+    "number": 21,
+    "open": 0,
+    "title": "Worms Armageddon \ud83e\udeb1 \u2014 The GlassWorm Hunter",
+    "total": 3
+   },
+   {
+    "closed": 65,
+    "number": 22,
+    "open": 4,
+    "title": "Does It Actually Crit? \ud83c\udfb2 \u2014 Metrics That Earn Their Place",
+    "total": 69
+   },
+   {
+    "closed": 22,
+    "number": 23,
+    "open": 0,
+    "title": "Tech Tree \ud83c\udf33 \u2014 Named System Facts",
+    "total": 22
+   },
+   {
+    "closed": 3,
+    "number": 24,
+    "open": 0,
+    "title": "Class Change \ud83d\udd04 \u2014 COBOL Becomes Java",
+    "total": 3
+   },
+   {
+    "closed": 8,
+    "number": 25,
+    "open": 0,
+    "title": "No-Items Run \ud83c\udf92 \u2014 Zero Dependencies",
+    "total": 8
+   },
+   {
+    "closed": 30,
+    "number": 26,
+    "open": 0,
+    "title": "Quality of Life Update \ud83d\udee0\ufe0f \u2014 Config, CI & Dev Tooling",
+    "total": 30
+   },
+   {
+    "closed": 24,
+    "number": 27,
+    "open": 3,
+    "title": "Save Integrity \ud83d\udcbe \u2014 Same Code, Same Answer",
+    "total": 27
+   },
+   {
+    "closed": 149,
+    "number": 28,
+    "open": 0,
+    "title": "Training Montage \ud83c\udfcb\ufe0f \u2014 Prepping to one-shot our 4th CICS to Java translation attempt",
+    "total": 149
+   },
+   {
+    "closed": 1,
+    "number": 29,
+    "open": 0,
+    "title": "Open World \ud83d\uddfa\ufe0f \u2014 leaving the starter zone",
+    "total": 1
+   },
+   {
+    "closed": 14,
+    "number": 30,
+    "open": 24,
+    "title": "Gap Atlas \ud83d\uddfa\ufe0f \u2014 mapped, not yet built",
+    "total": 38
+   },
+   {
+    "closed": 51,
+    "number": 31,
+    "open": 1,
+    "title": "DOOM Port Speedrun",
+    "total": 52
+   },
+   {
+    "closed": 21,
+    "number": 32,
+    "open": 0,
+    "title": "Trust But Verify \ud83d\udee1\ufe0f \u2014 Security Claims vs Evidence",
+    "total": 21
+   },
+   {
+    "closed": 8,
+    "number": 33,
+    "open": 8,
+    "title": "Training Montage 2 \ud83c\udfcb\ufe0f \u2014 Prepping for Blind Draw 2",
+    "total": 16
+   },
+   {
+    "closed": 34,
+    "number": 34,
+    "open": 1,
+    "title": "Blind Playthrough 1 \ud83d\ude48 \u2014 example-health-apis",
+    "total": 35
+   },
+   {
+    "closed": 18,
+    "number": 35,
+    "open": 2,
+    "title": "Survival Mode \ud83e\udddf \u2014 L5 Mutation Survivors",
+    "total": 20
+   },
+   {
+    "closed": 98,
+    "number": 36,
+    "open": 4,
+    "title": "Pit Crew \ud83d\udd27 \u2014 CI, Shepherd & the Churn Factory",
+    "total": 102
+   },
+   {
+    "closed": 24,
+    "number": 37,
+    "open": 1,
+    "title": "Friendly Fire \ud83c\udfaf \u2014 Signal Misfires",
+    "total": 25
+   },
+   {
+    "closed": 19,
+    "number": 38,
+    "open": 11,
+    "title": "Charisma +10 \ud83d\udcac \u2014 Public Face & Product Presentation",
+    "total": 30
+   },
+   {
+    "closed": 2,
+    "number": 39,
+    "open": 3,
+    "title": "CICS Security - Full CICS Cross-Program SAST",
+    "total": 5
+   },
+   {
+    "closed": 281,
+    "number": 40,
+    "open": 10,
+    "title": "Eagle Eye \ud83e\udd85 \u2014 Structure Accuracy: Do the Signals Measure What They Say?",
+    "total": 291
+   },
+   {
+    "closed": 0,
+    "number": 41,
+    "open": 0,
+    "title": "Graveyard Shift 1 \ud83c\udf19 \u2014 POSTTRAN \u2192 INTCALC, one chain",
+    "total": 0
+   },
+   {
+    "closed": 15,
+    "number": 42,
+    "open": 2,
+    "title": "Night Shift \ud83c\udf19 \u2014 CardDemo's nightly in the translation proofs",
+    "total": 17
+   },
+   {
+    "closed": 0,
+    "number": 43,
+    "open": 0,
+    "title": "Graveyard Shift 3 \ud83c\udf19 \u2014 the nightly as Spring Batch",
+    "total": 0
+   },
+   {
+    "closed": 146,
+    "number": 44,
+    "open": 21,
+    "title": "Runtimes \u2699\ufe0f \u2014 cobolrt, the COBOL Runtime for Java",
+    "total": 167
+   },
+   {
+    "closed": 76,
+    "number": 45,
+    "open": 1,
+    "title": "Translator \ud83d\udd04 \u2014 COBOL \u2192 Java Code",
+    "total": 77
+   },
+   {
+    "closed": 181,
+    "number": 46,
+    "open": 14,
+    "title": "Mainframe Coverage \ud83d\udda5\ufe0f \u2014 Languages, Dialects & Eras",
+    "total": 195
+   }
+  ],
+  "sweep": {
+   "closed": 118,
+   "open": 2,
+   "total": 120
+  },
+  "title_counts": {
+   "cics": {
+    "closed": 141,
+    "total": 154
+   },
+   "cobol": {
+    "closed": 159,
+    "total": 168
+   }
+  },
+  "window_days": 7
+ },
+ "ladder": {
+  "below_l4": [
+   {
+    "estate": "aws-mainframe-modernization-carddemo",
+    "issue": "#5866",
+    "kind": "source_defect",
+    "level": "L0",
+    "program": "CBEXPORT",
+    "why": "RECORD KEY names a WORKING-STORAGE item; IBM's compiler rejects the source"
+   },
+   {
+    "estate": "aws-mainframe-modernization-carddemo",
+    "issue": "#5866",
+    "kind": "source_defect",
+    "level": "L0",
+    "program": "CBIMPORT",
+    "why": "RECORD KEY names a WORKING-STORAGE item; IBM's compiler rejects the source"
+   },
+   {
+    "estate": "dbb-mortgage-application",
+    "issue": "#5106",
+    "kind": "refused_by_design",
+    "level": "L0",
+    "program": "epscsmrd",
+    "why": "LE condition handling and SOAP faults that no oracle can back"
+   },
+   {
+    "estate": "example-health-apis",
+    "issue": null,
+    "kind": "open",
+    "level": "L3",
+    "program": "HCPRESTW",
+    "why": "15 of 24 branch outcomes run (62.5%); L4 needs all"
+   },
+   {
+    "estate": "example-health-apis",
+    "issue": null,
+    "kind": "open",
+    "level": "L3",
+    "program": "HCTRESTW",
+    "why": "15 of 24 branch outcomes run (62.5%); L4 needs all"
+   },
+   {
+    "estate": "example-health-apis",
+    "issue": null,
+    "kind": "open",
+    "level": "L2",
+    "program": "HCMRESTW",
+    "why": "10 of 12 paragraphs run; L3 needs all"
+   },
+   {
+    "estate": "example-health-apis",
+    "issue": "#8073",
+    "kind": "clone_defect",
+    "level": "L0",
+    "program": "HCP1BU01",
+    "why": "COPY member LGCMAREA is not in the published repository"
+   }
+  ],
+  "estates": {
+   "aws-mainframe-modernization-carddemo": {
+    "l2_plus": 42,
+    "l2_plus_pct": 95.5,
+    "l4_plus": 42,
+    "l4_plus_pct": 95.5,
+    "l5": 6,
+    "levels": {
+     "L0": 2,
+     "L1": 0,
+     "L2": 0,
+     "L3": 0,
+     "L4": 36,
+     "L5": 6
+    },
+    "netted": {
+     "infeasible_netted": 157,
+     "practically_unreachable": 0,
+     "undefined_by_ibm": 0
+    },
+    "programs": 44,
+    "size": {
+     "copybook_lines": 9060,
+     "copybooks": 72,
+     "copybooks_missing": 9,
+     "jcl_checked_jobs": 8,
+     "jcl_cond_jobs": 9,
+     "jcl_jobs": 55,
+     "jcl_members": 61,
+     "program_lines": 30175,
+     "programs": 44
+    },
+    "stale": 0,
+    "system": {
+     "chain_proven": [
+      "ACCTFILE",
+      "CARDFILE",
+      "CBPAUP0J",
+      "COMBTRAN",
+      "CREASTMT",
+      "CUSTFILE",
+      "DEFGDGD",
+      "DISCGRP",
+      "DUSRSECJ",
+      "ESDSRRDS",
+      "INTCALC",
+      "INTRDRJ1",
+      "INTRDRJ2",
+      "LOADPADB",
+      "MNTTRDB2",
+      "POSTTRAN",
+      "READACCT",
+      "READCARD",
+      "READCUST",
+      "READXREF",
+      "REPRTEST",
+      "SORTTEST",
+      "TCATBALF",
+      "TRANBKP",
+      "TRANCATG",
+      "TRANFILE",
+      "TRANREPT",
+      "TRANTYPE",
+      "UNLDGSAM",
+      "UNLDPADB",
+      "XREFFILE"
+     ],
+     "classes": {
+      "build": 13,
+      "operating": 37,
+      "unclassified": 5
+     },
+     "denominator": "operating",
+     "job_cases": [
+      "ACCTFILE",
+      "CARDFILE",
+      "CBPAUP0J",
+      "CREASTMT",
+      "CREASTMT-FORGED",
+      "CUSTFILE",
+      "DEFGDGD",
+      "DISCGRP",
+      "DUSRSECJ",
+      "ESDSRRDS",
+      "INTCALC",
+      "INTRDRJ1",
+      "INTRDRJ2",
+      "LOADPADB",
+      "MNTTRDB2",
+      "POSTTRAN",
+      "POSTTRAN-INTCALC",
+      "POSTTRAN-INTCALC-FORGED",
+      "POSTTRAN-TRANIDX",
+      "POSTTRAN-TRANIDX-ONEKEY",
+      "PRTCATBL",
+      "READACCT",
+      "READCARD",
+      "READCUST",
+      "READXREF",
+      "REPRTEST",
+      "SORTTEST",
+      "TCATBALF",
+      "TRANCATG",
+      "TRANEXTR",
+      "TRANFILE",
+      "TRANREPT",
+      "TRANTYPE",
+      "UNLDGSAM",
+      "UNLDPADB",
+      "XREFFILE"
+     ],
+     "jobs": 55,
+     "levels": {
+      "S0": 2,
+      "S1": 4,
+      "S2": 31,
+      "S3": null,
+      "S4": null
+     },
+     "measured": [
+      "S0",
+      "S1",
+      "S2"
+     ],
+     "of": 37,
+     "s1_counts": {
+      "flow": {
+       "answered": 11,
+       "modelled_no_tests": 44
+      },
+      "flow_matches": 55,
+      "holes_by_kind": {
+       "build": 6,
+       "ftp": 1,
+       "ims-utility": 1,
+       "runner": 2,
+       "utility": 2
+      },
+      "jobs": 55,
+      "no_hole": 43,
+      "not_measured": 0,
+      "tested": 55,
+      "wired_both": 43
+     },
+     "s2_without_s1": [],
+     "unprovable": {
+      "CBEXPORT": {
+       "issue": "#5866",
+       "kind": "source_defect",
+       "program": "cbexport.cbl"
+      },
+      "CBIMPORT": {
+       "issue": "#5866",
+       "kind": "source_defect",
+       "program": "cbimport.cbl"
+      },
+      "DBPAUTP0": {
+       "issue": "#10497",
+       "kind": "unpublished_output",
+       "program": "DFSURGU0"
+      }
+     },
+     "wired_jobs": [
+      "ACCTFILE",
+      "CARDFILE",
+      "CBEXPORT",
+      "CBIMPORT",
+      "CBPAUP0J",
+      "CLOSEFIL",
+      "COMBTRAN",
+      "CREASTMT",
+      "CUSTFILE",
+      "DALYREJS",
+      "DEFCUST",
+      "DEFGDGB",
+      "DEFGDGD",
+      "DISCGRP",
+      "DUSRSECJ",
+      "ESDSRRDS",
+      "INTCALC",
+      "INTRDRJ1",
+      "INTRDRJ2",
+      "LOADPADB",
+      "MNTTRDB2",
+      "OPENFIL",
+      "POSTTRAN",
+      "PRTCATBL",
+      "READACCT",
+      "READCARD",
+      "READCUST",
+      "READXREF",
+      "REPRTEST",
+      "REPTFILE",
+      "SORTTEST",
+      "TCATBALF",
+      "TRANBKP",
+      "TRANCATG",
+      "TRANEXTR",
+      "TRANFILE",
+      "TRANIDX",
+      "TRANREPT",
+      "TRANTYPE",
+      "UNLDGSAM",
+      "UNLDPADB",
+      "WAITSTEP",
+      "XREFFILE"
+     ]
+    },
+    "translated_whole": 42
+   },
+   "cics-async-api-credit-card-application-example": {
+    "l2_plus": 10,
+    "l2_plus_pct": 100.0,
+    "l4_plus": 10,
+    "l4_plus_pct": 100.0,
+    "l5": 3,
+    "levels": {
+     "L0": 0,
+     "L1": 0,
+     "L2": 0,
+     "L3": 0,
+     "L4": 7,
+     "L5": 3
+    },
+    "netted": {
+     "infeasible_netted": 0,
+     "practically_unreachable": 0,
+     "undefined_by_ibm": 0
+    },
+    "programs": 10,
+    "size": {
+     "copybook_lines": 0,
+     "copybooks": 0,
+     "copybooks_missing": 0,
+     "jcl_checked_jobs": 0,
+     "jcl_cond_jobs": 0,
+     "jcl_jobs": 0,
+     "jcl_members": 0,
+     "program_lines": 1445,
+     "programs": 10
+    },
+    "stale": 0,
+    "system": {
+     "chain_proven": [],
+     "classes": {
+      "build": 0,
+      "operating": 0,
+      "unclassified": 0
+     },
+     "denominator": "operating",
+     "job_cases": [],
+     "jobs": 0,
+     "levels": {
+      "S0": 0,
+      "S1": 0,
+      "S2": 0,
+      "S3": null,
+      "S4": null
+     },
+     "measured": [
+      "S0",
+      "S1",
+      "S2"
+     ],
+     "of": 0,
+     "s1_counts": {
+      "flow": {},
+      "flow_matches": 0,
+      "holes_by_kind": {},
+      "jobs": 0,
+      "no_hole": 0,
+      "not_measured": 0,
+      "tested": 0,
+      "wired_both": 0
+     },
+     "s2_without_s1": [],
+     "wired_jobs": []
+    },
+    "translated_whole": 10
+   },
+   "cics-banking-sample-application-cbsa": {
+    "l2_plus": 31,
+    "l2_plus_pct": 100.0,
+    "l4_plus": 31,
+    "l4_plus_pct": 100.0,
+    "l5": 4,
+    "levels": {
+     "L0": 0,
+     "L1": 0,
+     "L2": 0,
+     "L3": 0,
+     "L4": 27,
+     "L5": 4
+    },
+    "netted": {
+     "infeasible_netted": 123,
+     "practically_unreachable": 1,
+     "undefined_by_ibm": 4
+    },
+    "programs": 31,
+    "size": {
+     "copybook_lines": 980,
+     "copybooks": 32,
+     "copybooks_missing": 3,
+     "jcl_checked_jobs": 0,
+     "jcl_cond_jobs": 2,
+     "jcl_jobs": 46,
+     "jcl_members": 110,
+     "program_lines": 26036,
+     "programs": 31
+    },
+    "stale": 0,
+    "system": {
+     "chain_proven": [],
+     "classes": {
+      "build": 39,
+      "operating": 2,
+      "unclassified": 5
+     },
+     "denominator": "operating",
+     "job_cases": [],
+     "jobs": 46,
+     "levels": {
+      "S0": 2,
+      "S1": 0,
+      "S2": 0,
+      "S3": null,
+      "S4": null
+     },
+     "measured": [
+      "S0",
+      "S1",
+      "S2"
+     ],
+     "of": 2,
+     "s1_counts": {
+      "flow": {
+       "modelled_no_tests": 40,
+       "modelled_tests": 1,
+       "refused": 4,
+       "unacted": 1
+      },
+      "flow_matches": 41,
+      "holes_by_kind": {
+       "application": 1,
+       "build": 9,
+       "db2-sql": 30,
+       "utility": 6
+      },
+      "jobs": 46,
+      "no_hole": 0,
+      "not_measured": 0,
+      "tested": 46,
+      "wired_both": 0
+     },
+     "s2_without_s1": [],
+     "wired_jobs": []
+    },
+    "translated_whole": 31
+   },
+   "cics-genapp": {
+    "l2_plus": 31,
+    "l2_plus_pct": 100.0,
+    "l4_plus": 31,
+    "l4_plus_pct": 100.0,
+    "l5": 0,
+    "levels": {
+     "L0": 0,
+     "L1": 0,
+     "L2": 0,
+     "L3": 0,
+     "L4": 31,
+     "L5": 0
+    },
+    "netted": {
+     "infeasible_netted": 35,
+     "practically_unreachable": 0,
+     "undefined_by_ibm": 0
+    },
+    "programs": 31,
+    "size": {
+     "copybook_lines": 898,
+     "copybooks": 3,
+     "copybooks_missing": 0,
+     "jcl_checked_jobs": 0,
+     "jcl_cond_jobs": 5,
+     "jcl_jobs": 29,
+     "jcl_members": 29,
+     "program_lines": 8982,
+     "programs": 31
+    },
+    "stale": 0,
+    "system": {
+     "chain_proven": [],
+     "classes": {
+      "build": 20,
+      "operating": 2,
+      "unclassified": 7
+     },
+     "denominator": "operating",
+     "job_cases": [],
+     "jobs": 29,
+     "levels": {
+      "S0": 2,
+      "S1": 0,
+      "S2": 0,
+      "S3": null,
+      "S4": null
+     },
+     "measured": [
+      "S0",
+      "S1",
+      "S2"
+     ],
+     "of": 2,
+     "s1_counts": {
+      "flow": {
+       "modelled_no_tests": 24,
+       "modelled_tests": 5
+      },
+      "flow_matches": 29,
+      "holes_by_kind": {
+       "build": 21,
+       "db2-sql": 3,
+       "utility": 5
+      },
+      "jobs": 29,
+      "no_hole": 0,
+      "not_measured": 0,
+      "tested": 29,
+      "wired_both": 0
+     },
+     "s2_without_s1": [],
+     "wired_jobs": []
+    },
+    "translated_whole": 31
+   },
+   "dbb-mortgage-application": {
+    "l2_plus": 5,
+    "l2_plus_pct": 83.3,
+    "l4_plus": 5,
+    "l4_plus_pct": 83.3,
+    "l5": 0,
+    "levels": {
+     "L0": 1,
+     "L1": 0,
+     "L2": 0,
+     "L3": 0,
+     "L4": 5,
+     "L5": 0
+    },
+    "netted": {
+     "infeasible_netted": 2,
+     "practically_unreachable": 0,
+     "undefined_by_ibm": 0
+    },
+    "programs": 6,
+    "size": {
+     "copybook_lines": 192,
+     "copybooks": 7,
+     "copybooks_missing": 1,
+     "jcl_checked_jobs": 0,
+     "jcl_cond_jobs": 2,
+     "jcl_jobs": 3,
+     "jcl_members": 3,
+     "program_lines": 4925,
+     "programs": 6
+    },
+    "stale": 0,
+    "system": {
+     "chain_proven": [],
+     "classes": {
+      "build": 1,
+      "operating": 0,
+      "unclassified": 2
+     },
+     "denominator": "operating",
+     "job_cases": [],
+     "jobs": 3,
+     "levels": {
+      "S0": 0,
+      "S1": 0,
+      "S2": 0,
+      "S3": null,
+      "S4": null
+     },
+     "measured": [
+      "S0",
+      "S1",
+      "S2"
+     ],
+     "of": 0,
+     "s1_counts": {
+      "flow": {
+       "modelled_no_tests": 1,
+       "modelled_tests": 2
+      },
+      "flow_matches": 3,
+      "holes_by_kind": {
+       "build": 1,
+       "utility": 2
+      },
+      "jobs": 3,
+      "no_hole": 0,
+      "not_measured": 0,
+      "tested": 3,
+      "wired_both": 0
+     },
+     "s2_without_s1": [],
+     "wired_jobs": []
+    },
+    "translated_whole": 5
+   },
+   "example-health-apis": {
+    "l2_plus": 28,
+    "l2_plus_pct": 96.6,
+    "l4_plus": 25,
+    "l4_plus_pct": 86.2,
+    "l5": 0,
+    "levels": {
+     "L0": 1,
+     "L1": 0,
+     "L2": 1,
+     "L3": 2,
+     "L4": 25,
+     "L5": 0
+    },
+    "netted": {
+     "infeasible_netted": 5,
+     "practically_unreachable": 0,
+     "undefined_by_ibm": 9
+    },
+    "programs": 29,
+    "size": {
+     "copybook_lines": 1010,
+     "copybooks": 9,
+     "copybooks_missing": 1,
+     "jcl_checked_jobs": 0,
+     "jcl_cond_jobs": 2,
+     "jcl_jobs": 8,
+     "jcl_members": 9,
+     "program_lines": 6185,
+     "programs": 29
+    },
+    "stale": 0,
+    "system": {
+     "chain_proven": [],
+     "classes": {
+      "build": 6,
+      "operating": 2,
+      "unclassified": 0
+     },
+     "denominator": "operating",
+     "job_cases": [],
+     "jobs": 8,
+     "levels": {
+      "S0": 2,
+      "S1": 0,
+      "S2": 0,
+      "S3": null,
+      "S4": null
+     },
+     "measured": [
+      "S0",
+      "S1",
+      "S2"
+     ],
+     "of": 2,
+     "s1_counts": {
+      "flow": {
+       "modelled_no_tests": 6,
+       "modelled_tests": 2
+      },
+      "flow_matches": 8,
+      "holes_by_kind": {
+       "build": 4,
+       "db2-sql": 4
+      },
+      "jobs": 8,
+      "no_hole": 0,
+      "not_measured": 0,
+      "tested": 8,
+      "wired_both": 0
+     },
+     "s2_without_s1": [],
+     "wired_jobs": []
+    },
+    "translated_whole": 28
+   },
+   "zecs": {
+    "l2_plus": 7,
+    "l2_plus_pct": 100.0,
+    "l4_plus": 7,
+    "l4_plus_pct": 100.0,
+    "l5": 0,
+    "levels": {
+     "L0": 0,
+     "L1": 0,
+     "L2": 0,
+     "L3": 0,
+     "L4": 7,
+     "L5": 0
+    },
+    "netted": {
+     "infeasible_netted": 175,
+     "practically_unreachable": 0,
+     "undefined_by_ibm": 1
+    },
+    "programs": 7,
+    "size": {
+     "copybook_lines": 32,
+     "copybooks": 2,
+     "copybooks_missing": 0,
+     "jcl_checked_jobs": 0,
+     "jcl_cond_jobs": 0,
+     "jcl_jobs": 10,
+     "jcl_members": 10,
+     "program_lines": 4757,
+     "programs": 7
+    },
+    "stale": 0,
+    "system": {
+     "chain_proven": [],
+     "classes": {
+      "build": 7,
+      "operating": 0,
+      "unclassified": 3
+     },
+     "denominator": "operating",
+     "job_cases": [],
+     "jobs": 10,
+     "levels": {
+      "S0": 0,
+      "S1": 0,
+      "S2": 0,
+      "S3": null,
+      "S4": null
+     },
+     "measured": [
+      "S0",
+      "S1",
+      "S2"
+     ],
+     "of": 0,
+     "s1_counts": {
+      "flow": {
+       "modelled_no_tests": 10
+      },
+      "flow_matches": 10,
+      "holes_by_kind": {
+       "build": 7,
+       "runner": 3
+      },
+      "jobs": 10,
+      "no_hole": 0,
+      "not_measured": 0,
+      "tested": 10,
+      "wired_both": 0
+     },
+     "s2_without_s1": [],
+     "wired_jobs": []
+    },
+    "translated_whole": 7
+   }
+  },
+  "test_estates": {
+   "cics-crucible": {
+    "l2_plus": 85,
+    "l2_plus_pct": 61.2,
+    "l4_plus": 85,
+    "l4_plus_pct": 61.2,
+    "l5": 0,
+    "levels": {
+     "L0": 3,
+     "L1": 51,
+     "L2": 0,
+     "L3": 0,
+     "L4": 85,
+     "L5": 0
+    },
+    "netted": {
+     "infeasible_netted": 23,
+     "practically_unreachable": 0,
+     "undefined_by_ibm": 0
+    },
+    "programs": 139,
+    "stale": 0,
+    "translated_whole": 136
+   }
+  },
+  "total": {
+   "l2_plus": 154,
+   "l2_plus_pct": 97.5,
+   "l4_plus": 151,
+   "l4_plus_pct": 95.6,
+   "l5": 13,
+   "levels": {
+    "L0": 4,
+    "L1": 0,
+    "L2": 1,
+    "L3": 2,
+    "L4": 138,
+    "L5": 13
+   },
+   "netted": {
+    "infeasible_netted": 497,
+    "practically_unreachable": 1,
+    "undefined_by_ibm": 14
+   },
+   "programs": 158,
+   "reachable": 154,
+   "size": {
+    "copybook_lines": 12172,
+    "copybooks": 125,
+    "jcl_checked_jobs": 8,
+    "jcl_cond_jobs": 20,
+    "jcl_jobs": 151,
+    "jcl_members": 222,
+    "program_lines": 82505
+   },
+   "stale": 0,
+   "translated_whole": 154,
+   "unreachable": {
+    "count": 4,
+    "kinds": {
+     "clone_defect": {
+      "count": 1,
+      "issues": [
+       "#8073"
+      ],
+      "programs": [
+       "example-health-apis/HCAZ_Source/IBMUSER.ZMOBILE.COBOL/HCP1BU01.cbl"
+      ],
+      "reasons": [
+       "its COPY member LGCMAREA is not in the published repository: a plain case-insensitive file search of the pinned clone, any extension, finds no member (docs/language_status/blind1_remeasure.md), so no compiler can build it as published; out of scope since trial-001 started (tests/cobol_mainframe/trials.json)"
+      ]
+     },
+     "refused_by_design": {
+      "count": 1,
+      "issues": [
+       "#5106"
+      ],
+      "programs": [
+       "dbb-mortgage-application/zBuilder/MortgageApplication/cobol/epscsmrd.cbl"
+      ],
+      "reasons": [
+       "its 7 holes are Language Environment condition handling (CEEHDLR / CEEHDLU and the CEE3SRP recovery point, refused by the owner's 2026-10-21 ruling) and CICS web services (SOAPFAULT CREATE), which no oracle backs, plus procedure pointers (SET TO ENTRY) and national / DBCS text, breadth work no ladder program needs (#5042, #4664); owner ruling 2026-11-03: no model built on assumptions alone, the program stays at L0"
+      ]
+     },
+     "source_defect": {
+      "count": 2,
+      "issues": [
+       "#5866"
+      ],
+      "programs": [
+       "aws-mainframe-modernization-carddemo/app/cbl/CBEXPORT.cbl",
+       "aws-mainframe-modernization-carddemo/app/cbl/CBIMPORT.cbl"
+      ],
+      "reasons": [
+       "RECORD KEY names an item defined in WORKING-STORAGE, not in a record of the file; IBM requires it in a record description of that file (Enterprise COBOL Language Reference, RECORD KEY clause)"
+      ]
+     }
+    },
+    "stale": [
+     "dbb-mortgage-application/zBuilder/MortgageApplication/cobol/epsmpmt.cbl",
+     "zecs/Source/ZECS002.asm"
+    ]
+   }
+  }
+ },
+ "oracle": "GnuCOBOL plus IBM documentation, not z/OS",
+ "sources": {
+  "capabilities": "tests/tools/capability_ledger.py, from the code",
+  "cics": "docs/language_status/cics_spec_status.json (cics_spec_status.py)",
+  "crucibles": "tests/cics_crucible/coverage.json, tests/estate_crucible/baseline.json and levels.json",
+  "det_mutation": "the estate reports, tests/equivalence/det_mutation/, tests/equivalence/det_mutation_survivors/",
+  "eras": "tests/fixtures/feature_inventory/<estate>.json (era_tags.py)",
+  "fresh": "docs/language_status/estate_journey/journey.json, tests/cobol_mainframe/trials.json, docs/language_status/estate4_candidates.json (count only)",
+  "issues": "GitHub issues by scope:* label (progress_issues_cache.json)",
+  "ladder": "docs/language_status/evidence_report/<estate>/report.json (evidence_report.py, generated branch)",
+  "mutation": "docs/language_status/mutation_scores.json",
+  "rules": "docs/language_status/cobolrt_rules.json",
+  "system": "S0: the estate's JCL jobs (estate_size.py jcl_jobs); S1: s1_wired.py (tests/fixtures/s1_wired.json, no_hole and flow_matches); S2: s2_job_proofs.py (tests/fixtures/s2_job_proofs.json, per JCL job: its steps and every step before them equal in a job case of tests/equivalence/jobs/*.json and unequal in none, intersected with the JCL census); S1-S4 count the operating jobs only (job_class.py, tests/fixtures/job_class.json) and are cumulative (S2 needs S1); S3 and S4 are not measured yet (#8888)"
+ }
+}

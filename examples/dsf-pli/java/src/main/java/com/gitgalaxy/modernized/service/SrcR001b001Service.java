@@ -27,7 +27,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 267: PF1 -> PF2
  *   HANDLE AID at line 268: PF2 -> PF2
  *
@@ -161,7 +161,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001B001.pli:1637 (paragraph P070_OPPDAT_DIAG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1637() {
         throw new UnitOfWorkRollbackException("SRC__R001B001", "src/R001B001.pli:1637");
@@ -169,7 +169,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001B001.pli:1657 (paragraph P070_OPPDAT_DIAG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1657() {
         throw new UnitOfWorkRollbackException("SRC__R001B001", "src/R001B001.pli:1657");
@@ -177,7 +177,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS ABEND ABCODE(ONK) at src/R001B001.pli:260 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendOnkL260() {
@@ -186,7 +186,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001B001.pli:266 (paragraph R001B00) routes ERROR to ERRBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL266(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ERRBEH at line 266", e);
@@ -195,7 +195,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001B001.pli:559 (paragraph P015_SJEKK_DIAG1) routes NOTFND to L015NOTF.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL559(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL L015NOTF at line 559", e);
@@ -204,7 +204,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001B001.pli:680 (paragraph P020_SJEKK_DIAG2) routes NOTFND to L020NOT1.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL680(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL L020NOT1 at line 680", e);
@@ -213,7 +213,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001B001.pli:719 (paragraph P020_SJEKK_DIAG2) routes NOTFND to L020NOT1.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL719(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL L020NOT1 at line 719", e);
@@ -222,7 +222,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001B001.pli:809 (paragraph P021_SJEKK_YRKESKODE) routes NOTFND to L020NOTF.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL809(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL L020NOTF at line 809", e);
@@ -231,7 +231,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001B001.pli:1542 (paragraph P070_OPPDAT_DIAG) routes NOTFND to L070NOTF.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL1542(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL L070NOTF at line 1542", e);
@@ -240,7 +240,7 @@ public class SrcR001b001Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001B001.pli:1640 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1640() {

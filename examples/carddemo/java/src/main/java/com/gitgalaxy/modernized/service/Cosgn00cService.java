@@ -23,7 +23,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 211 tests NORMAL,NOTFND
  * TODO: the RESP of RECEIVE at line 110 (paragraph PROCESS-ENTER-KEY) is never tested
  * Screens (#3619): Cosgn0aScreen.

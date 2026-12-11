@@ -1,0 +1,975 @@
+[
+ {
+  "name": "ref-fineract",
+  "group": "reference-java",
+  "java_files": 4851,
+  "loc": 285126,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.053,
+  "cobol_style_names_per_100_loc": 4.33,
+  "byte_backed_field_share": 0.0,
+  "methods": 16888,
+  "method_lines_median": 3.0,
+  "method_lines_p90": 18,
+  "methods_over_60_lines_share": 0.013,
+  "archetype_mix": {
+   "State Mutators Files": 1040,
+   "Declarative / Non-Code": 913,
+   "Generic / Templated Code Files": 479,
+   "Data / Markup / Trivial": 474,
+   "Encapsulated Accessors Files": 462,
+   "Large Core Modules (3)": 428,
+   "Parameter Forwarders Files": 267,
+   "Interface Declarations Files": 265,
+   "Large Core Modules (2)": 196,
+   "Many-Argument Workhorses Files": 121,
+   "Compute Cores Files": 89,
+   "Type Conversions Files": 55,
+   "Callbacks & Closures Files": 51,
+   "Large Core Modules": 10
+  },
+  "fit_z_mean": 0.293,
+  "fit_z_median": 0.017,
+  "within_1_sigma_share": 0.765,
+  "code_files": 3463,
+  "code_fit_z_mean": 0.354,
+  "code_fit_z_median": 0.251,
+  "code_within_1_sigma_share": 0.716,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.7358,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.2642,
+    "tv_distance": 0.2513,
+    "cosine_similarity": 0.8421,
+    "offender_share": 0.3381,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 1.0,
+    "verdict_tier": "CONFORMANT",
+    "js_distance": 0.0,
+    "tv_distance": 0.0,
+    "cosine_similarity": 1.0,
+    "offender_share": 0.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.6127,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.3873,
+    "tv_distance": 0.3462,
+    "cosine_similarity": 0.7722,
+    "offender_share": 0.4363,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "ref-petclinic",
+  "group": "reference-java",
+  "java_files": 30,
+  "loc": 710,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 1.97,
+  "byte_backed_field_share": 0.0,
+  "methods": 0,
+  "method_lines_median": 0,
+  "method_lines_p90": 0,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Declarative / Non-Code": 7,
+   "Data / Markup / Trivial": 5,
+   "Parameter Forwarders Files": 4,
+   "Large Core Modules (3)": 4,
+   "Encapsulated Accessors Files": 3,
+   "Generic / Templated Code Files": 3,
+   "State Mutators Files": 2,
+   "Callbacks & Closures Files": 1,
+   "Interface Declarations Files": 1
+  },
+  "fit_z_mean": 0.911,
+  "fit_z_median": 0.681,
+  "within_1_sigma_share": 0.667,
+  "code_files": 18,
+  "code_fit_z_mean": 1.253,
+  "code_fit_z_median": 1.584,
+  "code_within_1_sigma_share": 0.444,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.7358,
+    "verdict_tier": "CONFORMANT",
+    "js_distance": 0.2642,
+    "tv_distance": 0.211,
+    "cosine_similarity": 0.907,
+    "offender_share": 0.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.6127,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.3873,
+    "tv_distance": 0.3462,
+    "cosine_similarity": 0.7722,
+    "offender_share": 0.2778,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 1.0,
+    "verdict_tier": "CONFORMANT",
+    "js_distance": 0.0,
+    "tv_distance": 0.0,
+    "cosine_similarity": 1.0,
+    "offender_share": 0.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "ibm-wca4z-lgacdb01",
+  "group": "other-method",
+  "java_files": 21,
+  "loc": 4916,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 3.86,
+  "byte_backed_field_share": 0.0,
+  "methods": 711,
+  "method_lines_median": 3,
+  "method_lines_p90": 12,
+  "methods_over_60_lines_share": 0.001,
+  "archetype_mix": {
+   "Large Core Modules (3)": 21
+  },
+  "fit_z_mean": 0.519,
+  "fit_z_median": 0.501,
+  "within_1_sigma_share": 0.952,
+  "code_files": 21,
+  "code_fit_z_mean": 0.519,
+  "code_fit_z_median": 0.501,
+  "code_within_1_sigma_share": 0.952,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.1698,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.8302,
+    "tv_distance": 0.857,
+    "cosine_similarity": 0.3546,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.152,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.848,
+    "tv_distance": 0.8764,
+    "cosine_similarity": 0.3092,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.2371,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7629,
+    "tv_distance": 0.7778,
+    "cosine_similarity": 0.5345,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-codev13",
+  "group": "other-method",
+  "java_files": 20,
+  "loc": 867,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 3.23,
+  "byte_backed_field_share": 0.0,
+  "methods": 88,
+  "method_lines_median": 6.0,
+  "method_lines_p90": 17,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 8,
+   "Large Core Modules (3)": 5,
+   "Encapsulated Accessors Files": 2,
+   "Compute Cores Files": 2,
+   "Data / Markup / Trivial": 2,
+   "Interface Declarations Files": 1
+  },
+  "fit_z_mean": 0.917,
+  "fit_z_median": 0.859,
+  "within_1_sigma_share": 0.65,
+  "code_files": 18,
+  "code_fit_z_mean": 1.018,
+  "code_fit_z_median": 0.923,
+  "code_within_1_sigma_share": 0.611,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4014,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5986,
+    "tv_distance": 0.5634,
+    "cosine_similarity": 0.5731,
+    "offender_share": 0.5556,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3446,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6554,
+    "tv_distance": 0.6069,
+    "cosine_similarity": 0.4118,
+    "offender_share": 0.7222,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4943,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5057,
+    "tv_distance": 0.3889,
+    "cosine_similarity": 0.7964,
+    "offender_share": 0.5556,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-codev14",
+  "group": "other-method",
+  "java_files": 20,
+  "loc": 867,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 3.23,
+  "byte_backed_field_share": 0.0,
+  "methods": 88,
+  "method_lines_median": 6.0,
+  "method_lines_p90": 17,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 8,
+   "Large Core Modules (3)": 5,
+   "Encapsulated Accessors Files": 2,
+   "Compute Cores Files": 2,
+   "Data / Markup / Trivial": 2,
+   "Interface Declarations Files": 1
+  },
+  "fit_z_mean": 0.917,
+  "fit_z_median": 0.859,
+  "within_1_sigma_share": 0.65,
+  "code_files": 18,
+  "code_fit_z_mean": 1.018,
+  "code_fit_z_median": 0.923,
+  "code_within_1_sigma_share": 0.611,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4014,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5986,
+    "tv_distance": 0.5634,
+    "cosine_similarity": 0.5731,
+    "offender_share": 0.5556,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3446,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6554,
+    "tv_distance": 0.6069,
+    "cosine_similarity": 0.4118,
+    "offender_share": 0.7222,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4943,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5057,
+    "tv_distance": 0.3889,
+    "cosine_similarity": 0.7964,
+    "offender_share": 0.5556,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-eval-arm-a",
+  "group": "other-method",
+  "java_files": 17,
+  "loc": 1112,
+  "runtime_calls_per_100_loc": 0.81,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 4.68,
+  "byte_backed_field_share": 0.0,
+  "methods": 171,
+  "method_lines_median": 3,
+  "method_lines_p90": 10,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Large Core Modules (3)": 9,
+   "Parameter Forwarders Files": 4,
+   "Interface Declarations Files": 2,
+   "State Mutators Files": 1,
+   "Compute Cores Files": 1
+  },
+  "fit_z_mean": 1.713,
+  "fit_z_median": 1.612,
+  "within_1_sigma_share": 0.235,
+  "code_files": 17,
+  "code_fit_z_mean": 1.713,
+  "code_fit_z_median": 1.612,
+  "code_within_1_sigma_share": 0.235,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3616,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6384,
+    "tv_distance": 0.6157,
+    "cosine_similarity": 0.4952,
+    "offender_share": 0.5882,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3686,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6314,
+    "tv_distance": 0.6383,
+    "cosine_similarity": 0.4683,
+    "offender_share": 0.7647,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4664,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5336,
+    "tv_distance": 0.4412,
+    "cosine_similarity": 0.7374,
+    "offender_share": 0.5882,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-eval-arm-b",
+  "group": "other-method",
+  "java_files": 19,
+  "loc": 1061,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 6.6,
+  "byte_backed_field_share": 0.0,
+  "methods": 126,
+  "method_lines_median": 3.0,
+  "method_lines_p90": 12,
+  "methods_over_60_lines_share": 0.008,
+  "archetype_mix": {
+   "State Mutators Files": 6,
+   "Parameter Forwarders Files": 5,
+   "Large Core Modules (3)": 4,
+   "Large Core Modules (2)": 2,
+   "Many-Argument Workhorses Files": 1,
+   "Data / Markup / Trivial": 1
+  },
+  "fit_z_mean": 1.08,
+  "fit_z_median": 1.103,
+  "within_1_sigma_share": 0.474,
+  "code_files": 18,
+  "code_fit_z_mean": 1.14,
+  "code_fit_z_median": 1.117,
+  "code_within_1_sigma_share": 0.444,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4022,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5978,
+    "tv_distance": 0.536,
+    "cosine_similarity": 0.5796,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.484,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.516,
+    "tv_distance": 0.4074,
+    "cosine_similarity": 0.7819,
+    "offender_share": 0.2778,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4086,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5914,
+    "tv_distance": 0.4444,
+    "cosine_similarity": 0.7083,
+    "offender_share": 0.5,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-pr167",
+  "group": "other-method",
+  "java_files": 6,
+  "loc": 375,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.53,
+  "byte_backed_field_share": 0.0,
+  "methods": 19,
+  "method_lines_median": 16,
+  "method_lines_p90": 28,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Large Core Modules (3)": 3,
+   "Encapsulated Accessors Files": 2,
+   "Many-Argument Workhorses Files": 1
+  },
+  "fit_z_mean": 1.341,
+  "fit_z_median": 1.385,
+  "within_1_sigma_share": 0.333,
+  "code_files": 6,
+  "code_fit_z_mean": 1.341,
+  "code_fit_z_median": 1.385,
+  "code_within_1_sigma_share": 0.333,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3263,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6737,
+    "tv_distance": 0.5923,
+    "cosine_similarity": 0.6343,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2876,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7124,
+    "tv_distance": 0.7081,
+    "cosine_similarity": 0.4497,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.33,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.67,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.6429,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-pr168",
+  "group": "other-method",
+  "java_files": 6,
+  "loc": 377,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 5.31,
+  "byte_backed_field_share": 0.0,
+  "methods": 21,
+  "method_lines_median": 9,
+  "method_lines_p90": 21,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Large Core Modules (3)": 3,
+   "Encapsulated Accessors Files": 2,
+   "Large Core Modules": 1
+  },
+  "fit_z_mean": 1.208,
+  "fit_z_median": 1.3,
+  "within_1_sigma_share": 0.333,
+  "code_files": 6,
+  "code_fit_z_mean": 1.208,
+  "code_fit_z_median": 1.3,
+  "code_within_1_sigma_share": 0.333,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3227,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6773,
+    "tv_distance": 0.5935,
+    "cosine_similarity": 0.6335,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.249,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.751,
+    "tv_distance": 0.7401,
+    "cosine_similarity": 0.4283,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.33,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.67,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.6429,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-pr214",
+  "group": "other-method",
+  "java_files": 9,
+  "loc": 389,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 2.06,
+  "byte_backed_field_share": 0.0,
+  "methods": 32,
+  "method_lines_median": 8.0,
+  "method_lines_p90": 18,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Large Core Modules (3)": 3,
+   "Many-Argument Workhorses Files": 2,
+   "Parameter Forwarders Files": 2,
+   "Compute Cores Files": 1,
+   "Data / Markup / Trivial": 1
+  },
+  "fit_z_mean": 0.607,
+  "fit_z_median": 0.485,
+  "within_1_sigma_share": 0.778,
+  "code_files": 8,
+  "code_fit_z_mean": 0.683,
+  "code_fit_z_median": 0.563,
+  "code_within_1_sigma_share": 0.75,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.2318,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7682,
+    "tv_distance": 0.7286,
+    "cosine_similarity": 0.3981,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2627,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7373,
+    "tv_distance": 0.7387,
+    "cosine_similarity": 0.3659,
+    "offender_share": 0.875,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3071,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6929,
+    "tv_distance": 0.5556,
+    "cosine_similarity": 0.6299,
+    "offender_share": 0.375,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-pr220",
+  "group": "other-method",
+  "java_files": 7,
+  "loc": 515,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 1.94,
+  "byte_backed_field_share": 0.0,
+  "methods": 35,
+  "method_lines_median": 9,
+  "method_lines_p90": 19,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 4,
+   "Large Core Modules (3)": 2,
+   "State Mutators Files": 1
+  },
+  "fit_z_mean": 1.689,
+  "fit_z_median": 1.807,
+  "within_1_sigma_share": 0.286,
+  "code_files": 7,
+  "code_fit_z_mean": 1.689,
+  "code_fit_z_median": 1.807,
+  "code_within_1_sigma_share": 0.286,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3434,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6566,
+    "tv_distance": 0.6002,
+    "cosine_similarity": 0.4929,
+    "offender_share": 0.5714,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.331,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.669,
+    "tv_distance": 0.6564,
+    "cosine_similarity": 0.4673,
+    "offender_share": 0.8571,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4672,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5328,
+    "tv_distance": 0.4444,
+    "cosine_similarity": 0.7582,
+    "offender_share": 0.5714,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "devin-pr229",
+  "group": "other-method",
+  "java_files": 1,
+  "loc": 180,
+  "runtime_calls_per_100_loc": 0.0,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 16.67,
+  "byte_backed_field_share": 0.0,
+  "methods": 10,
+  "method_lines_median": 6.5,
+  "method_lines_p90": 23,
+  "methods_over_60_lines_share": 0.1,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 1
+  },
+  "fit_z_mean": 0.524,
+  "fit_z_median": 0.524,
+  "within_1_sigma_share": 1.0,
+  "code_files": 1,
+  "code_fit_z_mean": 0.524,
+  "code_fit_z_median": 0.524,
+  "code_within_1_sigma_share": 1.0,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.2697,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7303,
+    "tv_distance": 0.7365,
+    "cosine_similarity": 0.6533,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.1611,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.8389,
+    "tv_distance": 0.8666,
+    "cosine_similarity": 0.3338,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.1908,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.8092,
+    "tv_distance": 0.8333,
+    "cosine_similarity": 0.4009,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "model-ports-carddemo",
+  "group": "llm-port",
+  "java_files": 36,
+  "loc": 18919,
+  "runtime_calls_per_100_loc": 24.41,
+  "dispatch_markers_per_100_loc": 1.935,
+  "cobol_style_names_per_100_loc": 0.65,
+  "byte_backed_field_share": 0.697,
+  "methods": 1009,
+  "method_lines_median": 7,
+  "method_lines_p90": 35,
+  "methods_over_60_lines_share": 0.029,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 19,
+   "Large Core Modules (3)": 16,
+   "Large Core Modules": 1
+  },
+  "fit_z_mean": 1.163,
+  "fit_z_median": 1.199,
+  "within_1_sigma_share": 0.417,
+  "code_files": 36,
+  "code_fit_z_mean": 1.163,
+  "code_fit_z_median": 1.199,
+  "code_within_1_sigma_share": 0.417,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3663,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6337,
+    "tv_distance": 0.5935,
+    "cosine_similarity": 0.7275,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2661,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7339,
+    "tv_distance": 0.7401,
+    "cosine_similarity": 0.4544,
+    "offender_share": 0.9722,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3536,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6464,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.6504,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "model-ports-cbsa",
+  "group": "llm-port",
+  "java_files": 3,
+  "loc": 1784,
+  "runtime_calls_per_100_loc": 43.5,
+  "dispatch_markers_per_100_loc": 3.924,
+  "cobol_style_names_per_100_loc": 0.39,
+  "byte_backed_field_share": 0.611,
+  "methods": 87,
+  "method_lines_median": 6,
+  "method_lines_p90": 35,
+  "methods_over_60_lines_share": 0.08,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 2,
+   "Large Core Modules (3)": 1
+  },
+  "fit_z_mean": 0.717,
+  "fit_z_median": 0.96,
+  "within_1_sigma_share": 0.667,
+  "code_files": 3,
+  "code_fit_z_mean": 0.717,
+  "code_fit_z_median": 0.96,
+  "code_within_1_sigma_share": 0.667,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3754,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6246,
+    "tv_distance": 0.5935,
+    "cosine_similarity": 0.7429,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2601,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7399,
+    "tv_distance": 0.743,
+    "cosine_similarity": 0.4368,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3446,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6554,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.5976,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "model-ports-genapp",
+  "group": "llm-port",
+  "java_files": 11,
+  "loc": 6427,
+  "runtime_calls_per_100_loc": 23.07,
+  "dispatch_markers_per_100_loc": 1.338,
+  "cobol_style_names_per_100_loc": 0.08,
+  "byte_backed_field_share": 0.584,
+  "methods": 240,
+  "method_lines_median": 6.0,
+  "method_lines_p90": 54,
+  "methods_over_60_lines_share": 0.096,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 9,
+   "Large Core Modules (3)": 2
+  },
+  "fit_z_mean": 1.058,
+  "fit_z_median": 1.171,
+  "within_1_sigma_share": 0.182,
+  "code_files": 11,
+  "code_fit_z_mean": 1.058,
+  "code_fit_z_median": 1.171,
+  "code_within_1_sigma_share": 0.182,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3628,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6372,
+    "tv_distance": 0.5935,
+    "cosine_similarity": 0.7147,
+    "offender_share": 0.8182,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.243,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.757,
+    "tv_distance": 0.743,
+    "cosine_similarity": 0.3929,
+    "offender_share": 0.8182,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3098,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6902,
+    "tv_distance": 0.6515,
+    "cosine_similarity": 0.5073,
+    "offender_share": 0.8182,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "cobolrt-runtime",
+  "group": "runtime",
+  "java_files": 58,
+  "loc": 12122,
+  "runtime_calls_per_100_loc": 0.61,
+  "dispatch_markers_per_100_loc": 0.016,
+  "cobol_style_names_per_100_loc": 1.53,
+  "byte_backed_field_share": 0.0,
+  "methods": 943,
+  "method_lines_median": 6,
+  "method_lines_p90": 22,
+  "methods_over_60_lines_share": 0.027,
+  "archetype_mix": {
+   "Large Core Modules (3)": 25,
+   "Encapsulated Accessors Files": 17,
+   "Compute Cores Files": 6,
+   "Parameter Forwarders Files": 5,
+   "Data / Markup / Trivial": 2,
+   "Interface Declarations Files": 1,
+   "State Mutators Files": 1,
+   "Type Conversions Files": 1
+  },
+  "fit_z_mean": 1.074,
+  "fit_z_median": 1.164,
+  "within_1_sigma_share": 0.466,
+  "code_files": 56,
+  "code_fit_z_mean": 1.112,
+  "code_fit_z_median": 1.23,
+  "code_within_1_sigma_share": 0.446,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.469,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.531,
+    "tv_distance": 0.4538,
+    "cosine_similarity": 0.7052,
+    "offender_share": 0.5536,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3986,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6014,
+    "tv_distance": 0.5886,
+    "cosine_similarity": 0.5032,
+    "offender_share": 0.75,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4791,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5209,
+    "tv_distance": 0.4861,
+    "cosine_similarity": 0.7435,
+    "offender_share": 0.5714,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ }
+]

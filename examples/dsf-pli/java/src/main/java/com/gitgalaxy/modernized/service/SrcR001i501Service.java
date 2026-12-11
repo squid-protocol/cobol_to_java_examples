@@ -174,7 +174,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:1636 (paragraph P30_SKRIV_KEYFIL) routes ERROR to L117.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1636(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L117 at line 1636", e);
@@ -183,7 +183,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:1637 (paragraph P30_SKRIV_KEYFIL) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL1637(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 1637", e);
@@ -192,7 +192,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:1731 (paragraph P40_SKRIV_KOMPREC) routes ERROR to L11X.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1731(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L11X at line 1731", e);
@@ -201,7 +201,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS ABEND ABCODE(STOP) at src/R001I501.pli:2024 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendStopL2024() {
@@ -210,7 +210,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:2115 (paragraph SKRIV_FFU_DATA) routes ERROR to L120.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2115(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L120 at line 2115", e);
@@ -219,7 +219,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:2116 (paragraph SKRIV_FFU_DATA) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL2116(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 2116", e);
@@ -228,7 +228,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:2209 (paragraph SKRIV_BREV) routes ERROR to IKKE_FUNNET1.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2209(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL IKKE_FUNNET1 at line 2209", e);
@@ -237,7 +237,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:2578 (paragraph SKRIV_BREV) routes ERROR to IKKE_FUNNET2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2578(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL IKKE_FUNNET2 at line 2578", e);
@@ -246,7 +246,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:3543 (paragraph SKRIV_OLINNTE) routes ERROR to L126.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL3543(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L126 at line 3543", e);
@@ -255,7 +255,7 @@ public class SrcR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I501.pli:3544 (paragraph SKRIV_OLINNTE) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL3544(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 3544", e);

@@ -17,6 +17,7 @@ import com.gitgalaxy.modernized.dto.contract.LgstsqDfhcommarea;
 import com.gitgalaxy.modernized.dto.contract.Lgupdb01Dfhcommarea;
 import com.gitgalaxy.modernized.dto.contract.Lgupvs01Dfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.EndowmentRepository;
 import com.gitgalaxy.modernized.repository.db2.HouseRepository;
 import com.gitgalaxy.modernized.repository.db2.MotorRepository;
@@ -79,7 +80,7 @@ public class Lgupdb01Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGUPVS01) at 209: the CSD routes it to region DOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgupvs01Dfhcommarea remoteLgupvs01L209(Lgupvs01Dfhcommarea request) {
         return dor1RemoteClient.linkLgupvs01(request);
     }
@@ -95,14 +96,14 @@ public class Lgupdb01Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchLgupvs01L209(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at base/src/lgupdb01.cbl:338 (paragraph UPDATE-POLICY-DB2-INFO): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL338() {
         throw new UnitOfWorkRollbackException("LGUPDB01", "base/src/lgupdb01.cbl:338");
@@ -110,7 +111,7 @@ public class Lgupdb01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGCA) at base/src/lgupdb01.cbl:186 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgcaL186() {

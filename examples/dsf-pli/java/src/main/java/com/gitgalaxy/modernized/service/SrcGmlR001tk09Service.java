@@ -66,7 +66,7 @@ public class SrcGmlR001tk09Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL457(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -75,7 +75,7 @@ public class SrcGmlR001tk09Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL1161(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -84,7 +84,7 @@ public class SrcGmlR001tk09Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL1263(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -93,7 +93,7 @@ public class SrcGmlR001tk09Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL1355(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -102,14 +102,14 @@ public class SrcGmlR001tk09Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL1446(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R001TK09.pli:1855 (paragraph SKRIV_FEILMELDING): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1855() {
         throw new UnitOfWorkRollbackException("SRC__GML__R001TK09", "src/GML/R001TK09.pli:1855");
@@ -117,7 +117,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001TK09.pli:211 (paragraph R001TK9) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL211(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 211", e);
@@ -126,7 +126,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:901 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL901() {
@@ -135,7 +135,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:912 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL912() {
@@ -144,7 +144,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:936 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL936() {
@@ -153,7 +153,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:947 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL947() {
@@ -162,7 +162,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:975 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL975() {
@@ -171,7 +171,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:986 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL986() {
@@ -180,7 +180,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1011 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1011() {
@@ -189,7 +189,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1022 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1022() {
@@ -198,7 +198,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1050 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1050() {
@@ -207,7 +207,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1061 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1061() {
@@ -216,7 +216,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1085 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1085() {
@@ -225,7 +225,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1096 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1096() {
@@ -234,7 +234,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1471 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1471() {
@@ -243,7 +243,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1485 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1485() {
@@ -252,7 +252,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1510 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1510() {
@@ -261,7 +261,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1524 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1524() {
@@ -270,7 +270,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1549 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1549() {
@@ -279,7 +279,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1563 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1563() {
@@ -288,7 +288,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1588 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1588() {
@@ -297,7 +297,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1602 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1602() {
@@ -306,7 +306,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1627 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1627() {
@@ -315,7 +315,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1641 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1641() {
@@ -324,7 +324,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1666 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1666() {
@@ -333,7 +333,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1680 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1680() {
@@ -342,7 +342,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1705 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1705() {
@@ -351,7 +351,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1719 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1719() {
@@ -360,7 +360,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1774 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1774() {
@@ -369,7 +369,7 @@ public class SrcGmlR001tk09Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001TK09.pli:1793 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1793() {

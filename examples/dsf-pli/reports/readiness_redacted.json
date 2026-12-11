@@ -7,10 +7,10 @@
       "2": 0,
       "3": 0,
       "4": 0,
-      "none": 6
+      "none": 5
     },
     "mixed": 0,
-    "programs": 7,
+    "programs": 6,
     "tells": {
       "dli": 1
     }
@@ -18,51 +18,47 @@
   "features": {
     "compile_options": {
       "ARITH: COMPAT": {
-        "count": 7,
+        "count": 6,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "INTDATE: ANSI": {
-        "count": 7,
+        "count": 6,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "NUMPROC: NOPFD": {
-        "count": 7,
+        "count": 6,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "TRUNC: STD": {
-        "count": 7,
+        "count": 6,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       }
     },
@@ -70,193 +66,182 @@
       "BINARY": {
         "count": 2,
         "programs": [
-          "P-780c7c9da249"
+          "P-f3ef8dbfd326"
         ]
       },
       "EDITED": {
         "count": 20,
         "programs": [
-          "P-03219144cde3"
+          "P-fe5913d66c45"
         ]
       },
       "PACKED": {
-        "count": 127,
+        "count": 125,
         "programs": [
-          "P-03219144cde3",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2"
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       }
     },
     "statements": {
       "ARITH": {
-        "count": 9,
+        "count": 8,
         "programs": [
-          "P-03219144cde3",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-9683dc12db15",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "CALL": {
         "count": 3,
         "programs": [
-          "P-03219144cde3",
-          "P-8b6072087b59"
+          "P-b1efef7cc266",
+          "P-fe5913d66c45"
         ]
       },
       "CLOSE": {
-        "count": 8,
+        "count": 7,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "COMPUTE": {
         "count": 5,
         "programs": [
-          "P-03219144cde3"
+          "P-fe5913d66c45"
         ]
       },
       "DISPLAY": {
         "count": 2,
         "programs": [
-          "P-03219144cde3",
-          "P-780c7c9da249"
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "ENTRY": {
         "count": 1,
         "programs": [
-          "P-8b6072087b59"
+          "P-b1efef7cc266"
         ]
       },
       "EXHIBIT": {
         "count": 1,
         "programs": [
-          "P-8b6072087b59"
+          "P-b1efef7cc266"
         ]
       },
       "EXIT": {
         "count": 1,
         "programs": [
-          "P-8b6072087b59"
+          "P-b1efef7cc266"
         ]
       },
       "GOTO": {
-        "count": 80,
+        "count": 69,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "IF": {
-        "count": 43,
+        "count": 40,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "MOVE": {
-        "count": 93,
+        "count": 88,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "NEXT-SENTENCE": {
         "count": 2,
         "programs": [
-          "P-03219144cde3"
+          "P-fe5913d66c45"
         ]
       },
       "OPEN": {
-        "count": 12,
+        "count": 11,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "PERFORM": {
         "count": 2,
         "programs": [
-          "P-780c7c9da249",
-          "P-8b6072087b59"
+          "P-b1efef7cc266",
+          "P-f3ef8dbfd326"
         ]
       },
       "READ": {
-        "count": 19,
+        "count": 14,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "STOP": {
-        "count": 9,
+        "count": 8,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       },
       "WRITE": {
-        "count": 26,
+        "count": 25,
         "programs": [
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326"
         ]
       },
       "unknown": {
-        "count": 19,
+        "count": 18,
         "programs": [
-          "P-03219144cde3",
-          "P-0cd1becb361c",
-          "P-3be97bbd176d",
-          "P-780c7c9da249",
-          "P-8b6072087b59",
-          "P-b929117a74a2",
-          "P-f6becc76c648"
+          "P-41e0b62d8c0e",
+          "P-9683dc12db15",
+          "P-b1efef7cc266",
+          "P-e74adcc5e4b6",
+          "P-f3ef8dbfd326",
+          "P-fe5913d66c45"
         ]
       }
     }
@@ -266,23 +251,10 @@
     {
       "earliest": null,
       "era": null,
-      "holes": 21,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "P-03219144cde3",
-      "statements": 96,
-      "status": "parsed",
-      "tells": [],
-      "translated_statements": 75,
-      "translation": "holes"
-    },
-    {
-      "earliest": null,
-      "era": null,
       "holes": 16,
       "kind": "cobol",
       "mixed": false,
-      "name": "P-0cd1becb361c",
+      "name": "P-41e0b62d8c0e",
       "statements": 31,
       "status": "parsed",
       "tells": [],
@@ -292,27 +264,14 @@
     {
       "earliest": null,
       "era": null,
-      "holes": 9,
+      "holes": 16,
       "kind": "cobol",
       "mixed": false,
-      "name": "P-3be97bbd176d",
-      "statements": 25,
+      "name": "P-9683dc12db15",
+      "statements": 42,
       "status": "parsed",
       "tells": [],
-      "translated_statements": 16,
-      "translation": "holes"
-    },
-    {
-      "earliest": null,
-      "era": null,
-      "holes": 9,
-      "kind": "cobol",
-      "mixed": false,
-      "name": "P-780c7c9da249",
-      "statements": 71,
-      "status": "parsed",
-      "tells": [],
-      "translated_statements": 62,
+      "translated_statements": 26,
       "translation": "holes"
     },
     {
@@ -321,7 +280,7 @@
       "holes": 7,
       "kind": "cobol",
       "mixed": false,
-      "name": "P-8b6072087b59",
+      "name": "P-b1efef7cc266",
       "statements": 28,
       "status": "parsed",
       "tells": [
@@ -340,7 +299,7 @@
       "holes": 9,
       "kind": "cobol",
       "mixed": false,
-      "name": "P-b929117a74a2",
+      "name": "P-e74adcc5e4b6",
       "statements": 25,
       "status": "parsed",
       "tells": [],
@@ -350,14 +309,27 @@
     {
       "earliest": null,
       "era": null,
-      "holes": 16,
+      "holes": 9,
       "kind": "cobol",
       "mixed": false,
-      "name": "P-f6becc76c648",
-      "statements": 42,
+      "name": "P-f3ef8dbfd326",
+      "statements": 71,
       "status": "parsed",
       "tells": [],
-      "translated_statements": 26,
+      "translated_statements": 62,
+      "translation": "holes"
+    },
+    {
+      "earliest": null,
+      "era": null,
+      "holes": 21,
+      "kind": "cobol",
+      "mixed": false,
+      "name": "P-fe5913d66c45",
+      "statements": 96,
+      "status": "parsed",
+      "tells": [],
+      "translated_statements": 75,
       "translation": "holes"
     }
   ],
@@ -370,41 +342,41 @@
         "only": 0,
         "only_by_era": {},
         "rule": "CLOSE: no batch package",
-        "touched": 7
-      },
-      {
-        "one_away": 0,
-        "only": 0,
-        "only_by_era": {},
-        "rule": "OPEN: no batch package",
-        "touched": 7
-      },
-      {
-        "one_away": 0,
-        "only": 0,
-        "only_by_era": {},
-        "rule": "READ: no batch package",
-        "touched": 7
-      },
-      {
-        "one_away": 0,
-        "only": 0,
-        "only_by_era": {},
-        "rule": "WRITE: no batch package",
         "touched": 6
       },
       {
         "one_away": 0,
         "only": 0,
         "only_by_era": {},
-        "rule": "HOLE: not modelled",
-        "touched": 4
+        "rule": "OPEN: no batch package",
+        "touched": 6
+      },
+      {
+        "one_away": 0,
+        "only": 0,
+        "only_by_era": {},
+        "rule": "READ: no batch package",
+        "touched": 6
+      },
+      {
+        "one_away": 0,
+        "only": 0,
+        "only_by_era": {},
+        "rule": "WRITE: no batch package",
+        "touched": 5
       },
       {
         "one_away": 0,
         "only": 0,
         "only_by_era": {},
         "rule": "HOLE",
+        "touched": 3
+      },
+      {
+        "one_away": 0,
+        "only": 0,
+        "only_by_era": {},
+        "rule": "HOLE: not modelled",
         "touched": 3
       },
       {
@@ -438,14 +410,14 @@
     ]
   },
   "schema": "gitgalaxy-assess/1",
-  "tool_version": "2.4.9.dev334+gacd547e89.d20260901",
+  "tool_version": "2.9.2.dev492+gfaea7488f",
   "totals": {
     "assembler_members": 0,
-    "parsed": 7,
-    "programs": 7,
+    "parsed": 6,
+    "programs": 6,
     "refused_by_family": 0,
     "translation": {
-      "holes": 7,
+      "holes": 6,
       "refused": 0,
       "whole": 0
     },

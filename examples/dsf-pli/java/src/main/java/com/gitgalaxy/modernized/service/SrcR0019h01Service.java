@@ -35,7 +35,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 410: PF1 -> PF1
  *
  * Screens (#3619): none resolved.
@@ -208,7 +208,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/R0019H01.pli:802 (paragraph R0019H).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL802() {
@@ -218,7 +218,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0019H01.pli:1134 (paragraph R0019H): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1134() {
         throw new UnitOfWorkRollbackException("SRC__R0019H01", "src/R0019H01.pli:1134");
@@ -226,7 +226,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0019H01.pli:1268 (paragraph P010_FEIL_I_BEH): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1268() {
         throw new UnitOfWorkRollbackException("SRC__R0019H01", "src/R0019H01.pli:1268");
@@ -234,7 +234,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H01.pli:486 (paragraph R0019H) routes NOTFND to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL486(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND at line 486", e);
@@ -243,7 +243,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H01.pli:486 (paragraph R0019H) routes ENDFILE to NOTFND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL486(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND at line 486", e);
@@ -252,7 +252,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H01.pli:661 (paragraph R0019H) routes EXPIRED to EXPIRED.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionExpiredL661(CicsConditionException e) {
         log.info("HANDLE CONDITION EXPIRED LABEL EXPIRED at line 661", e);
@@ -261,7 +261,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H01.pli:1109 (paragraph R0019H) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1109(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1109", e);
@@ -270,7 +270,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H01.pli:1218 (paragraph R0019H) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1218(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1218", e);
@@ -279,7 +279,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R0019H01.pli:1233 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL1233() {
@@ -288,7 +288,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H01.pli:1557 (paragraph P050_SKRIV_OMRFEIL) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1557(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 1557", e);
@@ -297,7 +297,7 @@ public class SrcR0019h01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0019H01.pli:2077 (paragraph P099_FNR_KONTROLL) routes ERROR to F999.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2077(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL F999 at line 2077", e);

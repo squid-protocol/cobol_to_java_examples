@@ -20,7 +20,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * WRITEQ at line 517 tests NORMAL
  * TODO: the RESP of RECEIVE at line 598 (paragraph RECEIVE-TRNRPT-SCREEN) is never tested
  * Screens (#3619): Corpt0aScreen.
@@ -127,7 +127,7 @@ public class Corpt00cService {
     }
 
     /** CALL 'CSUTLDTC' at app/cbl/CORPT00C.cbl:392, app/cbl/CORPT00C.cbl:412; the parameters are Csutldtc's USING items.
-     *  Call targets open (9 public / 0 private estates); CALL USING open (5 public / 0 private estates). */
+     *  Call targets open (9 public / 0 private estates); CALL USING open (6 public / 0 private estates). */
     public int callCsutldtc(CobolRef<String> lsDate, CobolRef<String> lsDateFormat, CobolRef<String> lsResult) {
         return csutldtcService.getObject().handleCall(lsDate, lsDateFormat, lsResult);
     }
@@ -136,7 +136,7 @@ public class Corpt00cService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchCdemoToProgramL548(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -144,7 +144,7 @@ public class Corpt00cService {
     /** EXEC CICS WRITEQ TD QUEUE('JOBS') FROM(JCL-RECORD) at app/cbl/CORPT00C.cbl:517 (#3620).
      *  Route: reader -- the internal reader (DD INREADER): its records are JCL.
      *  The job submission itself is this service's submit helper (#3622).
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void writeqTdJobsL517(String record) {
         transientData.write("JOBS", record);
     }

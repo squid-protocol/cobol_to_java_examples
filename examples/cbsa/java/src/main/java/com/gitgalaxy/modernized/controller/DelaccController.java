@@ -18,8 +18,8 @@ import com.gitgalaxy.modernized.service.DelaccService;
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: PARMS-SUBPGM (src/base/cobol_src/BNK1DAC.cbl, 122 bytes) -> DelaccDfhcommarea.
  * TODO: callers also pass DELACC-COMMAREA (src/base/cobol_src/DELCUS.cbl, 118 bytes) at src/base/cobol_src/DELCUS.cbl:312.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/delacc")

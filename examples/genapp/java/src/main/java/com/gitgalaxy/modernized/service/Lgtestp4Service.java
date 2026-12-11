@@ -22,7 +22,7 @@ import com.gitgalaxy.modernized.exception.*;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 59: CLEAR -> CLEARIT
  *   HANDLE AID at line 59: PF3 -> ENDIT
  *
@@ -77,26 +77,26 @@ public class Lgtestp4Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGIPOL01) at 122: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgipol01Dfhcommarea remoteLgipol01L122(Lgipol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgipol01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGAPOL01) at 178: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgapol01Dfhcommarea remoteLgapol01L178(Lgapol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgapol01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGDPOL01) at 201: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgdpol01Dfhcommarea remoteLgdpol01L201(Lgdpol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgdpol01(request);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at base/src/lgtestp4.cbl:183 (paragraph A-GAIN): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL183() {
         throw new UnitOfWorkRollbackException("LGTESTP4", "base/src/lgtestp4.cbl:183");
@@ -104,7 +104,7 @@ public class Lgtestp4Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at base/src/lgtestp4.cbl:206 (paragraph A-GAIN): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL206() {
         throw new UnitOfWorkRollbackException("LGTESTP4", "base/src/lgtestp4.cbl:206");
@@ -112,7 +112,7 @@ public class Lgtestp4Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at base/src/lgtestp4.cbl:62 (paragraph A-GAIN) routes MAPFAIL to ENDIT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionMapfailL62(CicsConditionException e) {
         log.info("HANDLE CONDITION MAPFAIL LABEL ENDIT at line 62", e);

@@ -22,7 +22,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 111 tests NORMAL
  * TODO: the RESP of ASSIGN at line 79 (paragraph MAINLINE) is never tested
  * TODO: the RESP of ASSIGN at line 83 (paragraph MAINLINE) is never tested

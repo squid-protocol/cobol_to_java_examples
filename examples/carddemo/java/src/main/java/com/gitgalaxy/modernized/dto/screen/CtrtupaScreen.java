@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map CTRTUPA of mapset COTRTUP (app/app-transaction-type-db2/bms/COTRTUP.bms): the screen as a view model (#3619).
  * SEND at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:1433; RECEIVE at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:642.
  * One property per named field (symbolic map CTRTUPAI / CTRTUPAO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

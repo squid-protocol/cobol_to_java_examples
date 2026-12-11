@@ -180,7 +180,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:1630 (paragraph P30_SKRIV_KEYFIL) routes ERROR to L110.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1630(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L110 at line 1630", e);
@@ -189,7 +189,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:1631 (paragraph P30_SKRIV_KEYFIL) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL1631(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 1631", e);
@@ -198,7 +198,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:1728 (paragraph P40_SKRIV_KOMPREC) routes ERROR to L115.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL1728(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L115 at line 1728", e);
@@ -207,7 +207,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS ABEND ABCODE(STOP) at src/GML/R001I501.pli:2020 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendStopL2020() {
@@ -216,7 +216,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:2127 (paragraph SKRIV_FFU_DATA) routes ERROR to L120.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2127(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L120 at line 2127", e);
@@ -225,7 +225,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:2128 (paragraph SKRIV_FFU_DATA) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL2128(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 2128", e);
@@ -234,7 +234,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:2221 (paragraph SKRIV_BREV) routes ERROR to IKKE_FUNNET1.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2221(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL IKKE_FUNNET1 at line 2221", e);
@@ -243,7 +243,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:2584 (paragraph SKRIV_BREV) routes ERROR to IKKE_FUNNET2.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL2584(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL IKKE_FUNNET2 at line 2584", e);
@@ -252,7 +252,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:3567 (paragraph SKRIV_LISTEDATA) routes ERROR to L125.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL3567(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L125 at line 3567", e);
@@ -261,7 +261,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:3568 (paragraph SKRIV_LISTEDATA) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL3568(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 3568", e);
@@ -270,7 +270,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:3831 (paragraph SKRIV_LISTEDATA_KORR) routes ERROR to L105.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL3831(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL L105 at line 3831", e);
@@ -279,7 +279,7 @@ public class SrcGmlR001i501Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I501.pli:3832 (paragraph SKRIV_LISTEDATA_KORR) routes DUPREC to ALT_OK.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionDuprecL3832(CicsConditionException e) {
         log.info("HANDLE CONDITION DUPREC LABEL ALT_OK at line 3832", e);

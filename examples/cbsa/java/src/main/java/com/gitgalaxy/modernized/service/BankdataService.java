@@ -16,6 +16,7 @@ import com.gitgalaxy.modernized.entity.vsam.OutputData;
 import com.gitgalaxy.modernized.entity.vsam.OutputDataKey;
 import com.gitgalaxy.modernized.repository.db2.AccountRepository;
 import com.gitgalaxy.modernized.repository.db2.ControlRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.vsam.OutputDataRepository;
 import java.math.BigDecimal;
 import java.util.List;
@@ -40,7 +41,7 @@ public class BankdataService {
 
     /**
      * EXEC SQL COMMIT WORK at src/base/cobol_src/BANKDATA.cbl:581 (paragraph A010).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL581() {
@@ -50,7 +51,7 @@ public class BankdataService {
 
     /**
      * EXEC SQL COMMIT WORK at src/base/cobol_src/BANKDATA.cbl:706 (paragraph DA010).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL706() {
@@ -60,7 +61,7 @@ public class BankdataService {
 
     /**
      * EXEC SQL COMMIT WORK at src/base/cobol_src/BANKDATA.cbl:1375 (paragraph DBR010).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL1375() {
@@ -73,7 +74,7 @@ public class BankdataService {
      *  text its EXEC PARM= passes (null without one) -- a PROCEDURE DIVISION USING area's data.
      *  DD VSAM (OUTPUT) -> @BANK_PREFIX@.CUSTOMER.
      *  TODO: port the PROCEDURE DIVISION main line; return its RETURN-CODE.
-     *  JCL job flow field testing: open (5 public / 0 private estates). */
+     *  JCL job flow field testing: open (7 public / 0 private estates). */
     public int runBatch(List<Dd> dds, String parm) {
         return 0;
     }

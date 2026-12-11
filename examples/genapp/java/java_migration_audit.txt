@@ -23,18 +23,18 @@
 ----------------------------------------------------------
   • Programs with a skeleton : 31
   • Fact channel (ledger field)       facts  programs  field testing (public / private estates)
-    BMS screen fields                    52         5  open (3 / 0)
-    CALL USING                           31        31  open (5 / 0)
-    CICS resources                      337        31  open (5 / 0)
-    CICS task control                     5         3  open (5 / 0)
-    DB2 table access                     63         8  open (3 / 0)
+    BMS screen fields                    52         5  field-tested (5 / 0)
+    CALL USING                           31        31  open (6 / 0)
+    CICS resources                      337        31  open (8 / 0)
+    CICS task control                     5         3  open (6 / 0)
+    DB2 table access                     63         8  open (5 / 0)
     call targets                        106        26  open (9 / 0)
-    data moves                         1379        31  open (6 / 0)
-    dynamic call targets                 13        12  open (5 / 0)
-    entry transactions                  227        31  open (4 / 0)
-    record fields                       530        31  open (6 / 0)
+    data moves                         1379        31  open (9 / 0)
+    dynamic call targets                 13        12  open (8 / 0)
+    entry transactions                  227        31  open (5 / 0)
+    record fields                       530        31  field-tested (9 / 0)
     units                               162        31  open (9 / 0)
-    units of work and handlers          391        31  field-tested (6 / 0)
+    units of work and handlers          391        31  field-tested (9 / 0)
   'open' = verified on the keyed reference corpora, still being field-tested on fresh estates.
   • CICS programs (#3615)    : 31 -- 31 with a COMMAREA DTO, 10 transaction endpoints, 34 COMMAREA / channel DTOs
   • Service calls (#3616)    : 20 LINK, 0 XCTL, 0 CALL, 13 data-driven dispatch, 35 remote; 2 remote-region clients
@@ -44,7 +44,7 @@
   • DB2 tables (#3618)       : 8 repositories (0 with DECLAREd row classes), 35 statements as written; 1 positioned (TODO)
   • BMS screens (#3619)      : 5 view models (74 fields) for 5 programs; 43 SEND / 9 RECEIVE sites; 0 unresolved maps; UI: none
   • Messaging (#3620)        : 30 TS / 1 TD / 0 MQ sites; TD routes: 1 log; 0 MQ-triggered programs; adapter: in-memory
-  • Batch jobs (#3622)       : 29 JCL jobs -- 0 application (generated: 0 steps, 0 utility steps to port), 0 runner, 8 utility, 21 build (resources/batch/jcl-jobs.json)
+  • Batch jobs (#3622)       : 29 JCL jobs -- 0 generated (0 application, 0 utility; 0 steps, 0 utility steps to port), 0 runner, 8 utility, 21 build (resources/batch/jcl-jobs.json)
   • Units of work (#3621)   : 31 @Transactional services, 0 commit points, 10 rollback points, 24 abends, 5 handlers; 150 unchecked responses
   • Traceability (#3650)    : 697 artifacts, 848 facts, 266 TODOs -> traceability.json
 
@@ -62,7 +62,7 @@
 
 [4] AI AGENT GUARDRAIL
 ----------------------------------------------------------
-  • Baseline : 167 files, 214 classes, 9 SQL tables -> guardrail_baseline.json
+  • Baseline : 171 files, 219 classes, 9 SQL tables -> guardrail_baseline.json
   • Not run  : after agent edits, python -m gitgalaxy.tools.cobol_to_java.cobol_to_java_guardrail <this project>
 
 ==========================================================

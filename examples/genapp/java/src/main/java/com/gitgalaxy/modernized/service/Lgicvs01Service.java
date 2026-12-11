@@ -22,7 +22,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READQ at line 132 tests NORMAL
  * READQ at line 140 tests NORMAL
  * READ at line 199 tests NORMAL
@@ -90,31 +90,31 @@ public class Lgicvs01Service {
     }
 
     /** EXEC CICS READQ TS QUEUE(STSQ-NAME) INTO(READ-MSG) ITEM(1) at base/src/lgicvs01.cbl:132 (#3620). Shared through TS GENACNTL: written by base/src/lgsetup.cbl, base/src/lgtestc1.cbl; read by base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsGenacntlL132() {
         return tempStorage.readItem("GENACNTL", 1);
     }
 
     /** EXEC CICS READQ TS QUEUE(STSQ-NAME) INTO(READ-MSG) at base/src/lgicvs01.cbl:140 (#3620). Shared through TS GENACNTL: written by base/src/lgsetup.cbl, base/src/lgtestc1.cbl; read by base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsGenacntlL140() {
         return tempStorage.readNext("GENACNTL");
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-E) at base/src/lgicvs01.cbl:163 (#3620). Shared through TS GENACNTL: written by base/src/lgsetup.cbl, base/src/lgtestc1.cbl; read by base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL163(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-L) at base/src/lgicvs01.cbl:172 (#3620). Shared through TS GENACNTL: written by base/src/lgsetup.cbl, base/src/lgtestc1.cbl; read by base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL172(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG-H) at base/src/lgicvs01.cbl:181 (#3620). Shared through TS GENACNTL: written by base/src/lgsetup.cbl, base/src/lgtestc1.cbl; read by base/src/lgtestc1.cbl.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenacntlL181(String record) {
         return tempStorage.writeItem("GENACNTL", record);
     }

@@ -18,6 +18,7 @@ import com.gitgalaxy.modernized.dto.contract.InqacccuDfhcommarea;
 import com.gitgalaxy.modernized.entity.vsam.OutputData;
 import com.gitgalaxy.modernized.entity.vsam.OutputDataKey;
 import com.gitgalaxy.modernized.exception.*;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.ProctranRepository;
 import com.gitgalaxy.modernized.repository.vsam.OutputDataRepository;
 import java.math.BigDecimal;
@@ -27,7 +28,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 353 tests NORMAL,SYSIDERR
  * READ at line 371 tests NORMAL,NOTFND
  * DELETE at line 491 tests NORMAL,SYSIDERR
@@ -102,7 +103,7 @@ public class DelcusService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchInqcustProgramL260(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -111,7 +112,7 @@ public class DelcusService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL439(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -120,7 +121,7 @@ public class DelcusService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL565(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -129,7 +130,7 @@ public class DelcusService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL717(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -145,7 +146,7 @@ public class DelcusService {
 
     /**
      * EXEC CICS ABEND ABCODE(WPV6) at src/base/cobol_src/DELCUS.cbl:448 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendWpv6L448() {
@@ -154,7 +155,7 @@ public class DelcusService {
 
     /**
      * EXEC CICS ABEND ABCODE(WPV7) at src/base/cobol_src/DELCUS.cbl:574 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendWpv7L574() {
@@ -163,7 +164,7 @@ public class DelcusService {
 
     /**
      * EXEC CICS ABEND ABCODE(HWPT) at src/base/cobol_src/DELCUS.cbl:726 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHwptL726() {

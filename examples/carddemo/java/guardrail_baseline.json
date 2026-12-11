@@ -14,6 +14,22 @@
       "program": null,
       "sha256": "627d5c965fec5f2debe154c9f2736ea3fd9745275fe64a1bf57fca182fe1e52e"
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/AcctfileJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "AcctfileJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "acctfileJob"
+      ],
+      "program": null,
+      "sha256": "59ae098a2e3ef1b535ff06b9c6ab3667963508dc4b98231aa2b341fe9068c962"
+    },
     "src/main/java/com/gitgalaxy/modernized/batch/BatchJobController.java": {
       "calls": [],
       "classes": [
@@ -35,6 +51,22 @@
       "program": null,
       "sha256": "5a1a2078c64d473cdec4c468abcf13fe8f1d54a1ed6002d2b86db66faf2d2ea7"
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/CardfileJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "CardfileJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "cardfileJob"
+      ],
+      "program": null,
+      "sha256": "53cb0955d26825f9baca07f2e97a3ded9e15fc4d6a7b7ea4519c5416e21a801c"
+    },
     "src/main/java/com/gitgalaxy/modernized/batch/CbexportJobConfig.java": {
       "calls": [
         "CbexportService",
@@ -50,7 +82,7 @@
         "cbexportJob"
       ],
       "program": null,
-      "sha256": "2843a624bf99e0e147bce053b017110e8488d2413b5a0545342cc132432dd7a5"
+      "sha256": "90314cc3d637fac4956b482d78bcd3ef3c32a6800cc756006ca155363b2f9157"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/CbimportJobConfig.java": {
       "calls": [
@@ -67,7 +99,7 @@
         "cbimportJob"
       ],
       "program": null,
-      "sha256": "301cfafc103c3278162859f29a0991d1b0335b27a1b379eca118d6fbe658d88d"
+      "sha256": "815427c190d76d630bf1ff5ef78756757352f0fa98d666dddab7b8b55db655b3"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/Cbpaup0jJobConfig.java": {
       "calls": [
@@ -84,7 +116,23 @@
         "cbpaup0jJob"
       ],
       "program": null,
-      "sha256": "e79d7d9f843eede48dee889a75eba439121aaaef7142ebaaee0e7a9c28f7dfd7"
+      "sha256": "feaa959df5293d638bef8d8590d2bcc48c000c6fec8d4e84322bc0068a582491"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/ClosefilJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "ClosefilJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "closefilJob"
+      ],
+      "program": null,
+      "sha256": "d05494e3c98a19354a7c8acbbad4ec000bc686c179ea855e87043c8c221647de"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/CobolAbend.java": {
       "calls": [],
@@ -150,6 +198,23 @@
         "status"
       ]
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/CombtranJobConfig.java": {
+      "calls": [
+        "DfsortStepCombtranStep05rService",
+        "JobRepository"
+      ],
+      "classes": [
+        "CombtranJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "combtranJob"
+      ],
+      "program": null,
+      "sha256": "0fd0b5066e4ad0143609da944f4ff180cb26c07ca30dc10ddc99ca12195ac9d9"
+    },
     "src/main/java/com/gitgalaxy/modernized/batch/CreastmtJobConfig.java": {
       "calls": [
         "Cbstm03aService",
@@ -165,25 +230,101 @@
         "creastmtJob"
       ],
       "program": null,
-      "sha256": "037a884e150dfe531efd02f6161e0c4ab681b26847f4d52a25bd9ec868e04057"
+      "sha256": "31cc2812bb7a927ec52fc53c0686b31931dc68ef4dd74ef21a56ab09e253e177"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/CustfileJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "CustfileJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "custfileJob"
+      ],
+      "program": null,
+      "sha256": "949e0c4207676667a334069f515f4ec00f392e24bbbd1807a4384bd95adc04da"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/DalyrejsJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "DalyrejsJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "dalyrejsJob"
+      ],
+      "program": null,
+      "sha256": "733bdbe6d8a822f3945e5825dbdf78a99d038f5c9ad9c2883d61eab932538631"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/DatasetResolver.java": {
       "calls": [],
       "classes": [
-        "DatasetResolver"
+        "DatasetResolver",
+        "Group"
       ],
       "endpoints": [],
       "fields": [
-        "root"
+        "conflicting",
+        "createdHere",
+        "empty",
+        "groups",
+        "held",
+        "job",
+        "limit",
+        "made",
+        "modCreated",
+        "newest",
+        "root",
+        "running",
+        "scratch",
+        "spools"
       ],
       "kind": "other",
       "methods": [
         "DatasetResolver",
+        "allocate",
+        "allocateGeneration",
+        "base",
+        "bind",
+        "bound",
+        "concatenation",
+        "createEmpty",
+        "define",
+        "delete",
+        "deleteTemporary",
+        "empty",
+        "endGeneration",
+        "endJob",
+        "endStep",
+        "enter",
+        "generation",
+        "instream",
         "latest",
-        "path"
+        "numbers",
+        "ownTemporary",
+        "parts",
+        "path",
+        "refused",
+        "relative",
+        "relativeDd",
+        "rollIn",
+        "rollOff",
+        "setAside",
+        "spool",
+        "temporaries",
+        "temporary",
+        "unbind"
       ],
       "program": null,
-      "sha256": "b54d1a70314cedfd3c3cd13a4793005be67cbbfa71af3a06250c5bdbc4f2b804"
+      "sha256": "6585c42284438f104b639e571fa6f33e6296ad3016d0a23772b888bed434f0da"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/Dd.java": {
       "calls": [],
@@ -192,23 +333,137 @@
       ],
       "endpoints": [],
       "fields": [
+        "abnormalEnd",
         "dsn",
         "generation",
+        "kind",
         "name",
         "normalEnd",
-        "status"
+        "output",
+        "parts",
+        "status",
+        "sysoutClass"
       ],
       "kind": "other",
-      "methods": [],
+      "methods": [
+        "Dd",
+        "concatenated",
+        "dummy",
+        "endAfter",
+        "instream",
+        "onAbend",
+        "spool",
+        "unbindable"
+      ],
       "program": null,
-      "sha256": "95acf5a6f3ab293a2fdbd67c559443a8b06bb28aac58bd5b4dc97193050f5c03",
+      "sha256": "d7026a2af88bc9a389d492a434cf52be00172041de735ce029dfd1be07773112",
       "string_fields": [
+        "abnormalEnd",
         "dsn",
         "generation",
+        "kind",
         "name",
         "normalEnd",
-        "status"
+        "output",
+        "status",
+        "sysoutClass"
       ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/DefcustJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "DefcustJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "defcustJob"
+      ],
+      "program": null,
+      "sha256": "58f3fa7128b214e002e5c556e9c7aa28e0fe6971f4b29e2e36fa57e9df7a3b40"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/DefgdgbJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "DefgdgbJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "defgdgbJob"
+      ],
+      "program": null,
+      "sha256": "3727652630287abb0287e7aa65edf39590104891f343beba24b621ca44d4159e"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/DefgdgdJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "DefgdgdJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "defgdgdJob"
+      ],
+      "program": null,
+      "sha256": "c80b5f2ce8a620cdc9222ca976e9ef602aac67e2a3c8c6e97040580ac9fb2ad3"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/DiscgrpJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "DiscgrpJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "discgrpJob"
+      ],
+      "program": null,
+      "sha256": "836b118ae213c59ff2248c044773177e83d6281dc1925b325b64b6aea0d09eef"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/DusrsecjJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "DusrsecjJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "dusrsecjJob"
+      ],
+      "program": null,
+      "sha256": "a24e0454e1671eba04ebf7cdf3ea2fd4509b0889aec7982d10ccb5833418a933"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/EsdsrrdsJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "EsdsrrdsJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "esdsrrdsJob"
+      ],
+      "program": null,
+      "sha256": "81135f709deed19f04c2c4a907f1d6046a59f5c9f147a7ac330a3858c56a6c1b"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/IntcalcJobConfig.java": {
       "calls": [
@@ -225,7 +480,39 @@
         "intcalcJob"
       ],
       "program": null,
-      "sha256": "5a1aaa737b70b8459c04aabb82df720d2e147d9f7c2033efd7db27fbde1d73fd"
+      "sha256": "343dd90ce38efdef58eb294fd39bb462c1887f8797bc359274ea304f764eac4d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/Intrdrj1JobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "Intrdrj1JobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "intrdrj1Job"
+      ],
+      "program": null,
+      "sha256": "250023a5f15f09df55eb68aad3f76b8b7cb5787958b5431ec5fe1984b22781fa"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/Intrdrj2JobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "Intrdrj2JobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "intrdrj2Job"
+      ],
+      "program": null,
+      "sha256": "04b62a0754f0b2976c077ff35436cd40660805c8267af48c76e7a6a5c9b333ad"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/JclConditions.java": {
       "calls": [],
@@ -239,12 +526,17 @@
       "methods": [
         "JclConditions",
         "bypass",
+        "bypassed",
         "compare",
         "holds",
+        "liftsAbendDefault",
+        "refused",
+        "startsAfterAbend",
+        "testsHold",
         "tokens"
       ],
       "program": null,
-      "sha256": "49a387e78db80c867ec01cdbedce3b690deaa2547957efeff7d753a3adf97ade"
+      "sha256": "481706dd5d7c1dfec733357b92cc5accd94ff4c00854741ad038c677fb48a1ab"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/JclJobLauncher.java": {
       "calls": [],
@@ -272,20 +564,53 @@
       ],
       "endpoints": [],
       "fields": [
+        "allocating",
+        "catalogs",
+        "database",
         "datasets",
+        "ifChains",
         "skipUnimplemented"
       ],
       "kind": "other",
       "methods": [
         "JclSteps",
+        "abends",
+        "bind",
+        "cardImages",
         "copy",
+        "dropping",
+        "dsntiaul",
+        "ended",
+        "fixedCards",
         "guarded",
+        "guardedJob",
+        "idcams",
         "iefbr14",
+        "ifChain",
+        "inDataCharset",
+        "loadSeededClusters",
         "program",
+        "sameRecords",
         "utility"
       ],
       "program": null,
-      "sha256": "d930eb9a322dc904e2157bedbadddbc165f1f10eca2832b414c53fdc4527144c"
+      "sha256": "6acd398489dcac97821d6590fc2957d602b76b2cad83b9eb1a5179ec8592f2da"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/ListfilsJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "ListfilsJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "listfilsJob"
+      ],
+      "program": null,
+      "sha256": "df3bb2c691ca4b0e1a9456c5c16b0c507fd5a85a423aa879349199fdd6614077"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/LoadpadbJobConfig.java": {
       "calls": [
@@ -302,7 +627,7 @@
         "loadpadbJob"
       ],
       "program": null,
-      "sha256": "60315ccb594bc39a9ed21500376ac36a111c6eea79a70d01aea4d595f520ea4a"
+      "sha256": "cb0689a64046709809bd80417cabb9a8b2f5615c9757a6f5613b142e8e90658c"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/MainframeClock.java": {
       "calls": [],
@@ -342,7 +667,23 @@
         "mnttrdb2Job"
       ],
       "program": null,
-      "sha256": "c9cb59934c768be7ff71cea6aaa3e96e0aa7690cbed5732896aa1e11c8fa1f7f"
+      "sha256": "0792105aa11c31ec1d2b6d25779c5dfc80e249ff21459b8d97be848be10c74c5"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/OpenfilJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "OpenfilJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "openfilJob"
+      ],
+      "program": null,
+      "sha256": "4aac0bdd502df5ae1137be6041f55434de40e207e19884e996ba94f7ac4742ac"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/PosttranJobConfig.java": {
       "calls": [
@@ -359,7 +700,24 @@
         "posttranJob"
       ],
       "program": null,
-      "sha256": "0c0692ffb18a8bec63a14ee91318f72491cd98362cae5bdd7151666508625ba8"
+      "sha256": "4e0e6b2b65dc169e45835478f27da00f757c0c73cc4cd30076b1ad610bdacfb5"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/PrtcatblJobConfig.java": {
+      "calls": [
+        "DfsortStepPrtcatblStep10rService",
+        "JobRepository"
+      ],
+      "classes": [
+        "PrtcatblJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "prtcatblJob"
+      ],
+      "program": null,
+      "sha256": "a0ac019cd6bb5f02dbfc11f4ffe970b9728d57dcdafbf0cec56ad93b4a456024"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/ReadacctJobConfig.java": {
       "calls": [
@@ -376,7 +734,7 @@
         "readacctJob"
       ],
       "program": null,
-      "sha256": "3d4a881d9ccc5e2f19becfe9ef9dea41260d2078f3a0459ce88f5c6ca8001dfd"
+      "sha256": "17a9404f6b02c31c284a9430533fffb751f3d3eb9ccfb4d4a1472dbfb909b6e1"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/ReadcardJobConfig.java": {
       "calls": [
@@ -393,7 +751,7 @@
         "readcardJob"
       ],
       "program": null,
-      "sha256": "7022cb33e2564d7fb5e98f0871e956c1895ea6137cb43d531f6295eb2b231857"
+      "sha256": "087054a66b74bf3b1a5817221ed9e7507d1b179c7d8de68df0d76b9c3f5467e4"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/ReadcustJobConfig.java": {
       "calls": [
@@ -410,7 +768,7 @@
         "readcustJob"
       ],
       "program": null,
-      "sha256": "948656af78d49f39f7bf65db5762a9e2ce6d8da6d64eebef9f70ff036cef7ade"
+      "sha256": "e3db5bb8001becd0c9a33c14c767f39a7f9533ebc4a01c861e33a61769be6ead"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/ReadxrefJobConfig.java": {
       "calls": [
@@ -427,7 +785,56 @@
         "readxrefJob"
       ],
       "program": null,
-      "sha256": "0be607265c68448c093e2b36dbaeb20069d321cd6484ce04fe5dde85c21b3faf"
+      "sha256": "10852fa57d907ffd2e8ec5b32cc5304ee70f8c397c0234e4e8d3b3f691d6454d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/ReprtestJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "ReprtestJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "reprtestJob"
+      ],
+      "program": null,
+      "sha256": "47a4d79be5a38cb7a4001d1a9f6bbe238024bdd56ac4163f6bbef5e24e9d04f5"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/ReptfileJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "ReptfileJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "reptfileJob"
+      ],
+      "program": null,
+      "sha256": "89a837f78a872809b742162cc56d4bd5124537b203dc3df03f4b895cef4f7794"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/SorttestJobConfig.java": {
+      "calls": [
+        "DfsortStepSorttestStep05rService",
+        "JobRepository"
+      ],
+      "classes": [
+        "SorttestJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "sorttestJob"
+      ],
+      "program": null,
+      "sha256": "d31e2ecf9b935c045af330b06d493a6379ff3c285a6d76d70f516421fa81b6e1"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/Sysout.java": {
       "calls": [],
@@ -449,9 +856,106 @@
       "program": null,
       "sha256": "7c5b397744f46d75a1bf8038f895f320f79ca8c53ab98c08a47246f1ed5d0571"
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/TcatbalfJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "TcatbalfJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "tcatbalfJob"
+      ],
+      "program": null,
+      "sha256": "f32915feb9f913de808a7f343931e62721caa7290b0c3f72e4cfc4c398b080f6"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/TranbkpJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "TranbkpJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "tranbkpJob"
+      ],
+      "program": null,
+      "sha256": "c3df232f89cbefae47b4072a8ef3e005d37657c0fd42360128f74ff9d2220428"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/TrancatgJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "TrancatgJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "trancatgJob"
+      ],
+      "program": null,
+      "sha256": "ada145ccc83c7badb3d932ed377abdbe0ebf4b68daed665879881bbb6b2ab79d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/TranextrJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "TranextrJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "tranextrJob"
+      ],
+      "program": null,
+      "sha256": "6480cc787b75c7248bd8857ae7c8d3657996e2f31d1093ef7409684b9a1070cf"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/TranfileJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "TranfileJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "tranfileJob"
+      ],
+      "program": null,
+      "sha256": "86e397f7b9f067fb400a5547c453fff8078d972647d1f969fe1ecf1bdec1e41b"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/TranidxJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "TranidxJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "tranidxJob"
+      ],
+      "program": null,
+      "sha256": "a29c9f46b1ebae7cd1024327a924613e4ef7ef0709143d903c61e30c1821b6de"
+    },
     "src/main/java/com/gitgalaxy/modernized/batch/TranreptJobConfig.java": {
       "calls": [
         "Cbtrn03cService",
+        "DfsortStepTranreptStep05rService",
         "JobRepository"
       ],
       "classes": [
@@ -464,7 +968,23 @@
         "tranreptJob"
       ],
       "program": null,
-      "sha256": "f6146f88671d9a4cc258a8ec6058c818a57292c1fe08fc91f5f62d0ee66ab06c"
+      "sha256": "4c4df3e2cce1e92a9a2948f1f24323e9507e87a8a58d29f4bce47a381bcfe618"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/TrantypeJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "TrantypeJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "trantypeJob"
+      ],
+      "program": null,
+      "sha256": "a4996920180b7381fa67a05d01dc2197584e834b3923c6787e74e0f5cbf06226"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/UnldgsamJobConfig.java": {
       "calls": [
@@ -481,7 +1001,7 @@
         "unldgsamJob"
       ],
       "program": null,
-      "sha256": "2ddaa0777288bb72714727a5b8afdf4f15efd1fabe1f14340b41313bded1d43e"
+      "sha256": "60e70daa5991a1e6c155490ff8a158da1afdedc04420e0f3aff55c7f15bfde30"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/UnldpadbJobConfig.java": {
       "calls": [
@@ -498,7 +1018,7 @@
         "unldpadbJob"
       ],
       "program": null,
-      "sha256": "e39d028a9c3978ed6d8d5abdfde60f766b0816888ea75670efb8601cd9b67f13"
+      "sha256": "84895c837bdfbe70c38963aa6306f44d6c0c5529a2d69c9787c53daeb15fa8f4"
     },
     "src/main/java/com/gitgalaxy/modernized/batch/WaitstepJobConfig.java": {
       "calls": [
@@ -515,7 +1035,23 @@
         "waitstepJob"
       ],
       "program": null,
-      "sha256": "51fc62addb21b314088b8e9bfafed35c6bc6f2efc8b3bfcaeea4dc95461cfa1f"
+      "sha256": "a7da3c16d75b15d8b65288050bf490699b8d4047a2acbd8a92748f9f31787d5a"
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/XreffileJobConfig.java": {
+      "calls": [
+        "JobRepository"
+      ],
+      "classes": [
+        "XreffileJobConfig"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "xreffileJob"
+      ],
+      "program": null,
+      "sha256": "8e0674d45d0d44c54b652555b4ebb76066cf39f6b5949235d925cc2671291c8b"
     },
     "src/main/java/com/gitgalaxy/modernized/call/CobolRef.java": {
       "calls": [],
@@ -598,7 +1134,7 @@
         "resp"
       ],
       "program": null,
-      "sha256": "e65296ea117c272b674cce5d4c754645f89d7870f29c83e7cc5d7290142dacab"
+      "sha256": "8f7601641032765f41274450ad0f81c8b51d49fd5ae2b96cf1963532c22fff46"
     },
     "src/main/java/com/gitgalaxy/modernized/cics/CicsTask.java": {
       "calls": [],
@@ -1154,6 +1690,7 @@
         "verifyPassword",
         "waitEvent",
         "waitExternal",
+        "waitedMillis",
         "webClose",
         "webConverse",
         "webEndBrowse",
@@ -1231,7 +1768,7 @@
         "xctlOfLinkage"
       ],
       "program": null,
-      "sha256": "6849460b572e21c1874e3547cd9398b42049496c03846a585b14b8fdc86769a5",
+      "sha256": "70eb363092aa3c9e9276bfb1d605d7df4bae02e18a1bc2b938a4af6269a6fe8e",
       "string_fields": [
         "abcode",
         "aid",
@@ -1286,6 +1823,1485 @@
         "xctlTarget"
       ]
     },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Accept.java": {
+      "calls": [],
+      "classes": [
+        "Accept"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Accept",
+        "from",
+        "sysin"
+      ],
+      "program": null,
+      "sha256": "8d3ddeaaae12660a2834404af1252ae70c8ae247b8372266f47fb73dbdfe222a"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/ArithSpec.java": {
+      "calls": [],
+      "classes": [
+        "ArithSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "ArithSpec",
+        "divideIntermediateScale",
+        "divideRemainder",
+        "isOverflow",
+        "modeName",
+        "roundingMode",
+        "ruleId"
+      ],
+      "program": null,
+      "sha256": "d60f745d4bb54dbfaa3ebaab40d79247ff49cc4a48b42d0579e44f28ed18e900"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Cobol.java": {
+      "calls": [],
+      "classes": [
+        "Cobol",
+        "Dc",
+        "StringPart",
+        "Delim",
+        "Into",
+        "Mode",
+        "Clause"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Cobol",
+        "add",
+        "align",
+        "alnumToDisplay",
+        "beyond",
+        "binary",
+        "binaryNative",
+        "cat",
+        "cmpBytes",
+        "cmpNum",
+        "cmpSlices",
+        "commarea",
+        "commareaBack",
+        "compare",
+        "compareAll",
+        "compareFigurative",
+        "compareText",
+        "counterNum",
+        "decimalComma",
+        "deedit",
+        "digitsText",
+        "displayText",
+        "divide",
+        "divideIntr",
+        "edit",
+        "figByte",
+        "fill",
+        "fit",
+        "floatOperand",
+        "hex",
+        "indexOf",
+        "insertEdit",
+        "inspect",
+        "intOperand",
+        "isAlphabetic",
+        "isAlphabeticLower",
+        "isAlphabeticUpper",
+        "isNan",
+        "isNumeric",
+        "isNumericSignF",
+        "letters",
+        "literalField",
+        "matches",
+        "move",
+        "moveAll",
+        "moveBytes",
+        "moveFigurative",
+        "moveFloat",
+        "moveNonDigit",
+        "moveText",
+        "multiply",
+        "nan",
+        "negate",
+        "nonDigitSign",
+        "nonDigitToBinary",
+        "num",
+        "operand",
+        "pZeros",
+        "packed",
+        "padCopy",
+        "parseAlnum",
+        "power",
+        "putBinary",
+        "putRawUnsigned",
+        "putText",
+        "raiseSize",
+        "rawUnsigned",
+        "receiverNum",
+        "recordCharset",
+        "refuseUndefinedSign",
+        "remainder",
+        "repeat",
+        "sameBytes",
+        "sameZonedShape",
+        "setTruncBinary",
+        "setTruncOpt",
+        "sizeClear",
+        "sizeRaised",
+        "source",
+        "sourceText",
+        "store",
+        "storeChecked",
+        "storeHostChecked",
+        "storeNative",
+        "string",
+        "subtract",
+        "swapArithExtend",
+        "swapNumprocPfd",
+        "swapTruncBinary",
+        "swapTruncOpt",
+        "swapZosComp5",
+        "temp",
+        "text",
+        "trim",
+        "unpunch",
+        "unstring",
+        "zoned"
+      ],
+      "program": null,
+      "sha256": "f1a31610e2185322f91e51d8f3444bd0976dfbd30073f17d9a2d3a9deee97afb"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/CobolProfile.java": {
+      "calls": [],
+      "classes": [
+        "CobolProfile",
+        "TruncMode",
+        "NumprocMode",
+        "ArithMode",
+        "ZonedataMode"
+      ],
+      "endpoints": [],
+      "fields": [
+        "arith",
+        "codepage",
+        "decimalComma",
+        "intdateLilian",
+        "numproc",
+        "trunc",
+        "zonedata",
+        "zosComp5"
+      ],
+      "kind": "other",
+      "methods": [
+        "CobolProfile",
+        "arith",
+        "arithExtend",
+        "codepage",
+        "current",
+        "decimalComma",
+        "defaults",
+        "equals",
+        "fingerprint",
+        "hashCode",
+        "intdateLilian",
+        "numproc",
+        "numprocPfd",
+        "recordCharset",
+        "runWith",
+        "swap",
+        "toString",
+        "trunc",
+        "truncBinary",
+        "truncOpt",
+        "withArith",
+        "withCodepage",
+        "withDecimalComma",
+        "withIntdateLilian",
+        "withNumproc",
+        "withTrunc",
+        "withZonedata",
+        "withZosComp5",
+        "zonedata",
+        "zosComp5",
+        "zosDefaults"
+      ],
+      "program": null,
+      "sha256": "cf975e4b12352b8306dc79d88914387e2e3cde9fe628310b57ffd4e3bee5eaeb",
+      "string_fields": [
+        "codepage"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/CobolRuntime.java": {
+      "calls": [],
+      "classes": [
+        "CobolRuntime"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "CobolRuntime",
+        "isCompatible",
+        "parseSemver",
+        "requireCompatible"
+      ],
+      "program": null,
+      "sha256": "84bf7ec701a4d2f3ebe7fd8d1b52fe8dd62c026e4b01e3a04cb4170e141cb3b9"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Codec.java": {
+      "calls": [],
+      "classes": [
+        "Codec",
+        "Num",
+        "CharsetTable"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Codec",
+        "arithExtend",
+        "arithExtendCheck",
+        "arithExtendWide",
+        "by",
+        "ch",
+        "fits",
+        "littleEndian",
+        "nonPreferredSign",
+        "numprocPfd",
+        "pastPictureUnderOpt",
+        "pow10",
+        "preferredSign",
+        "read",
+        "readAny",
+        "readDecimal",
+        "space",
+        "table",
+        "truncBinary",
+        "truncOpt",
+        "truncOptUnpredictable",
+        "write",
+        "zonedDigit",
+        "zosComp5"
+      ],
+      "program": null,
+      "sha256": "814d11c9ee41e2481f047b63642d1f3f037068ed486e2bf7acbed4155770e836"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/CompareSpec.java": {
+      "calls": [],
+      "classes": [
+        "CompareSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "CompareSpec",
+        "compareBytes",
+        "comparisonMode",
+        "isNumericComparison",
+        "modeName",
+        "requiresDigitConversion",
+        "ruleId"
+      ],
+      "program": null,
+      "sha256": "bb6e09eb82f0348f127cb747304f212f9619059ea5a766b95b80be4873179316"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/DetMvs.java": {
+      "calls": [],
+      "classes": [
+        "DetMvs"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "DetMvs",
+        "advancePointer",
+        "block",
+        "blocks",
+        "build",
+        "copyPointer",
+        "name",
+        "pointerValue",
+        "put",
+        "setAddress",
+        "setPointer"
+      ],
+      "program": null,
+      "sha256": "bfb4b0151c566a259a5966ddf3e1e4d62cea4489c810c6cce0bc3f7d17519e91"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/DetProgram.java": {
+      "calls": [],
+      "classes": [
+        "DetProgram",
+        "Goback",
+        "PerformExit",
+        "PerformDepthExceeded"
+      ],
+      "endpoints": [],
+      "fields": [
+        "performDepth",
+        "performLimit",
+        "performThru"
+      ],
+      "kind": "other",
+      "methods": [
+        "paragraphCount",
+        "perform",
+        "resetPerform",
+        "run"
+      ],
+      "program": null,
+      "sha256": "9956359d8d5e6c81f659f91fc125e96d7a0836803caea3943c0011c676d6143f"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Editing.java": {
+      "calls": [],
+      "classes": [
+        "Editing",
+        "ParsedPic"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Editing",
+        "expand",
+        "expandPic",
+        "format",
+        "parsePic",
+        "shape"
+      ],
+      "program": null,
+      "sha256": "4d68d8166acce0134efa0c0d730af5c43382dc5977ecfa7bbaaedd599020b69f"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/EditingSpec.java": {
+      "calls": [],
+      "classes": [
+        "EditingSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "EditingSpec",
+        "categoryName",
+        "isEditingSymbol",
+        "isFloatingCandidate",
+        "isSuppressionSymbol",
+        "ruleId",
+        "symbolCategory"
+      ],
+      "program": null,
+      "sha256": "f65eaf45eb9a6dd4cd42837779ca60c2a7daff23e4a7dbad26fb99663da2ced1"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Field.java": {
+      "calls": [],
+      "classes": [
+        "Field",
+        "Kind"
+      ],
+      "endpoints": [],
+      "fields": [
+        "blankWhenZero",
+        "decimalComma",
+        "digits",
+        "justRight",
+        "kind",
+        "len",
+        "nativeBin",
+        "off",
+        "pic",
+        "scale",
+        "signLeading",
+        "signSeparate",
+        "signed",
+        "st"
+      ],
+      "kind": "other",
+      "methods": [
+        "Field",
+        "alphabetic",
+        "alphanumeric",
+        "alphanumericEdited",
+        "at",
+        "binary",
+        "binaryLength",
+        "decimalComma",
+        "digits",
+        "group",
+        "hfp",
+        "isNumeric",
+        "isSigned",
+        "kind",
+        "length",
+        "numericEdited",
+        "offset",
+        "packed",
+        "putRaw",
+        "raw",
+        "ref",
+        "scale",
+        "storage",
+        "zoned"
+      ],
+      "program": null,
+      "sha256": "4ff2002401b72dc04f3b7786f93c17370415a9d5bfab9c1dbc313d4cd776a115",
+      "string_fields": [
+        "pic"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Figurative.java": {
+      "calls": [],
+      "classes": [
+        "Figurative"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [],
+      "program": null,
+      "sha256": "f2ee634349cb9f63d9cbc8bc24a914f2866fd041973e12dcf0e9b97d832218ff"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/FuncSpec.java": {
+      "calls": [],
+      "classes": [
+        "FuncSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "FuncSpec",
+        "categoryName",
+        "functionCategory",
+        "ruleId"
+      ],
+      "program": null,
+      "sha256": "f4a76cc8ce803e2fbdd877364299419bdaedbec031766f1e1518b1eff1cf558f"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Funcs.java": {
+      "calls": [],
+      "classes": [
+        "Funcs",
+        "Random"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Funcs",
+        "abs",
+        "currentDate",
+        "dateOfInteger",
+        "dateOfIntegerLilian",
+        "integer",
+        "integerOfDate",
+        "integerOfDateLilian",
+        "integerPart",
+        "lowerCase",
+        "max",
+        "min",
+        "mod",
+        "numval",
+        "numvalC",
+        "rem",
+        "reverse",
+        "setIntdateLilian",
+        "testNumval",
+        "testNumvalC",
+        "trim",
+        "trimLeading",
+        "trimTrailing",
+        "upperCase"
+      ],
+      "program": null,
+      "sha256": "00663c78b0fd75de2534670d5d1585bbf9292e66050eb1fd6f857873d89bc80f"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Hfp.java": {
+      "calls": [],
+      "classes": [
+        "Hfp",
+        "H"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Hfp",
+        "add",
+        "atanh2",
+        "chop",
+        "cmp2",
+        "cmpScaled",
+        "digits",
+        "display",
+        "divide",
+        "divideNested",
+        "ebits",
+        "exact",
+        "exp",
+        "fbits",
+        "fixedStore",
+        "forItem",
+        "fromIeee",
+        "ieeeValue",
+        "image",
+        "ln",
+        "multiply",
+        "numval",
+        "of",
+        "p16",
+        "pow16",
+        "power",
+        "range",
+        "rational",
+        "read",
+        "store",
+        "subtract",
+        "toFixed",
+        "toIeee",
+        "toShort",
+        "value"
+      ],
+      "program": null,
+      "sha256": "373b7724a274f123d92447a4131001f8ac2b3008f088bfdad27c8b8873456619"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/HfpSpec.java": {
+      "calls": [],
+      "classes": [
+        "HfpSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "HfpSpec",
+        "displayMantissaDigits",
+        "isExponentInRange",
+        "maxSignificantDigits",
+        "precisionBytes",
+        "precisionDigits",
+        "ruleId",
+        "typeName"
+      ],
+      "program": null,
+      "sha256": "68b1025f19b48086777acce620e5183200b6f680e736af0ef2864fb34d66149d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Hole.java": {
+      "calls": [],
+      "classes": [
+        "Hole"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Hole"
+      ],
+      "program": null,
+      "sha256": "e6dc577a0281b5d8504e12b5a67ffb840aa2d089fab110d51028ae20530fc407"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/JsonGenerate.java": {
+      "calls": [],
+      "classes": [
+        "JsonGenerate",
+        "Node",
+        "Anonymous",
+        "Bool",
+        "NullIf",
+        "Group",
+        "Array",
+        "Text",
+        "Number"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "JsonGenerate",
+        "allBytes",
+        "anonymous",
+        "array",
+        "bool",
+        "generate",
+        "group",
+        "nullIf",
+        "number",
+        "quote",
+        "table",
+        "text",
+        "tryGenerate"
+      ],
+      "program": null,
+      "sha256": "5fa0d12e5b5060bcb83107b288692d7c0f12b815a7158f0f76c140caf0c26ee6"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/JsonParse.java": {
+      "calls": [],
+      "classes": [
+        "JsonParse",
+        "Node",
+        "Lit",
+        "Ctx",
+        "Sci",
+        "BoolConv",
+        "NullConv",
+        "JsonError",
+        "Members",
+        "Group",
+        "Array",
+        "Text",
+        "Floating",
+        "Num",
+        "Reader"
+      ],
+      "endpoints": [],
+      "fields": [
+        "value"
+      ],
+      "kind": "other",
+      "methods": [
+        "JsonParse",
+        "array",
+        "bool",
+        "convertNull",
+        "floating",
+        "group",
+        "number",
+        "parse",
+        "table",
+        "text",
+        "tryParse"
+      ],
+      "program": null,
+      "sha256": "7bdbc7c099987f1d346a1cc0b5069c4db2d71f5ecb3dc5c831aafdd09706ca7a"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Lossless.java": {
+      "calls": [],
+      "classes": [
+        "Lossless"
+      ],
+      "endpoints": [],
+      "fields": [
+        "base",
+        "decode",
+        "encode",
+        "encodeAscii",
+        "fallbackByte",
+        "hasEncodeAscii"
+      ],
+      "kind": "other",
+      "methods": [
+        "Lossless",
+        "contains",
+        "decodeByte",
+        "encodeChar",
+        "hex",
+        "newDecoder",
+        "newEncoder",
+        "of"
+      ],
+      "program": null,
+      "sha256": "2d56d16dcdab40b6e41e1ffa083abd005722e98ba7148d392e919b77e0f65d1c"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/MoveSpec.java": {
+      "calls": [],
+      "classes": [
+        "MoveSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "MoveSpec",
+        "action",
+        "category",
+        "categoryName",
+        "isPermissible",
+        "ruleId",
+        "sameZonedShape"
+      ],
+      "program": null,
+      "sha256": "ccd665168d2cd735162ad005fc059c979666e72d17257022724554ee49c69109"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/RuleTelemetry.java": {
+      "calls": [],
+      "classes": [
+        "RuleTelemetry"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "RuleTelemetry",
+        "hit",
+        "isEnabled",
+        "reset",
+        "snapshot",
+        "swapEnabled",
+        "toJson"
+      ],
+      "program": null,
+      "sha256": "c86782c658ce304b7d59da1de4d8913a35c3fa27908af6824e6108154d0087a4"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Sort.java": {
+      "calls": [],
+      "classes": [
+        "Sort",
+        "KeyAt",
+        "Key",
+        "Collating",
+        "NotModelled"
+      ],
+      "endpoints": [],
+      "fields": [
+        "collating",
+        "cs",
+        "duplicatesInOrder",
+        "inputs",
+        "keys",
+        "lastLength",
+        "left",
+        "leftKeys",
+        "length",
+        "lengths",
+        "name",
+        "next",
+        "right",
+        "rightKeys",
+        "sorted"
+      ],
+      "kind": "other",
+      "methods": [
+        "Sort",
+        "active",
+        "add",
+        "compare",
+        "endsSort",
+        "expect",
+        "finished",
+        "merge",
+        "next",
+        "nextInput",
+        "release",
+        "returnInto",
+        "rewind",
+        "sort"
+      ],
+      "program": null,
+      "sha256": "090869bce0b9dfe5113ba36fdb6ec3677fa3bd225311c5216bce631aa706f782",
+      "string_fields": [
+        "name"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/SortSpec.java": {
+      "calls": [],
+      "classes": [
+        "SortSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "SortSpec",
+        "collatingModeName",
+        "directionName",
+        "isAbortReturn",
+        "phraseName",
+        "ruleId"
+      ],
+      "program": null,
+      "sha256": "3d7947db6bec42ac204560eb67243d031dc06b85a8e2438613a438b7026b5a8d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Storage.java": {
+      "calls": [],
+      "classes": [
+        "Storage"
+      ],
+      "endpoints": [],
+      "fields": [
+        "base",
+        "beyond",
+        "bytes",
+        "home"
+      ],
+      "kind": "other",
+      "methods": [
+        "Storage",
+        "alias",
+        "aliased",
+        "image",
+        "of",
+        "unalias"
+      ],
+      "program": null,
+      "sha256": "c022c374b660c4cec2a226375ce396dddb0203e180537a671e5a495fafcaf054"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/StringSpec.java": {
+      "calls": [],
+      "classes": [
+        "StringSpec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "StringSpec",
+        "inspectModeName",
+        "isPointerValid",
+        "phraseTypeName",
+        "ruleId"
+      ],
+      "program": null,
+      "sha256": "bf2d66fc06c9d07abc3a9d317ea931a8e2686c0703260a238bbfdf748c594522"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/Zoned.java": {
+      "calls": [],
+      "classes": [
+        "Zoned",
+        "Raw"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Zoned",
+        "aligned",
+        "compareValue",
+        "get",
+        "intOperand",
+        "operand",
+        "pScaled",
+        "putSign",
+        "refuse",
+        "refuseCounter",
+        "refuseP",
+        "refuseReceiver",
+        "scaled",
+        "sepAt",
+        "signAt",
+        "start",
+        "toEdited",
+        "toPacked",
+        "toZoned",
+        "unpunchChar",
+        "unpunchNeg"
+      ],
+      "program": null,
+      "sha256": "ca775f3505e9a425fc62d1542d5c6b261cd563578e7c042a2f06aa8eff1c6b74"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/batch/DetFiles.java": {
+      "calls": [],
+      "classes": [
+        "DetFiles",
+        "DetFile",
+        "Unbound",
+        "Sequential",
+        "VarSequential",
+        "Indexed"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "DetFiles"
+      ],
+      "program": null,
+      "sha256": "a3cf7441feb0f8dcae32517852a51b59cea96b3b9b6c1617b7357ffa06a4716a"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/dli/DetDli.java": {
+      "calls": [],
+      "classes": [
+        "DetDli",
+        "Segm",
+        "Fld",
+        "Node",
+        "Pcb",
+        "Ssa",
+        "Term"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "DetDli",
+        "allows",
+        "ancestorOfType",
+        "area",
+        "bind",
+        "buildPcbs",
+        "call",
+        "catLength",
+        "chain",
+        "change",
+        "changePath",
+        "checkCodes",
+        "checkpoint",
+        "dbFirst",
+        "deepest",
+        "descendL",
+        "descends",
+        "descendsType",
+        "dir",
+        "dump",
+        "enter",
+        "enterBmp",
+        "execCall",
+        "execChange",
+        "execIsrt",
+        "execPcb",
+        "expandCat",
+        "feedback",
+        "findFld",
+        "findPcb",
+        "findSeg",
+        "firstSatisfying",
+        "foldPathBeforeCat",
+        "fullword",
+        "get",
+        "gsamCall",
+        "hasPath",
+        "hasUV",
+        "initMask",
+        "isBool",
+        "isCode",
+        "isrt",
+        "keyAt",
+        "keyCmp",
+        "lastInSubtree",
+        "leave",
+        "linkChild",
+        "load",
+        "loadDb",
+        "loadFaults",
+        "loadIsrt",
+        "name8",
+        "nextInSeq",
+        "packedSign",
+        "parseSsas",
+        "pathIsrt",
+        "planned",
+        "qualifies",
+        "refuse",
+        "reset",
+        "satisfies",
+        "schedule",
+        "ssa",
+        "status",
+        "term",
+        "terminate",
+        "text"
+      ],
+      "program": null,
+      "sha256": "aab1c8a4d312e93b14f1713031a36ad5f82077fe258c5b7d2d802a01a7f91336"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/job/Dsntiaul.java": {
+      "calls": [],
+      "classes": [
+        "Dsntiaul",
+        "Refused",
+        "Unload"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Dsntiaul",
+        "field",
+        "run",
+        "statements",
+        "trimBlanks",
+        "unload"
+      ],
+      "program": null,
+      "sha256": "47a7b4a328d54096dd73f4e09d683283c1aacb79448df8d94da4c44d5e3f2534"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/job/Idcams.java": {
+      "calls": [],
+      "classes": [
+        "Idcams",
+        "Refused",
+        "Entry",
+        "Cluster",
+        "Aix",
+        "PathEntry",
+        "Gdg",
+        "Sequential",
+        "Vsam",
+        "Dummy",
+        "Sysout",
+        "Result",
+        "Op",
+        "Stmt",
+        "Cmd",
+        "SetMax",
+        "If",
+        "Step"
+      ],
+      "endpoints": [],
+      "fields": [
+        "cmp",
+        "els",
+        "num",
+        "ops",
+        "then",
+        "value",
+        "var",
+        "verb"
+      ],
+      "kind": "other",
+      "methods": [
+        "Idcams",
+        "cmpKey",
+        "commands",
+        "describe",
+        "entry",
+        "head",
+        "hex",
+        "hexRecords",
+        "hexRecordsOut",
+        "main",
+        "num",
+        "ops",
+        "pair",
+        "parse",
+        "parseBody",
+        "parseIf",
+        "parseOne",
+        "pathRecords",
+        "reclen",
+        "recordsOf",
+        "run",
+        "slice",
+        "toks",
+        "up",
+        "upAll"
+      ],
+      "program": null,
+      "sha256": "d26540e3838e40ed1432c5c08592bd02d5e52f6cfacd8f977ea652ad2395ae0f",
+      "string_fields": [
+        "cmp",
+        "var",
+        "verb"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceecond.java": {
+      "calls": [],
+      "classes": [
+        "Ceecond",
+        "Handler",
+        "Reg"
+      ],
+      "endpoints": [],
+      "fields": [
+        "dispatching",
+        "frames",
+        "regs"
+      ],
+      "kind": "other",
+      "methods": [
+        "Ceecond",
+        "feedback",
+        "hdlr",
+        "hdlu",
+        "live",
+        "putToken",
+        "refusal",
+        "sgl"
+      ],
+      "program": null,
+      "sha256": "52c20a80e946d16ea5e8095418ef60bdb2748dc1a3cf481a7ae12e3bfa43b1df"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceedate.java": {
+      "calls": [],
+      "classes": [
+        "Ceedate"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceedate",
+        "call"
+      ],
+      "program": null,
+      "sha256": "36d21599703876d022a3775fe1d67a025c861ca274b00ec15345d623ff9cc08f"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceedatm.java": {
+      "calls": [],
+      "classes": [
+        "Ceedatm"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceedatm",
+        "call"
+      ],
+      "program": null,
+      "sha256": "40ecbe5d3f36a31e876f7ad93822a3429c171c3887bcb36a929e7324f1755ecb"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceedays.java": {
+      "calls": [],
+      "classes": [
+        "Ceedays"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceedays",
+        "call",
+        "civil",
+        "digits",
+        "is",
+        "leap",
+        "putFc",
+        "putLilian"
+      ],
+      "program": null,
+      "sha256": "8bac5110c12b8ed43916e3039b536eebede0110c791eeda9af473ba0dcca8d69"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceedywk.java": {
+      "calls": [],
+      "classes": [
+        "Ceedywk"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceedywk",
+        "call"
+      ],
+      "program": null,
+      "sha256": "142b3f20fa213144eb57ce7511a2daaab1933f902e0abc753945c227d46cfc42"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceegmt.java": {
+      "calls": [],
+      "classes": [
+        "Ceegmt"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceegmt",
+        "call"
+      ],
+      "program": null,
+      "sha256": "ac3df0f845e37682b2ee4767f6f753b786ac38573a0c7dce0d6aa5e11153549b"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceegmto.java": {
+      "calls": [],
+      "classes": [
+        "Ceegmto"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceegmto",
+        "call"
+      ],
+      "program": null,
+      "sha256": "02fdbd87c131d94e6bab0bda2cacdd8e35ce78a3806251c3c427315c6cf7eab8"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceeisec.java": {
+      "calls": [],
+      "classes": [
+        "Ceeisec"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceeisec",
+        "call"
+      ],
+      "program": null,
+      "sha256": "b7ab6bb1c64c8025b2a2c4f7606be274c828e04c7058aef5f9f62eae1e60e199"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceeloct.java": {
+      "calls": [],
+      "classes": [
+        "Ceeloct"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceeloct",
+        "call",
+        "civil",
+        "fail"
+      ],
+      "program": null,
+      "sha256": "54a284e0ff1870c89b83eae3460e70bce45c59ee3c34b2a504b8715185554afe"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceencod.java": {
+      "calls": [],
+      "classes": [
+        "Ceencod"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceencod",
+        "binary",
+        "call",
+        "refuse"
+      ],
+      "program": null,
+      "sha256": "4aaf75d26e8bc84ba15f22eb01aec9bda589ed0280cdd87c41326bd53f002d2e"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceeqcen.java": {
+      "calls": [],
+      "classes": [
+        "Ceeqcen"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceeqcen",
+        "call",
+        "set"
+      ],
+      "program": null,
+      "sha256": "f9eed840b3baa869b8d7e794ee7983c8b29766f1cd0441782a7814c061a11691"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceeseci.java": {
+      "calls": [],
+      "classes": [
+        "Ceeseci"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceeseci",
+        "call"
+      ],
+      "program": null,
+      "sha256": "c61d2e00922f30e9d305f92e3fc1213d80909eebd62e659f15fa1646567c0e0f"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceesecs.java": {
+      "calls": [],
+      "classes": [
+        "Ceesecs"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceesecs",
+        "call"
+      ],
+      "program": null,
+      "sha256": "65beafb09ebe42e99c3a2afa13f6b7cf8c8aec8108a5b33b8bebdfc147a7b94c"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Ceeutc.java": {
+      "calls": [],
+      "classes": [
+        "Ceeutc"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Ceeutc",
+        "call"
+      ],
+      "program": null,
+      "sha256": "8c169949c9a34f55a56018004c163e79dce85b216dc50cc40a3f1116dcc44390"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Cobdatft.java": {
+      "calls": [],
+      "classes": [
+        "Cobdatft"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Cobdatft",
+        "call"
+      ],
+      "program": null,
+      "sha256": "a5788dd00977932c5931a4dbb66d17631bad1c7b7626e198c77935e67978af3d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Dsntiac.java": {
+      "calls": [],
+      "classes": [
+        "Dsntiac"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Dsntiac",
+        "call",
+        "s16",
+        "s32",
+        "wrap"
+      ],
+      "program": null,
+      "sha256": "ec4e47b2a0e1c463e40bb92a2c2f82d48420e2df0f07b72a5a9e51a03c47313d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/LeTime.java": {
+      "calls": [],
+      "classes": [
+        "LeTime",
+        "Tok"
+      ],
+      "endpoints": [],
+      "fields": [
+        "lit",
+        "tag"
+      ],
+      "kind": "other",
+      "methods": [
+        "LeTime",
+        "civil",
+        "clearVstring",
+        "date",
+        "datm",
+        "dywk",
+        "format",
+        "getInt",
+        "gmt",
+        "isec",
+        "leap",
+        "monthDays",
+        "picture",
+        "putFc",
+        "putInt",
+        "putVstring",
+        "qcen",
+        "refuse",
+        "scen",
+        "seci",
+        "secs",
+        "ymd",
+        "zero"
+      ],
+      "program": null,
+      "sha256": "9506dfa8cbc9984432e7779fcd1b179576ac6b4f615a004a98470a8e1d9dd213",
+      "string_fields": [
+        "tag"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Mvswait.java": {
+      "calls": [],
+      "classes": [
+        "Mvswait"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Mvswait",
+        "call"
+      ],
+      "program": null,
+      "sha256": "18ead455bd74c91a42b2e349cc48f528a877906de869e9906e21047bc706214d"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/le/Zuidstck.java": {
+      "calls": [],
+      "classes": [
+        "Zuidstck"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Zuidstck",
+        "call",
+        "state"
+      ],
+      "program": null,
+      "sha256": "fd545183ef60f2064e44ec07ba3b90f8f8a7870d4ca04854dabe801953a3e31c"
+    },
+    "src/main/java/com/gitgalaxy/modernized/cobolrt/mq/QueueManager.java": {
+      "calls": [],
+      "classes": [
+        "QueueManager",
+        "Ref",
+        "Sink",
+        "Msg",
+        "Handle"
+      ],
+      "endpoints": [],
+      "fields": [
+        "at",
+        "b",
+        "calls",
+        "connected",
+        "faults",
+        "handles",
+        "msgidc",
+        "msgs",
+        "open",
+        "opts",
+        "putDate",
+        "putTime",
+        "q",
+        "qdefaults",
+        "qmgr",
+        "qmgrCcsid",
+        "qnames",
+        "seqc",
+        "sink"
+      ],
+      "kind": "other",
+      "methods": [
+        "QueueManager",
+        "add",
+        "be32",
+        "before",
+        "bytesAre",
+        "bytesAt",
+        "comp",
+        "done",
+        "end",
+        "fill",
+        "handle",
+        "hconnReason",
+        "mdInt",
+        "mqclose",
+        "mqconn",
+        "mqdisc",
+        "mqget",
+        "mqopen",
+        "mqput",
+        "mqput1",
+        "name48",
+        "pad",
+        "planned",
+        "put",
+        "put32",
+        "putEvent",
+        "qname",
+        "refused",
+        "resolveOd",
+        "uowEnd",
+        "zero"
+      ],
+      "program": null,
+      "sha256": "2dfd40cbd07b1284ee2ecefce6622ec68a8e31cec8b85ff0ff56bee038b36e7d",
+      "string_fields": [
+        "putDate",
+        "putTime",
+        "qmgr"
+      ]
+    },
     "src/main/java/com/gitgalaxy/modernized/controller/Coacct01Controller.java": {
       "calls": [
         "Coacct01Service"
@@ -1304,7 +3320,7 @@
         "transactionCDRA"
       ],
       "program": "app/app-vsam-mq/cbl/COACCT01.cbl",
-      "sha256": "2aa65308b61ca36f001413d0f2282c99dfeda663cdeea92283f4a5c0f60a2a3f"
+      "sha256": "2b00106ef0a6494df7a0a3cd1029929e7c9daf46a5a5799b9191b8c17fa0e7c7"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CoactupcController.java": {
       "calls": [
@@ -1326,7 +3342,7 @@
         "transactionCAUP"
       ],
       "program": "app/cbl/COACTUPC.cbl",
-      "sha256": "269a5f6b3c9d98c25d7b9e539dbf148d921fc573b18befdcd25b6bbce2b0b190"
+      "sha256": "d11f84ca9e92819858fbe41302610ee860b583737ffb00a2bc483346693f76cd"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CoactvwcController.java": {
       "calls": [
@@ -1348,7 +3364,7 @@
         "transactionCAVW"
       ],
       "program": "app/cbl/COACTVWC.cbl",
-      "sha256": "4576977bfaf2227cb01bf43e00f782de7ada7b183407cefe83ef122a166d8e42"
+      "sha256": "d23e10b1caad1e64926267a85d7c5b72687c747f2c9bb4215e2e79c586aefd6b"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Coadm01cController.java": {
       "calls": [
@@ -1370,7 +3386,7 @@
         "transactionCA00"
       ],
       "program": "app/cbl/COADM01C.cbl",
-      "sha256": "0c967a1da7dd096a84313fd285ebc5d23edfb4b0536ebc360f0fb3b9110e0046"
+      "sha256": "d9044191a5180a0298309bd9b62ec469595118d9fc8036e6980e1298c1026d0a"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cobil00cController.java": {
       "calls": [
@@ -1392,7 +3408,7 @@
         "transactionCB00"
       ],
       "program": "app/cbl/COBIL00C.cbl",
-      "sha256": "a8ebe4ef7306b34d64ef434fec2e11ded2b75d5e224822ce2b7ba9be6cfc8619"
+      "sha256": "8725f13c3f1157439daaebc8e48a761c8559e1b5a58054456bc2eaf6044f419d"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CocrdlicController.java": {
       "calls": [
@@ -1414,7 +3430,7 @@
         "transactionCCLI"
       ],
       "program": "app/cbl/COCRDLIC.cbl",
-      "sha256": "e6fb6d3e90b50946a0ccea6c045011d2fac6eec5593985957df98d1559e405e3"
+      "sha256": "1bed7062a73bc48e1282b3e02640f8bb1e4163c7678971ed7d5907b7db85ba5d"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CocrdslcController.java": {
       "calls": [
@@ -1436,7 +3452,7 @@
         "transactionCCDL"
       ],
       "program": "app/cbl/COCRDSLC.cbl",
-      "sha256": "b518f037a5ba313b9da4abd94e2fe8b12735faf3e1d633d2a2b516ff356c566d"
+      "sha256": "8c937786cad28b44956dfa94e1c059c27e3dcb880912615c6fdd422836bb4216"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CocrdupcController.java": {
       "calls": [
@@ -1458,7 +3474,7 @@
         "transactionCCUP"
       ],
       "program": "app/cbl/COCRDUPC.cbl",
-      "sha256": "ba775361caaf1025736ec3acb688e29dbc5240f0c8cd7a19e4ca272ee5a3f16e"
+      "sha256": "a8d3cc5bd5fc805e65591e400978eab721ad3f6a2e40ff35433d32476ead5df4"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Codate01Controller.java": {
       "calls": [
@@ -1478,7 +3494,7 @@
         "transactionCDRD"
       ],
       "program": "app/app-vsam-mq/cbl/CODATE01.cbl",
-      "sha256": "7009d4f17105e3aaa7d4880da467051ec500bab8e840f834178e7cc2710cd150"
+      "sha256": "9f4c9ca88e23918e2c05b2959e684db1737d478406a2c858f613c0afb86abf3e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Comen01cController.java": {
       "calls": [
@@ -1500,7 +3516,7 @@
         "transactionCM00"
       ],
       "program": "app/cbl/COMEN01C.cbl",
-      "sha256": "e81ccff13f33f1149c5f64908df130a8ff985b4a09cff72d354c2b88d2e6e77c"
+      "sha256": "ec6d965dbe8febba08c76e39e835d0aa06f8e12705758c417d77110d154bba4e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Copaua0cController.java": {
       "calls": [
@@ -1520,7 +3536,7 @@
         "transactionCP00"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
-      "sha256": "fb076f2e9b984d67861527f48e9637a4c1127a5d8dd79be1a411c0e2eecb864d"
+      "sha256": "f07f2da8e1f98788876576bfef6957233bc19ec117e28bc6273d64fbf5e0dffa"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Copaus0cController.java": {
       "calls": [
@@ -1542,7 +3558,7 @@
         "transactionCPVS"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl",
-      "sha256": "66d686a3df4e632a5c873f97ac07743cf0bbd5aa85b7f4e7b8ec92b7ad54df4e"
+      "sha256": "b579643dc0ea28d979437e4dd39168a2c29ea2d23a76d257b7ece84c5c0f3842"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Copaus1cController.java": {
       "calls": [
@@ -1564,7 +3580,7 @@
         "transactionCPVD"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl",
-      "sha256": "00f3401fc18caf281faf80f091c02fa7d352fe57ff1d64bce16f467dc4518107"
+      "sha256": "9a663b8d001f18aa94894290cab306d5e937d793be86b6cb1d0488b86a259129"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Copaus2cController.java": {
       "calls": [
@@ -1584,7 +3600,7 @@
         "link"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
-      "sha256": "96fbadab79ba31c4dcce6f56ee5cd4acf9b2f9e0e9fec37c1dfe295204e7c674"
+      "sha256": "263f896d3d37b8f72c5affedad45ec534ce96e48ce7b010059b8d9090701120d"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Corpt00cController.java": {
       "calls": [
@@ -1606,7 +3622,7 @@
         "transactionCR00"
       ],
       "program": "app/cbl/CORPT00C.cbl",
-      "sha256": "cd659c565682e1b1192434b4117c04148b083f46e2d0f4e81a841b8264bc76d3"
+      "sha256": "74b4c8d9e8415345e63ef83613171a7f658390e096334f3dc3aa2a505ea64587"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cosgn00cController.java": {
       "calls": [
@@ -1628,7 +3644,7 @@
         "transactionCC00"
       ],
       "program": "app/cbl/COSGN00C.cbl",
-      "sha256": "20f67f43678568b01ab755bfc84dde5237465cdeb937609ec8f62cbc14de1248"
+      "sha256": "1db003358584efa72da981af55f2f42403e941a4e486c06cb09b3f0f129b044e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cotrn00cController.java": {
       "calls": [
@@ -1650,7 +3666,7 @@
         "transactionCT00"
       ],
       "program": "app/cbl/COTRN00C.cbl",
-      "sha256": "31d0f7193645de6a187b230c93eddc24c3b4746bc16bba4d8a7cf9263676b96c"
+      "sha256": "74c0ef5239973f381650d9a8b2ad9943cb1c9a446e444ec891c2379a7b8912a4"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cotrn01cController.java": {
       "calls": [
@@ -1672,7 +3688,7 @@
         "transactionCT01"
       ],
       "program": "app/cbl/COTRN01C.cbl",
-      "sha256": "b5fdd9b1ed5d0dbbae7e217a34129c4699e7dcf59693a919e8ead6f377c83479"
+      "sha256": "dcffe2a4ab4a13903f7baf0306fecd989ddab8ee7c87209c0b1427325aa44bb9"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cotrn02cController.java": {
       "calls": [
@@ -1694,7 +3710,7 @@
         "transactionCT02"
       ],
       "program": "app/cbl/COTRN02C.cbl",
-      "sha256": "480e9506e93efaf908878b98254e36c8e0758c94a9cc0c31d534f01af2d353c1"
+      "sha256": "b024d61fe1aa6f7f80b06e8835c5003de9fb66de2654e03ce1fb93fc4b82189c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CotrtlicController.java": {
       "calls": [
@@ -1716,7 +3732,7 @@
         "transactionCTLI"
       ],
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
-      "sha256": "b393ba022644fffd91dc81c64c05a52351c3dc6ba5b27e6ae40caef422d89cac"
+      "sha256": "2039cf957eae2aeefb820f11abc233132801530b34beeea7328cdc5ae909eb32"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/CotrtupcController.java": {
       "calls": [
@@ -1738,7 +3754,7 @@
         "transactionCTTU"
       ],
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
-      "sha256": "b1742d4ba45472976e8b0395611f195cefd1b21008c5e050c2d1bad9df1e249f"
+      "sha256": "dac877519ea5e91b72d3fc8d9ea41f9de468b4909f2984f60d96b3a4e63be387"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cousr00cController.java": {
       "calls": [
@@ -1760,7 +3776,7 @@
         "transactionCU00"
       ],
       "program": "app/cbl/COUSR00C.cbl",
-      "sha256": "ef7153e642512f2e4eb422bc66d001d9db89158da4d5c393fef14460a0d5b0ca"
+      "sha256": "b0274723e168e826bf8e7b43191b47c7ddffa13fa92db3a1277a1e9f94b13a1c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cousr01cController.java": {
       "calls": [
@@ -1782,7 +3798,7 @@
         "transactionCU01"
       ],
       "program": "app/cbl/COUSR01C.cbl",
-      "sha256": "36fbd982704fd3fa3fd1ac0ad2269ac146ce02c64d4af6ac27eebfa392862919"
+      "sha256": "e30799620d55dc6c92c13130e8854744f33f5367cdf7c56323e498b1a66fd3de"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cousr02cController.java": {
       "calls": [
@@ -1804,7 +3820,7 @@
         "transactionCU02"
       ],
       "program": "app/cbl/COUSR02C.cbl",
-      "sha256": "498c741e221aa30cefb9695b7ba9741e0ab5bc5397022f163c7164b49df8b25b"
+      "sha256": "41e538e5f0ec414a476890febd5a4cac90a67c20c047e21c4674d5f5c3e75dc9"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Cousr03cController.java": {
       "calls": [
@@ -1826,7 +3842,7 @@
         "transactionCU03"
       ],
       "program": "app/cbl/COUSR03C.cbl",
-      "sha256": "b9f1831849b19c66b80d9900516d3a3736c3ba2b6024d85b1dbc70f629d33cc0"
+      "sha256": "fc3d8d5f9b238d32050e983f19c4acce9e3873b126e15b28edba9b9e1100451d"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/CoactupcDfhcommareaDto.java": {
       "calls": [],
@@ -3738,7 +5754,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "c50ca526a7b8105b959b6c952f316919253de12fc8d251764a92dee8014cb328",
+      "sha256": "edcecc98c4773236bae7a3270ff18ee1380fa89652d728411f64fa9862681505",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCustFname",
@@ -3771,7 +5787,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "31e4b39eedaa5c88c332124fdecdd774e448b50c596467bed0016ea37efcba93",
+      "sha256": "6fc36ce29af56bad275b64480612f7f652ceec3aeafb91041819242916e956f1",
       "string_fields": [
         "lkM03BDd",
         "lkM03BFldt",
@@ -3795,7 +5811,7 @@
         "fromPrefix"
       ],
       "program": null,
-      "sha256": "6b20a7cc0df5cb7909b82a9a2394a98a9f7cfbdace29cfd69d319709517d3dda"
+      "sha256": "8db6f668d68d859d5a883019198629a4799924e587b4b8c05ba27e777110adc2"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/CoactupcWsThisProgcommarea.java": {
       "calls": [],
@@ -3869,7 +5885,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "f2a3fcbc8713b27a2e9991c4dddea01ac86ca816f086142869ca884d40b8ebef",
+      "sha256": "e84634d3a17cc2005c79ee1f2cea0f95483e3b2cba0233a8be1aa3858746df00",
       "string_fields": [
         "acupChangeAction",
         "acupNewAcctIdX",
@@ -3949,7 +5965,7 @@
         "fromPrefix"
       ],
       "program": null,
-      "sha256": "2eef4cb35df63e07be7510e897f9f0cfc4ea99fcf76675db14a90721da5ad116"
+      "sha256": "267a084063cda1b90a940a527b0a57c8d962322ab5329c404fe80741c36a1ebd"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/CoactvwcWsThisProgcommarea.java": {
       "calls": [],
@@ -3964,7 +5980,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "24c2859202f414344496c598284b2f806f04bfffeffc57c58e0d39f377ed3963",
+      "sha256": "c1e7d7114e0f1eb2229457d4efcb583c0cad73b1dd4092ab6963df28b8b48325",
       "string_fields": [
         "caFromProgram",
         "caFromTranid"
@@ -4003,7 +6019,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "61a3844a0dea7ef459b78f0598eb546f816b55c9f55ca4a6a0b1e37a321f6518",
+      "sha256": "04ba71fc3186597b73061d9becedc73097d1e6320ee3519cc45aa0ef9febc6d5",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCb00NextPageFlg",
@@ -4039,7 +6055,7 @@
         "fromPrefix"
       ],
       "program": null,
-      "sha256": "37a7ba20e7f39ef93686ee42334ebf2f4a672d4dd6c03c11eed09431b2072b80"
+      "sha256": "6cbdb0b840b3d1eed73fb763703f5790db679588636b501bcc87eb33b01da28a"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/CocrdlicWsThisProgcommarea.java": {
       "calls": [],
@@ -4061,7 +6077,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "a79e3d199ffc8155b2be2059bd12ba4d058c5f2b7113872702811b45de27556f",
+      "sha256": "7d166140a86a3c53cdfb05461a893e6d836c3f15e04a19cd41647b0bcd42513e",
       "string_fields": [
         "wsAllRows",
         "wsCaFirstCardNum",
@@ -4085,7 +6101,7 @@
         "fromPrefix"
       ],
       "program": null,
-      "sha256": "47f80ccb4363509b2b13e2afd120d9d34e87a6a7992f68ae6abc132bf53199f4"
+      "sha256": "08b849e7c2f14ac621e090ff137f7ce12b2328f532fa98a829705781f656a4a9"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/CocrdslcWsThisProgcommarea.java": {
       "calls": [],
@@ -4100,7 +6116,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "a084753ded50ed1db544c7e99ad2fbadb6d3b368cc67d38f2801854f9454e39e",
+      "sha256": "3c621acfdf6a7b3d8dce3488e124263a4bdef8742d741047440430852fda2137",
       "string_fields": [
         "caFromProgram",
         "caFromTranid"
@@ -4121,7 +6137,7 @@
         "fromPrefix"
       ],
       "program": null,
-      "sha256": "db4a201583a390826a1812a6310370854b6fd3e8a681e76126c5039be8dd8f95"
+      "sha256": "6da818299b8886ce5f57f210f9d14a09e6565f470d161ff106090f3f2735d260"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/CocrdupcWsThisProgcommarea.java": {
       "calls": [],
@@ -4157,7 +6173,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "0bfb43e469f31ce0d23bffa2c4203c90833454fc4022bf29e4d4b63015299022",
+      "sha256": "67a9382138c0f11132137e2fc7458e7bf98f34f504b2001130073d73db39ec38",
       "string_fields": [
         "cardUpdateActiveStatus",
         "cardUpdateEmbossedName",
@@ -4194,7 +6210,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "bf7fbb39f824819568b905ca06f7dfdf96b49e29d9a306d6daf113746c66956e",
+      "sha256": "808c289a2083eb8212b4202d897d2005caf00e5966ce55d3c95354a12e170162",
       "string_fields": [
         "lkCommarea"
       ]
@@ -4233,7 +6249,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "8e14976e115830ba83b46b31dff1c2949b962b05b3d726d4a51b546be285479b",
+      "sha256": "b0f87b3ab5d231b60503529cff6c9f3e2d945a1ea3be89dd35ab106dea4e2f2c",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCpvsNextPageFlg",
@@ -4288,7 +6304,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "bcc3e19129f0bb29576761749ab1990feb8a5d6182f39870080e33b3fbe5694e",
+      "sha256": "0a01a237c39d5d3a7051c0829a9e45039807ce034408c295776b6fe32d7a97d7",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCpvdFraudData",
@@ -4352,7 +6368,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "7ddbd5e160bcee676680fe1f2724d7e229f14e98e262c40fc11f963bdea58de3",
+      "sha256": "0117f9c68581c30c9c5d114320f0ab0128cce994413f7a23038943e3c1409cf0",
       "string_fields": [
         "paAcqrCountryCode",
         "paAuthFraud",
@@ -4413,7 +6429,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "6685fc6a82baeb49483948c4317dbf17d9244ac9387df1291eb4527df54c9412",
+      "sha256": "2034d284de344283040f172a93bfd04b22d97bc1e6bd288ab466a9a16a8f13f4",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCt00NextPageFlg",
@@ -4467,7 +6483,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "8e59fa5e15ccf57eeaeb81a5ddad7e223231ac9c38bfafa0702612ac5902d524",
+      "sha256": "be5d6bcc9413424ad41a19087472249b73770a6b9bb72bef6b51f5841cf22a18",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCt01NextPageFlg",
@@ -4521,7 +6537,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "fc4e6779a17f897c933987b3b0f77643369b352c96d7d25ed45837344046e821",
+      "sha256": "c18fd330f94055f31997966cc849bafd52dc43f2c64d7351e3f58f1846f9e85f",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCt02NextPageFlg",
@@ -4557,7 +6573,7 @@
         "fromPrefix"
       ],
       "program": null,
-      "sha256": "aa4b61ed87efd05605c0745b8d5e56651cb320431bc6f1eea7d5d2fb7019bec6"
+      "sha256": "f017696a202c5262acf19b2889ffd6f836aafea27fcceb2316aaa567c791ce4b"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/CotrtlicWsThisProgcommarea.java": {
       "calls": [],
@@ -4581,7 +6597,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "a157edb915dae116faaafb89dd3b5fd50eb71d9a320df1778d7df1a00a5db074",
+      "sha256": "a74c4e8df2daafe9237b217b44b89403c03edd0c13454c7e5467089ba494d22b",
       "string_fields": [
         "wsCaAllRowsOut",
         "wsCaDeleteFlag",
@@ -4608,7 +6624,7 @@
         "fromPrefix"
       ],
       "program": null,
-      "sha256": "efd760c12b44cf714fb39563b711fdf2c032a2e0321fdaa3c104366423779935"
+      "sha256": "dd9382ca7d601dd124595e8a6910523fc69e55a81afee9178164ad62edc397fa"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/CotrtupcWsThisProgcommarea.java": {
       "calls": [],
@@ -4626,7 +6642,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "3614762fe60fe99b1665df8d299f40335c2190aab744a302e622779a3e882c2b",
+      "sha256": "1fc210bc6dce7827549a14950cfc1a4d9d5eab22da6fa28fb284ff8f75e59d6c",
       "string_fields": [
         "ttupChangeAction",
         "ttupNewTtypType",
@@ -4668,7 +6684,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "b71daa9300183d7f132c8b96a5802b8ef8f1de5ab6bfaab1a44e3845619c3b1f",
+      "sha256": "8e512f2d7cbe06673c5689aa54a431bb1e12e62185143545ceef8b9505bb16b2",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCu00NextPageFlg",
@@ -4722,7 +6738,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "a140d34db39def6a3519a3ea7520912c543047ba2e039b034c460c27fa864f63",
+      "sha256": "6b74a697071908c85d35bdaa1cd715a79d2631f968668dd3b9b8581b463856c0",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCu02NextPageFlg",
@@ -4776,7 +6792,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "364cc7f2a1e2d420fcd4df133407b654dc311c985fec19c3cac611784afcf112",
+      "sha256": "8c0a77167967a2000559ce9eb7da4de0cc47b02a2bfd846e8529ece801c26222",
       "string_fields": [
         "cdemoAcctStatus",
         "cdemoCu03NextPageFlg",
@@ -4834,7 +6850,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "e5077106af81f52a9e29c1fddb431fd2b0ff78c0564b8020026dc0cc22c2b559",
+      "sha256": "b6450688046a5dfc9caa7b45fff3add7e3b75dcff920ac120943d961767d5fa0",
       "string_fields": [
         "acqrCountryCode",
         "authFraud",
@@ -4870,7 +6886,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "7d255b2e5cc3a6a090e1505d4a21bb9eec90b0a48e5b779438b0ae67b3b80a70",
+      "sha256": "7298a750b7bc5a9a86ddc04cd491ef57c794ca071133c0f709f94b5e0f7ca516",
       "string_fields": [
         "trDescription",
         "trType"
@@ -4947,7 +6963,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "7342ddc5c457a18741a64814f57e3c539383409c70b7b2764f4fc34faab5f95f",
+      "sha256": "2ad869fc24ac5b4ee3327d7cd5ef4a6daada54458642b7b8aec5f67aca2c85f5",
       "string_fields": [
         "aaddgrp",
         "acctsid",
@@ -5059,7 +7075,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "6adcf53658dd3c8ad3a311568f7b15877ccf18593caacf29f44bbef01d738436",
+      "sha256": "7d9df459c179df2098b9b7cd903d1d32508b178f587af5ccdc8764b3f73961a7",
       "string_fields": [
         "aaddgrp",
         "acctsid",
@@ -5162,7 +7178,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "c75e895cb60343179471180b1e92eca88f5723a88a3528eceefd56f75ed227e8",
+      "sha256": "570b0fae754c8681d937f9ed7eaed630a2efedbabaa853316da71d261e9e7cac",
       "string_fields": [
         "acctno1",
         "acctno2",
@@ -5243,7 +7259,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "88f0a6b5b3ca55e36f3e6a1017cb7e6c5d335ad277887388f7c77767abf7cc8b",
+      "sha256": "390260f600cf02cbe4cde2660a4e292d78e49279849606849987654e5829736e",
       "string_fields": [
         "acctsid",
         "cardsid",
@@ -5296,7 +7312,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "bbdbdd887de0a916065ff0da21f4a8815f8a30e3db16c8c0dc7f0ac794c57e49",
+      "sha256": "28d17309ef0ffaffc34928ae757cde92ee0a38f2f63b5830522c9aab7c99468d",
       "string_fields": [
         "acctsid",
         "cardsid",
@@ -5354,7 +7370,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "058bb4b36a350aca0dd34fb50e78f537b53e33fd78b2ee453eb24f0b129bf90f",
+      "sha256": "0bbef6919b7d62a181f0785142e9c4815349930a139c29b2ed003381397b2eae",
       "string_fields": [
         "curdate",
         "curtime",
@@ -5405,7 +7421,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "038b81bb92d931d71ba2586696645c6a6584eef10d20307c960aee7d5b6458b5",
+      "sha256": "40651166eee8b7ffac1461925ee98ba7389bca3bc8a083c1a1598a17ddb086b5",
       "string_fields": [
         "actidin",
         "confirm",
@@ -5456,7 +7472,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "cc1421e17665bd8b63cfdbee9b69d2f16ae3ec5e76c7626b71ee657271b466a8",
+      "sha256": "6e955da8a2e2f435eff8ff4decfae17da1866ef8e8f893b07569527dae281ca6",
       "string_fields": [
         "curdate",
         "curtime",
@@ -5559,7 +7575,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "5164b157957cccef18f382d93658c8bc91429a787904f47899c1020c2b234b4d",
+      "sha256": "d90247d6bdb74851ce99feded325a462c500680f92fa656406a0dfd0abf499a5",
       "string_fields": [
         "accstat",
         "acctid",
@@ -5669,7 +7685,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "41de3bb2fb21e61f90ea433468161b3b9f741ef9b6bc6bf2dfe06cc4ee59c752",
+      "sha256": "5248e7961ca7dd584a63351dedbb0e5b00d07a0f9f6948f563942b4ed517a1fe",
       "string_fields": [
         "authamt",
         "authcd",
@@ -5734,7 +7750,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "85a7aefba00f02cc3808eb82ba978a35062364fded93742a6ee2c129892a05d9",
+      "sha256": "a934fd3b36504349103f1dd16f9b2c45a47eaa726fcc71a624358fae2ae2e65f",
       "string_fields": [
         "confirm",
         "curdate",
@@ -5783,7 +7799,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "f289285fb4db0c114e4f47e13dcd37752583032128c4336697ad9488e9f72c55",
+      "sha256": "a0a236df68f892f9965cba5ef7f4efe8c4c5d964caf20a26d10648bbe6c1c1ee",
       "string_fields": [
         "applid",
         "curdate",
@@ -5874,7 +7890,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "d874bfca16a9db36b07a9b13711cd5e4b5aec0e529019d077cf2c38deaea68fd",
+      "sha256": "4c0f2bffeb58379fb031cb24207952ca9fc230e4b7c03381589ea47d3e3abb75",
       "string_fields": [
         "curdate",
         "curtime",
@@ -5975,7 +7991,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "cd24da7e6a45f1bd9cc0c0e241ec2dfd9cb60f2a7ff5e98936a4f119892a7fbc",
+      "sha256": "7a53e05b96db77ba07e465ff7f819d6a141b649b54af9e2d25bac6c2ddc3cece",
       "string_fields": [
         "cardnum",
         "curdate",
@@ -6038,7 +8054,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "aa2577e156cb8528b59f6f18c24dcde0eff4dfe694b545f4b78e84e00885da19",
+      "sha256": "5014af02b19cb2c4e8376cd21f1c7b0210c9ef2ecdd502553cc984e95ed8eb03",
       "string_fields": [
         "actidin",
         "cardnin",
@@ -6139,7 +8155,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "11454cde1f63d83e22811732c7994d7d4cba3a5a25eabe328a1afbbc2b3780a2",
+      "sha256": "3a6e9e4c12ffd2f10380f44adb6536337a6bcf3569c369089b222fae68e3a23e",
       "string_fields": [
         "curdate",
         "curtime",
@@ -6231,7 +8247,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "bd389b581c6600e5314f6006e04a2dae76d3d43b2918d5c35c1a9bb1ba24a309",
+      "sha256": "ea1d0158cc206c4398116e7af1a07c17ce613b230537da077c595980c5602f71",
       "string_fields": [
         "curdate",
         "curtime",
@@ -6276,7 +8292,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "5b89c0a46454c069a78ce22b80efcc1d8c09755e189cccdb24e6f9d789886293",
+      "sha256": "b87a7bf82b0961ce22854f4e785626657f05ccae9afbdf3a91be34e4b47b4f7e",
       "string_fields": [
         "curdate",
         "curtime",
@@ -6320,7 +8336,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "6f59c022c4bd2fee688964f60ba5e453bcffc0ce2246266f372a0b721ce547a0",
+      "sha256": "127f800f09803fb8f6caf8c9f5838900d0e7f0f3d007bee0e271b0e361f62563",
       "string_fields": [
         "curdate",
         "curtime",
@@ -6392,7 +8408,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "0bf86626fcd805f00aff33e830e0b78f9b6ac4d388bb9f359904314a80bb73d6",
+      "sha256": "b6a268413c61754c567249bbc40de44a9dad6703b812af61f5692c14a5b2ecd8",
       "string_fields": [
         "butnf02",
         "butnf03",
@@ -6468,7 +8484,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "3be337d88a87d9d75ce394bd852aae884033b0bc047bface98c0e4123fad86b9",
+      "sha256": "eedd0ba6961154b329fcf1646ef959366516116dacb8dee9ad276bdb6060c737",
       "string_fields": [
         "curdate",
         "curtime",
@@ -8269,7 +10285,7 @@
         "updateL222Copaus2c"
       ],
       "program": null,
-      "sha256": "286fe09f30ab94d152a72e0df68ddf22c41185dfa0f8cdb5cc8159200910298c"
+      "sha256": "fa65f0faf2e033812ec00e62ab1bb0488f0bded2f6907a5bbe60215211e0a8e9"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/Db2Dates.java": {
       "calls": [],
@@ -8297,6 +10313,32 @@
       "program": null,
       "sha256": "ceb84236f79913c791c420141e8f92b093e38c29cfb2866f42861250e7bb0d09"
     },
+    "src/main/java/com/gitgalaxy/modernized/repository/db2/Db2Faults.java": {
+      "calls": [],
+      "classes": [
+        "Db2Faults",
+        "Fault"
+      ],
+      "endpoints": [],
+      "fields": [
+        "sqlcode",
+        "sqlerrd3",
+        "sqlstate",
+        "token"
+      ],
+      "kind": "repository",
+      "methods": [
+        "Db2Faults",
+        "at",
+        "withFaults"
+      ],
+      "program": null,
+      "sha256": "915698eee1d7de5af9ea3f58b6ae64f642d184a3086a10b762bb11e0d4896c46",
+      "string_fields": [
+        "sqlstate",
+        "token"
+      ]
+    },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/Sysdummy1Repository.java": {
       "calls": [],
       "classes": [
@@ -8312,7 +10354,7 @@
         "selectL23Cotrtlic"
       ],
       "program": null,
-      "sha256": "00a314c55dd1a7b7acd91685fddc15f202a869bf13eb7361b5ac0d92a9511fa7"
+      "sha256": "f5031b0666ff83acdcc3bd03a91f7da6c2cfa12bc3ee57ad633eb892732faa73"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/TransactionTypeRepository.java": {
       "calls": [],
@@ -8340,7 +10382,7 @@
         "updateL1846Cotrtlic"
       ],
       "program": null,
-      "sha256": "ba1feff82b391389dd540fdcdfa3349bae503824665065437d71ccfb5900aee4"
+      "sha256": "9d3d4d62a1e8696f06261fd116ff649377587fd3c210753296564af082bac4fe"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/vsam/AccountRecordRepository.java": {
       "calls": [
@@ -8527,7 +10569,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBACT01C.cbl",
-      "sha256": "75f6d1a98eb9fbce8639df8bc646ef5be978a7bb32f46cfe674121a0b05c7a63"
+      "sha256": "4ae3ec4aa10f5b7c4772f09c946b42ca765ca3d7d50c1a0218727dc11615fd26"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbact02cService.java": {
       "calls": [
@@ -8546,7 +10588,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBACT02C.cbl",
-      "sha256": "14c39e51db7b6505a503bc83657ab8d74474c6d9f367727adb75759848fbaa9d"
+      "sha256": "a12399f9b8853eeba92269e9b85d906acfefbea2d73a8573294074391319afd7"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbact03cService.java": {
       "calls": [
@@ -8565,7 +10607,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBACT03C.cbl",
-      "sha256": "c829450c73c5bc8913aaee8a67fabebb8f35d2c72ca629e0d584b0d1a6846ef4"
+      "sha256": "d15542d1536648b65d593723662ce721cd5c8217aa79ec9a5040ca4c794e04a3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbact04cService.java": {
       "calls": [
@@ -8594,7 +10636,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBACT04C.cbl",
-      "sha256": "a1845d9e375716f070bbceb8912cb27042af7ccfb3dc24de4495480a65bad5bb"
+      "sha256": "0e5108ce5f06f5b46d12a900ec758b7d93a6f7de4615c7efd4f4d3fc1622ec7f"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbcus01cService.java": {
       "calls": [
@@ -8613,7 +10655,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBCUS01C.cbl",
-      "sha256": "8035f1e5db84d8f59ff6c0acc19fe73270d369acdfa2dcefa47e0fd53b4d605a"
+      "sha256": "8f3ebf67f8a3a1b721c3f2ccb19d0d120ccc0b807994ef9a630906a16151882f"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CbexportService.java": {
       "calls": [
@@ -8647,7 +10689,7 @@
         "writeExportOutput"
       ],
       "program": "app/cbl/CBEXPORT.cbl",
-      "sha256": "92610d02e9f32286b4753783fcc2927bed62e22a2459976111baf29a2fd99e2a"
+      "sha256": "4e6441bb9308f9e3957d33f644cd29f45554f5d6cd9589c962e71229a68a2362"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CbimportService.java": {
       "calls": [
@@ -8666,7 +10708,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBIMPORT.cbl",
-      "sha256": "8ad60d55215873575adb0538266d1aaec422e71ac6efb089f76433214c6027a6"
+      "sha256": "4c0e9bfd9dca0dcbf40e33a6f8dbdd952b1442fc4a115ba24bd01c09d856c9c3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbpaup0cService.java": {
       "calls": [],
@@ -8680,7 +10722,7 @@
         "runBatch"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/CBPAUP0C.cbl",
-      "sha256": "7620ccf7d48778e67ac55dddf2256e9cdefc36c53440a9fdd45e682f7adc266c"
+      "sha256": "79d453f362c206641b13ec185bcb2f8dc93d4cd30a58a90e752e0c5b451c816a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbstm03aService.java": {
       "calls": [
@@ -8699,7 +10741,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBSTM03A.CBL",
-      "sha256": "b552d3602143070fa1248748db56e99dffe70982d2dd8196b8d8cae30b18ae90"
+      "sha256": "0467b01512962165b3e8911e7682fd74f1f96645025c46bcc112b56119f65fb8"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbstm03bService.java": {
       "calls": [
@@ -8741,7 +10783,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBTRN01C.cbl",
-      "sha256": "fbf716156813403161a7e9680f8837f9787102b5a5afbbe787ca7de738aa57ef"
+      "sha256": "d53df90c77b333506a9ab246700e1b25aed3762ec26836864a9e89771583c954"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbtrn02cService.java": {
       "calls": [
@@ -8771,7 +10813,7 @@
         "writeTransactFile"
       ],
       "program": "app/cbl/CBTRN02C.cbl",
-      "sha256": "2aae1d3fedbac88a46d0f0ca7582b3a4d0e07cb6383e0684f6dd286aa70e248c"
+      "sha256": "dcf5f5888f1ed8fb6f33e5e6549a59bd6e585c30cf3175d4ea1cf3908f7c7cfa"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cbtrn03cService.java": {
       "calls": [
@@ -8796,7 +10838,7 @@
         "runBatch"
       ],
       "program": "app/cbl/CBTRN03C.cbl",
-      "sha256": "cb9fc89136c20ef10e8760cf5b7d8b15e66494239924b7591c8969583c9e9914"
+      "sha256": "a21d922bafa0f8f062bcc2bdd923f87889826c99d2524820f49974731e3e343b"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Coacct01Service.java": {
       "calls": [
@@ -8823,7 +10865,7 @@
         "runTask"
       ],
       "program": "app/app-vsam-mq/cbl/COACCT01.cbl",
-      "sha256": "73104698ebba38012e29b74b9237aec9749bfd79669d8ea0198e7896ab02cc76"
+      "sha256": "111e1f705d70c106490d8a05d46c90d55e56c3fce8923b22c349da17755ec1d3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CoactupcService.java": {
       "calls": [
@@ -8861,7 +10903,7 @@
         "runTask"
       ],
       "program": "app/cbl/COACTUPC.cbl",
-      "sha256": "541fbc336296e2644ce688b3e199a12fcd5ee15e10e796ef676ba35dc009a315"
+      "sha256": "91c458481e9c6ba40695774cad237c796c76611d0ed99abe942b7278ab8e8820"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CoactvwcService.java": {
       "calls": [
@@ -8895,7 +10937,7 @@
         "runTask"
       ],
       "program": "app/cbl/COACTVWC.cbl",
-      "sha256": "1b031f75e3eadd73b6999a92dd34cb73128bbe1e8b955f787d27b8e8999cac11"
+      "sha256": "17bc762b8a7203e6692e66aa27be7d9aeddbb287f577a76b2406fd1b991a1d13"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Coadm01cService.java": {
       "calls": [],
@@ -8919,7 +10961,7 @@
         "runTask"
       ],
       "program": "app/cbl/COADM01C.cbl",
-      "sha256": "22be4106cfa1d760caf66f97e57ee938b2da95069c1026b93c0c3cf1675cd806"
+      "sha256": "bbf2f3cdf0cc510431405b7cd219776e45b45b31f2235eb0cf373035c48afda2"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cobil00cService.java": {
       "calls": [
@@ -8954,7 +10996,7 @@
         "writeTransact"
       ],
       "program": "app/cbl/COBIL00C.cbl",
-      "sha256": "5ccd11b602a938cb3419b95b5e44f992b633421ab6d80e088eeb9fe6e3e3208f"
+      "sha256": "c7bcdee3debae6fda47d45b4ddd892e16d27eb73977e67d36b61bd95a58d0c6a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CobswaitService.java": {
       "calls": [],
@@ -8968,7 +11010,7 @@
         "runBatch"
       ],
       "program": "app/cbl/COBSWAIT.cbl",
-      "sha256": "5db6a015ec0fb4582579b0f879fa947f6a8d85b3c60850ed8f73102ac35c6632"
+      "sha256": "c725e6bdcdf8865a67e70e22295915bbf9fc4fed93e00593c9723f03e0221c9a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CobtupdtService.java": {
       "calls": [
@@ -8986,7 +11028,7 @@
         "runBatch"
       ],
       "program": "app/app-transaction-type-db2/cbl/COBTUPDT.cbl",
-      "sha256": "675ae2226962f415b9fa2d61510c214b9f2d4a3ae998d19191ce1b10d11487e9"
+      "sha256": "01b56f2ae3ec2511766268c7a09e938228f455056427f2e85a430efc10294556"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CocrdlicService.java": {
       "calls": [
@@ -9015,7 +11057,7 @@
         "runTask"
       ],
       "program": "app/cbl/COCRDLIC.cbl",
-      "sha256": "675e0f333cf5d69ac043132ba2a5f34fabffcafc7597bd3785403218bee899e1"
+      "sha256": "5c5cf51fdcc4517870a13b61ad68be2a3e729ac6c5719c05021944fa748fd03e"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CocrdslcService.java": {
       "calls": [
@@ -9044,7 +11086,7 @@
         "runTask"
       ],
       "program": "app/cbl/COCRDSLC.cbl",
-      "sha256": "18e44db3865343694c69168ddd76ada9e199c7ba21cec440b28d846410c60303"
+      "sha256": "0391cb112393a37b40a8bd77bb93ea4a5ceeb4f0b03a7f03a18605049a89d200"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CocrdupcService.java": {
       "calls": [
@@ -9074,7 +11116,7 @@
         "runTask"
       ],
       "program": "app/cbl/COCRDUPC.cbl",
-      "sha256": "decde5cec6357b5e4abdcbb05c388c879b4a29c64f8487405a730867b40a8582"
+      "sha256": "0d0cc9f3048b36bd9e36c4e0deb39c1d47555ba5189fa880fe6fce0c12ce3126"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Codate01Service.java": {
       "calls": [],
@@ -9097,7 +11139,7 @@
         "runTask"
       ],
       "program": "app/app-vsam-mq/cbl/CODATE01.cbl",
-      "sha256": "55f936f81257d0d8c6b0f1b82d921f3102164f09f216da0b361a7493f914de91"
+      "sha256": "1e83b3789fd29c7517ac5243892e78cee9cd7feafd71e5a6a69b7df31414c75d"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Comen01cService.java": {
       "calls": [],
@@ -9121,7 +11163,7 @@
         "runTask"
       ],
       "program": "app/cbl/COMEN01C.cbl",
-      "sha256": "56038bf6d8b9717de5c1585f658fc35aa6196ba932a25855d0ed50177e59efe2"
+      "sha256": "52dd8cf187f72069cad4c50016747da10554586c9f633e90b9eea26bf15e0ba2"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Copaua0cService.java": {
       "calls": [
@@ -9155,7 +11197,7 @@
         "writeqTdCsslL1001"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUA0C.cbl",
-      "sha256": "2695045a7d28c854006464eb7a88b7592c240cd50dddb97ff887f276f33e8ed5"
+      "sha256": "0ad640d67dcaefa8632f51fbe5def4fd7f036f0196fdb54bb8ba04a88cb799bb"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Copaus0cService.java": {
       "calls": [
@@ -9189,7 +11231,7 @@
         "runTask"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl",
-      "sha256": "2088477520a5397616d4c685d1129b4b4946ab82c37db2a99a305b454d9d824e"
+      "sha256": "a3c07b5f388b674d73aef6a3a491408ad08fc82c9579f23847f99bf2ab6446c5"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Copaus1cService.java": {
       "calls": [],
@@ -9214,7 +11256,7 @@
         "runTask"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl",
-      "sha256": "86652268a4bc695d94b2d6747888aa22d311875de9262de3d2b7acdd8dcdbf60"
+      "sha256": "8b162b295639988048ca67eb4c99f59b90a865e24ca5636cd92c59ed1612b421"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Copaus2cService.java": {
       "calls": [
@@ -9235,7 +11277,7 @@
         "runTask"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/COPAUS2C.cbl",
-      "sha256": "0a54ca6557dde00fb014227b70f5486d85ccfbdb8b6b8ad80b00d27ce9805489"
+      "sha256": "e0a680939e7481154fbda28e0ba74684c0af7482fcf662b1c8618d690ff1f6f6"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Corpt00cService.java": {
       "calls": [
@@ -9264,7 +11306,7 @@
         "writeqTdJobsL517"
       ],
       "program": "app/cbl/CORPT00C.cbl",
-      "sha256": "a4008b273d6ee3755735e54db3d835a26a242ae0b8a593d7a1509f8ce6080ca3"
+      "sha256": "c12c2483d7615677b67edafbd74641e2d882770daa0e920d7fb54dada55c0a46"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cosgn00cService.java": {
       "calls": [
@@ -9295,7 +11337,7 @@
         "xctlComen01c"
       ],
       "program": "app/cbl/COSGN00C.cbl",
-      "sha256": "88849fac932e27be4e6e829b4424335a29e864e9b92d2777309f0933ea2e71cb"
+      "sha256": "86707608fa83c8b9c31cf13f01cc7e47af5b396cd86326627c733c96a33d1243"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cotrn00cService.java": {
       "calls": [
@@ -9323,7 +11365,7 @@
         "runTask"
       ],
       "program": "app/cbl/COTRN00C.cbl",
-      "sha256": "c862926ce4bcf19f2731668a7a0173f42323084dfb6e4c3b51ab5823ec8665b8"
+      "sha256": "9967f9832a659292667119fd19fdc8f66b19feb6f66b9ca021c40a2d5801e238"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cotrn01cService.java": {
       "calls": [
@@ -9349,7 +11391,7 @@
         "runTask"
       ],
       "program": "app/cbl/COTRN01C.cbl",
-      "sha256": "23a0d3d1e361fe4d34a75e079a7e3f06394773757c3d9e6e923f67a3dd435cc0"
+      "sha256": "c9d115bf48366b036c7dc97a1fae1d98d08dfd6462158ea975ba570a0e8a4cfc"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cotrn02cService.java": {
       "calls": [
@@ -9384,7 +11426,7 @@
         "writeTransact"
       ],
       "program": "app/cbl/COTRN02C.cbl",
-      "sha256": "213953019f07458b0a11b16eab5b0abfb375b12c58ce927fced06e0bec44aefe"
+      "sha256": "37fcdd87c31ef6d1b8196f1a6fe9b1f00cbe80d2caf6182d03426472d2b03b5f"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CotrtlicService.java": {
       "calls": [
@@ -9416,7 +11458,7 @@
         "runTask"
       ],
       "program": "app/app-transaction-type-db2/cbl/COTRTLIC.cbl",
-      "sha256": "8322d9cdb4d3345ac44ad7abe4d4d6f83aa5277e420ec67076af525add2dcd8a"
+      "sha256": "ff17881b9d75ea64409aadc0d037a9b6d0e89fb4e07f1762d48ea7c4bee76268"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CotrtupcService.java": {
       "calls": [
@@ -9447,7 +11489,7 @@
         "runTask"
       ],
       "program": "app/app-transaction-type-db2/cbl/COTRTUPC.cbl",
-      "sha256": "6777971eb5e4c0b33d986a6efa91d787c22b234896992b76a687a6b6ebf016dc"
+      "sha256": "b0d9a3fe3437f88388f1a0e0eac860581c19b929a256e2bf2af3d2885ee9747a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cousr00cService.java": {
       "calls": [
@@ -9476,7 +11518,7 @@
         "runTask"
       ],
       "program": "app/cbl/COUSR00C.cbl",
-      "sha256": "489657e51fe7e4e59895f5688b1ad2b8f5e8f6210c48ab5e9e51f12359bebc14"
+      "sha256": "8ecc112b48e576d5896aeb752b0cdf0199c0c915558ee664b81c5b7d6411863e"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cousr01cService.java": {
       "calls": [
@@ -9502,7 +11544,7 @@
         "writeUsrsec"
       ],
       "program": "app/cbl/COUSR01C.cbl",
-      "sha256": "9f6dda35996c7ce0f3d2bcfeda701d86ca5d8015fd9ccaa87a75c94249b0b659"
+      "sha256": "b0340da841594a573566e3b949ef242dca5c376a9fa157884927a4c67a0afa05"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cousr02cService.java": {
       "calls": [
@@ -9529,7 +11571,7 @@
         "runTask"
       ],
       "program": "app/cbl/COUSR02C.cbl",
-      "sha256": "789ae5f9e5abe65d8b0790394fe4b822268355b3dabd7304a565b700a43356ac"
+      "sha256": "b5c13f66e3d79c7acb7d409a23813976c199b2a99eefc7171a6a95f7fcfeafdd"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Cousr03cService.java": {
       "calls": [
@@ -9556,7 +11598,7 @@
         "runTask"
       ],
       "program": "app/cbl/COUSR03C.cbl",
-      "sha256": "75c0a25d24d182200a9e84815edfc8156597717563d9af394a501dd6ca8aa4e4"
+      "sha256": "1019c3c4a990d422bc15d8ec192e06f321d3b194106b5b42fc7d38ade733b17c"
     },
     "src/main/java/com/gitgalaxy/modernized/service/CsutldtcService.java": {
       "calls": [],
@@ -9584,7 +11626,199 @@
         "runBatch"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/DBUNLDGS.CBL",
-      "sha256": "d7006c585d6c1bd130c1f871a15914e82e471edce20d543e6a719c10ff10bf8b"
+      "sha256": "c8e0639b4afba693108ea9d7940e9cc0fad6bfd0f63975f383e70819a07b8939"
+    },
+    "src/main/java/com/gitgalaxy/modernized/service/DfsortStepCombtranStep05rService.java": {
+      "calls": [],
+      "classes": [
+        "DfsortStepCombtranStep05rService"
+      ],
+      "endpoints": [],
+      "fields": [
+        "I1_FILE",
+        "I2_FILE",
+        "O_FILE",
+        "clock",
+        "datasets",
+        "f10_GG_RETURN_CODE",
+        "f11_GG_SORT_RETURN",
+        "f1_I1_REC",
+        "f2_I2_REC",
+        "f3_O_REC",
+        "files",
+        "s_GG_RETURN_CODE",
+        "s_GG_SORT_RETURN",
+        "s_I1_REC",
+        "s_I2_REC",
+        "s_O_REC",
+        "s_S_REC",
+        "s_W_EOF",
+        "s_W_REC",
+        "sort_S_FILE"
+      ],
+      "kind": "service",
+      "methods": [
+        "DfsortStepCombtranStep05rService",
+        "dd",
+        "initialState",
+        "p0",
+        "paragraphCount",
+        "run",
+        "runBatch",
+        "runProgram"
+      ],
+      "program": null,
+      "sha256": "1f43a704e43b316109d486e27346bb74b85008af63a6c98b98e9c3aa330c34f5"
+    },
+    "src/main/java/com/gitgalaxy/modernized/service/DfsortStepPrtcatblStep10rService.java": {
+      "calls": [],
+      "classes": [
+        "DfsortStepPrtcatblStep10rService"
+      ],
+      "endpoints": [],
+      "fields": [
+        "I1_FILE",
+        "O_FILE",
+        "clock",
+        "datasets",
+        "f10_S_DATA",
+        "f11_W_EOF",
+        "f12_W_REC",
+        "f13_W_OUT",
+        "f14_E1_X",
+        "f15_E1_N",
+        "f16_E1_U",
+        "f17_GG_RETURN_CODE",
+        "f18_GG_SORT_RETURN",
+        "f1_I1_REC",
+        "f2_O_REC",
+        "f3_S_REC",
+        "f4_K1_X",
+        "f6_K2_X",
+        "f8_K3_X",
+        "files",
+        "s_E1_U",
+        "s_E1_X",
+        "s_GG_RETURN_CODE",
+        "s_GG_SORT_RETURN",
+        "s_I1_REC",
+        "s_O_REC",
+        "s_S_REC",
+        "s_W_EOF",
+        "s_W_OUT",
+        "s_W_REC",
+        "sort_S_FILE"
+      ],
+      "kind": "service",
+      "methods": [
+        "DfsortStepPrtcatblStep10rService",
+        "dd",
+        "initialState",
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "paragraphCount",
+        "run",
+        "runBatch",
+        "runProgram"
+      ],
+      "program": null,
+      "sha256": "12641d948fbc974f310e225273438b6349d7214b9ba0c9a556744e9c76489579"
+    },
+    "src/main/java/com/gitgalaxy/modernized/service/DfsortStepSorttestStep05rService.java": {
+      "calls": [],
+      "classes": [
+        "DfsortStepSorttestStep05rService"
+      ],
+      "endpoints": [],
+      "fields": [
+        "I1_FILE",
+        "O_FILE",
+        "clock",
+        "datasets",
+        "f11_C1",
+        "f12_GG_RETURN_CODE",
+        "f13_GG_SORT_RETURN",
+        "f1_I1_REC",
+        "f2_O_REC",
+        "f3_S_REC",
+        "f4_K1_X",
+        "f6_S_DATA",
+        "f7_W_EOF",
+        "f8_W_REC",
+        "files",
+        "s_GG_RETURN_CODE",
+        "s_GG_SORT_RETURN",
+        "s_I1_REC",
+        "s_O_REC",
+        "s_S_REC",
+        "s_W_EOF",
+        "s_W_REC",
+        "sort_S_FILE"
+      ],
+      "kind": "service",
+      "methods": [
+        "DfsortStepSorttestStep05rService",
+        "dd",
+        "initialState",
+        "p0",
+        "p1",
+        "p2",
+        "paragraphCount",
+        "run",
+        "runBatch",
+        "runProgram"
+      ],
+      "program": null,
+      "sha256": "ad8f7840b90cb467b3ff783d6f942fbff8ce9936d018cf7ba775bfe8c87fe222"
+    },
+    "src/main/java/com/gitgalaxy/modernized/service/DfsortStepTranreptStep05rService.java": {
+      "calls": [],
+      "classes": [
+        "DfsortStepTranreptStep05rService"
+      ],
+      "endpoints": [],
+      "fields": [
+        "I1_FILE",
+        "O_FILE",
+        "clock",
+        "datasets",
+        "f11_C1",
+        "f12_GG_RETURN_CODE",
+        "f13_GG_SORT_RETURN",
+        "f1_I1_REC",
+        "f2_O_REC",
+        "f3_S_REC",
+        "f4_K1_X",
+        "f6_S_DATA",
+        "f7_W_EOF",
+        "f8_W_REC",
+        "files",
+        "s_GG_RETURN_CODE",
+        "s_GG_SORT_RETURN",
+        "s_I1_REC",
+        "s_O_REC",
+        "s_S_REC",
+        "s_W_EOF",
+        "s_W_REC",
+        "sort_S_FILE"
+      ],
+      "kind": "service",
+      "methods": [
+        "DfsortStepTranreptStep05rService",
+        "dd",
+        "initialState",
+        "p0",
+        "p1",
+        "p2",
+        "paragraphCount",
+        "run",
+        "runBatch",
+        "runProgram"
+      ],
+      "program": null,
+      "sha256": "a982823fb70d9ac1fd45449287de7e64bfa77d6a3e460c8128e477a4b3e6cf75"
     },
     "src/main/java/com/gitgalaxy/modernized/service/PaudblodService.java": {
       "calls": [],
@@ -9598,7 +11832,7 @@
         "runBatch"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/PAUDBLOD.CBL",
-      "sha256": "f1316e04a8c6576641d6728a54779a4dd2606fe7fec07166cb798d40ea616235"
+      "sha256": "e2b3c42d13327b79c4ed0edfbf6345df237a53cf4dcc0f9deab8eaaed62bedc5"
     },
     "src/main/java/com/gitgalaxy/modernized/service/PaudbunlService.java": {
       "calls": [],
@@ -9612,7 +11846,7 @@
         "runBatch"
       ],
       "program": "app/app-authorization-ims-db2-mq/cbl/PAUDBUNL.CBL",
-      "sha256": "985cbb032c88f7d7f8f184ef219611b366970d219454aaad10e0f1aa34d134c8"
+      "sha256": "5c6a865124f675a5477599ac1784c58ab7d73def93e95c22eb916b5a0c56bfd9"
     },
     "src/main/java/com/gitgalaxy/modernized/util/CobolCompare.java": {
       "calls": [],
@@ -9679,6 +11913,7 @@
     "ACCOUNT",
     "CARDDEMO.AUTHFRDS",
     "CARDDEMO.TRANSACTION_TYPE",
+    "CARDDEMO.TRANSACTION_TYPE_CATEGORY",
     "COUNTER",
     "CREDIT",
     "SYSIBM.SYSDUMMY1",

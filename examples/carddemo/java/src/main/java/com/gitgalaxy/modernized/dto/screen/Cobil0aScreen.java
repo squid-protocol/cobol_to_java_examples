@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map COBIL0A of mapset COBIL00 (app/bms/COBIL00.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COBIL00C.cbl:295; RECEIVE at app/cbl/COBIL00C.cbl:308.
  * One property per named field (symbolic map COBIL0AI / COBIL0AO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

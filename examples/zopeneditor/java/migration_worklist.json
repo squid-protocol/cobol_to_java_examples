@@ -19,6 +19,11 @@
       "nature": "port",
       "resolution": "Wire the called service (or a mock) in place of the placeholder.",
       "title": "Calls to other services"
+    },
+    "uncategorised": {
+      "nature": "review",
+      "resolution": "Read the TODO; it has no category yet.",
+      "title": "Other TODOs"
     }
   },
   "generated_from": {
@@ -29,7 +34,7 @@
       "category": "batch-utility",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CMPLSAM1 EXEC IGYCRCTL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -50,7 +55,7 @@
       "category": "batch-utility",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "CMPLSAM2 EXEC IGYCRCTL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -71,7 +76,7 @@
       "category": "batch-utility",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "LINKSAM1 EXEC IEWL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -92,7 +97,7 @@
       "category": "batch-utility",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "LINKSAM2 EXEC IEWL",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -110,73 +115,10 @@
       "text": "LINKSAM2 runs the utility IEWL (its control statements are in SYSIN) -- a utility step to port"
     },
     {
-      "category": "batch-utility",
-      "facts": [
-        {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "CMPPSAM1 EXEC IBMZPLI",
-          "ledger_field": "JCL job flow",
-          "section": "job_steps",
-          "source": "JCL/RUNPSAM1.jcl:46"
-        }
-      ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
-      "id": "WL-0005",
-      "line": null,
-      "nature": "port",
-      "program": "JCL/RUNPSAM1.jcl",
-      "symbols": [
-        "Zdepsm1JobConfig#CMPPSAM1"
-      ],
-      "text": "CMPPSAM1 runs the utility IBMZPLI (its control statements are in SYSIN) -- a utility step to port"
-    },
-    {
-      "category": "batch-utility",
-      "facts": [
-        {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "CMPPSAM2 EXEC IBMZPLI",
-          "ledger_field": "JCL job flow",
-          "section": "job_steps",
-          "source": "JCL/RUNPSAM1.jcl:35"
-        }
-      ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
-      "id": "WL-0006",
-      "line": null,
-      "nature": "port",
-      "program": "JCL/RUNPSAM1.jcl",
-      "symbols": [
-        "Zdepsm1JobConfig#CMPPSAM2"
-      ],
-      "text": "CMPPSAM2 runs the utility IBMZPLI (its control statements are in SYSIN) -- a utility step to port"
-    },
-    {
-      "category": "batch-utility",
-      "facts": [
-        {
-          "field_testing": "open (5 public / 0 private estates)",
-          "item": "LNKPSAM1 EXEC IEWL",
-          "ledger_field": "JCL job flow",
-          "section": "job_steps",
-          "source": "JCL/RUNPSAM1.jcl:59"
-        }
-      ],
-      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
-      "id": "WL-0007",
-      "line": null,
-      "nature": "port",
-      "program": "JCL/RUNPSAM1.jcl",
-      "symbols": [
-        "Zdepsm1JobConfig#LNKPSAM1"
-      ],
-      "text": "LNKPSAM1 runs the utility IEWL (its control statements are in SYSIN) -- a utility step to port"
-    },
-    {
       "category": "interface-call",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CobolSam1Service.java",
-      "id": "WL-0008",
+      "id": "WL-0005",
       "line": 31,
       "nature": "port",
       "program": "COBOL/SAM1.cbl",
@@ -188,7 +130,7 @@
       "category": "interface-call",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Sam1libService.java",
-      "id": "WL-0009",
+      "id": "WL-0006",
       "line": 31,
       "nature": "port",
       "program": "COBOL/SAM1LIB.cbl",
@@ -200,7 +142,7 @@
       "category": "interface-call",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/MultirootSamSam1Service.java",
-      "id": "WL-0010",
+      "id": "WL-0007",
       "line": 32,
       "nature": "port",
       "program": "multiroot/sam/SAM1.cbl",
@@ -212,7 +154,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "ZDERUN SAM1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -220,7 +162,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CobolSam1Service.java",
-      "id": "WL-0011",
+      "id": "WL-0008",
       "line": 52,
       "nature": "port",
       "program": "COBOL/SAM1.cbl",
@@ -234,7 +176,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Sam1libService.java",
-      "id": "WL-0012",
+      "id": "WL-0009",
       "line": 52,
       "nature": "port",
       "program": "COBOL/SAM1LIB.cbl",
@@ -248,7 +190,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/CobolSam2Service.java",
-      "id": "WL-0013",
+      "id": "WL-0010",
       "line": 24,
       "nature": "port",
       "program": "COBOL/SAM2.cbl",
@@ -260,7 +202,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/MacsampService.java",
-      "id": "WL-0014",
+      "id": "WL-0011",
       "line": 23,
       "nature": "port",
       "program": "PLI/MACSAMP.pli",
@@ -272,7 +214,7 @@
       "category": "business-logic",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (7 public / 0 private estates)",
           "item": "ZDEPSM1 RUNPSAM1",
           "ledger_field": "JCL job flow",
           "section": "job_steps",
@@ -280,7 +222,7 @@
         }
       ],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Psam1Service.java",
-      "id": "WL-0015",
+      "id": "WL-0012",
       "line": 26,
       "nature": "port",
       "program": "PLI/PSAM1.pli",
@@ -294,7 +236,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/Psam1libService.java",
-      "id": "WL-0016",
+      "id": "WL-0013",
       "line": 23,
       "nature": "port",
       "program": "PLI/PSAM1LIB.pli",
@@ -306,7 +248,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/MultirootSamSam1Service.java",
-      "id": "WL-0017",
+      "id": "WL-0014",
       "line": 53,
       "nature": "port",
       "program": "multiroot/sam/SAM1.cbl",
@@ -320,7 +262,7 @@
       "category": "business-logic",
       "facts": [],
       "file": "src/main/java/com/gitgalaxy/modernized/service/MultirootSamSam2Service.java",
-      "id": "WL-0018",
+      "id": "WL-0015",
       "line": 25,
       "nature": "port",
       "program": "multiroot/sam/SAM2.cbl",
@@ -332,12 +274,117 @@
       "category": "configuration",
       "facts": [],
       "file": "src/main/resources/application.yml",
-      "id": "WL-0019",
+      "id": "WL-0016",
       "line": 9,
       "nature": "review",
       "program": "(project configuration)",
       "symbols": [],
       "text": "Update these credentials for your target environment"
+    },
+    {
+      "category": "uncategorised",
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "CMPPSAM1 EXEC IBMZPLI",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/RUNPSAM1.jcl:46"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
+      "id": "WL-0017",
+      "line": null,
+      "nature": "review",
+      "program": "JCL/RUNPSAM1.jcl",
+      "symbols": [
+        "Zdepsm1JobConfig#CMPPSAM1"
+      ],
+      "text": "CMPPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
+    },
+    {
+      "category": "uncategorised",
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "CMPPSAM2 EXEC IBMZPLI",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/RUNPSAM1.jcl:35"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
+      "id": "WL-0018",
+      "line": null,
+      "nature": "review",
+      "program": "JCL/RUNPSAM1.jcl",
+      "symbols": [
+        "Zdepsm1JobConfig#CMPPSAM2"
+      ],
+      "text": "CMPPSAM2 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
+    },
+    {
+      "category": "uncategorised",
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "DELETE EXEC IEFBR14",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/RUNPSAM1.jcl:25"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
+      "id": "WL-0019",
+      "line": null,
+      "nature": "review",
+      "program": "JCL/RUNPSAM1.jcl",
+      "symbols": [
+        "Zdepsm1JobConfig#DELETE"
+      ],
+      "text": "DELETE is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
+    },
+    {
+      "category": "uncategorised",
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "LNKPSAM1 EXEC IEWL",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/RUNPSAM1.jcl:59"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
+      "id": "WL-0020",
+      "line": null,
+      "nature": "review",
+      "program": "JCL/RUNPSAM1.jcl",
+      "symbols": [
+        "Zdepsm1JobConfig#LNKPSAM1"
+      ],
+      "text": "LNKPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
+    },
+    {
+      "category": "uncategorised",
+      "facts": [
+        {
+          "field_testing": "open (7 public / 0 private estates)",
+          "item": "RUNPSAM1 EXEC PSAM1",
+          "ledger_field": "JCL job flow",
+          "section": "job_steps",
+          "source": "JCL/RUNPSAM1.jcl:74"
+        }
+      ],
+      "file": "src/main/java/com/gitgalaxy/modernized/batch/Zdepsm1JobConfig.java",
+      "id": "WL-0021",
+      "line": null,
+      "nature": "review",
+      "program": "JCL/RUNPSAM1.jcl",
+      "symbols": [
+        "Zdepsm1JobConfig#RUNPSAM1"
+      ],
+      "text": "RUNPSAM1 is in a job whose step flow is refused: the JOB statement codes COND=(4,LT): the JCL Reference says only that a step it bypasses bypasses all following steps, and gives no answer for its timing against EXEC COND, EVEN, ONLY and IF -- not run"
     }
   ],
   "port_order": [
@@ -376,18 +423,19 @@
   ],
   "summary": {
     "by_category": {
-      "batch-utility": 7,
+      "batch-utility": 4,
       "business-logic": 8,
       "configuration": 1,
-      "interface-call": 3
+      "interface-call": 3,
+      "uncategorised": 5
     },
     "by_nature": {
       "conflict": 0,
       "fact-gap": 0,
-      "port": 18,
-      "review": 1
+      "port": 15,
+      "review": 6
     },
-    "items": 19,
+    "items": 21,
     "programs": 10
   },
   "version": 1

@@ -20,8 +20,8 @@ import com.gitgalaxy.modernized.service.InqcustService;
  * TODO: callers also pass INQCUST-COMMAREA (src/base/cobol_src/CREACC.cbl, 265 bytes) at src/base/cobol_src/CREACC.cbl:304.
  * TODO: callers also pass INQCUST-COMMAREA (src/base/cobol_src/DELCUS.cbl, 265 bytes) at src/base/cobol_src/DELCUS.cbl:260.
  * TODO: callers also pass INQCUST-COMMAREA (src/base/cobol_src/INQACCCU.cbl, 265 bytes) at src/base/cobol_src/INQACCCU.cbl:851.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/inqcust")

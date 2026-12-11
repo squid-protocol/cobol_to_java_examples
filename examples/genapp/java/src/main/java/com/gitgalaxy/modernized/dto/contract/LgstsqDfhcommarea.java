@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record CA-ERROR-MSG (base/src/lgacdb01.cbl), 99 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Lgstsq receives, as passed by LINK at base/src/lgacdb01.cbl:316, LINK at base/src/lgacdb01.cbl:322.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

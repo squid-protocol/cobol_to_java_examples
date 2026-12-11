@@ -19,8 +19,8 @@ import com.gitgalaxy.modernized.service.CotrtupcService;
  * COMMAREA: DFHCOMMAREA (app/app-transaction-type-db2/cbl/COTRTUPC.cbl, 265 bytes) -> CotrtupcCommarea.
  * TODO: callers also pass WS-COMMAREA (app/app-transaction-type-db2/cbl/COTRTUPC.cbl, 2000 bytes) at app/app-transaction-type-db2/cbl/COTRTUPC.cbl:567.
  * TODO: callers also pass CARDDEMO-COMMAREA (app/cpy/COCOM01Y.cpy, 160 bytes) at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:648.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/cotrtupc")

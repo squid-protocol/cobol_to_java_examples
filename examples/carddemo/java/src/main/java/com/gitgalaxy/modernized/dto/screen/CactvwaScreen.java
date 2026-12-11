@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map CACTVWA of mapset COACTVW (app/bms/COACTVW.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COACTVWC.cbl:583; RECEIVE at app/cbl/COACTVWC.cbl:611.
  * One property per named field (symbolic map CACTVWAI / CACTVWAO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

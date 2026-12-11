@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
  * BMS map COMEN1A of mapset COMEN01 (app/bms/COMEN01.bms): the screen as a view model (#3619).
  * SEND at app/cbl/COMEN01C.cbl:215; RECEIVE at app/cbl/COMEN01C.cbl:227.
  * One property per named field (symbolic map COMEN1AI / COMEN1AO); LAYOUT is every field in
- * screen order, labels included. BMS screen fields field testing: open (3 public / 0 private estates).
+ * screen order, labels included. BMS screen fields field testing: field-tested (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

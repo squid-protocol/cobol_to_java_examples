@@ -20,7 +20,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of DELETEQ at line 330 (paragraph R001041) is never tested
  * Screens (#3619): none resolved.
  * TODO: SEND MAP BLANKL (mapset S001043) at src/R0010410.pli:573: no single BMS source defines it (candidates: none in the repository)
@@ -136,7 +136,7 @@ public class SrcR0010410Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010410.pli:356 (paragraph R001041) routes OVERFLOW to OVERFLOW.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionOverflowL356(CicsConditionException e) {
         log.info("HANDLE CONDITION OVERFLOW LABEL OVERFLOW at line 356", e);
@@ -145,7 +145,7 @@ public class SrcR0010410Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010410.pli:356 (paragraph R001041) routes SIGNAL to OVERFLOW.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionSignalL356(CicsConditionException e) {
         log.info("HANDLE CONDITION SIGNAL LABEL OVERFLOW at line 356", e);
@@ -154,28 +154,28 @@ public class SrcR0010410Service {
 
     /** EXEC CICS READQ TS QUEUE(QUENAME) INTO(COMMAREA_PEKER) at src/R0010410.pli:327 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(QUENAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected Optional<String> readqTsL327(String queue) {
         return tempStorage.readNext(queue);
     }
 
     /** EXEC CICS DELETEQ TS QUEUE(QUENAME) at src/R0010410.pli:330 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(QUENAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void deleteqTsL330(String queue) {
         tempStorage.delete(queue);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(QUENAME) FROM(KOM_OMR) at src/R0010410.pli:5460 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(QUENAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL5460(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(QUENAME) FROM(KOM_OMR) at src/R0010410.pli:5493 (#3620).
      *  TODO: the queue name is data-driven (QUEUE(QUENAME)): pass it.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsL5493(String queue, String record) {
         return tempStorage.writeItem(queue, record);
     }

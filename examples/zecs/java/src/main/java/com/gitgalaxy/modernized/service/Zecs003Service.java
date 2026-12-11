@@ -24,7 +24,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 249 tests NORMAL
  * DOCUMENT at line 307 tests NORMAL
  * DOCUMENT at line 315 tests NORMAL

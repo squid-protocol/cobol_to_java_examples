@@ -76,7 +76,7 @@ public class SrcR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010422.pli:101 (paragraph R001B1) routes NOTFND to NOTFND_VT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL101(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VT at line 101", e);
@@ -85,7 +85,7 @@ public class SrcR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010422.pli:113 (paragraph R001B1) routes NOTFND to NOTFND_VN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL113(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VN at line 113", e);
@@ -94,7 +94,7 @@ public class SrcR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010422.pli:124 (paragraph R001B1) routes NOTFND to NOTFND_VT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL124(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL NOTFND_VT at line 124", e);
@@ -103,7 +103,7 @@ public class SrcR0010422Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010422.pli:127 (paragraph R001B1) routes ENDFILE to NOTFND_VN.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL127(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL NOTFND_VN at line 127", e);

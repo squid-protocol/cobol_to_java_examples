@@ -23,7 +23,7 @@ import com.gitgalaxy.modernized.exception.*;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 49: CLEAR -> CLEARIT
  *   HANDLE AID at line 49: PF3 -> ENDIT
  *
@@ -78,38 +78,38 @@ public class Lgtestp2Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGIPOL01) at 67: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgipol01Dfhcommarea remoteLgipol01L67(Lgipol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgipol01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGAPOL01) at 105: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgapol01Dfhcommarea remoteLgapol01L105(Lgapol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgapol01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGDPOL01) at 129: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgdpol01Dfhcommarea remoteLgdpol01L129(Lgdpol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgdpol01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGIPOL01) at 159: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgipol01Dfhcommarea remoteLgipol01L159(Lgipol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgipol01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGUPOL01) at 198: the CSD routes it to region AOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgupol01Dfhcommarea remoteLgupol01L198(Lgupol01Dfhcommarea request) {
         return aor1RemoteClient.linkLgupol01(request);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at base/src/lgtestp2.cbl:110 (paragraph A-GAIN): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL110() {
         throw new UnitOfWorkRollbackException("LGTESTP2", "base/src/lgtestp2.cbl:110");
@@ -117,7 +117,7 @@ public class Lgtestp2Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at base/src/lgtestp2.cbl:134 (paragraph A-GAIN): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL134() {
         throw new UnitOfWorkRollbackException("LGTESTP2", "base/src/lgtestp2.cbl:134");
@@ -125,7 +125,7 @@ public class Lgtestp2Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at base/src/lgtestp2.cbl:52 (paragraph A-GAIN) routes MAPFAIL to ENDIT.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionMapfailL52(CicsConditionException e) {
         log.info("HANDLE CONDITION MAPFAIL LABEL ENDIT at line 52", e);

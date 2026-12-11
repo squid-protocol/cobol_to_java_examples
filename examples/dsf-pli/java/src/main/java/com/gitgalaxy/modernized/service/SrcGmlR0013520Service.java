@@ -219,7 +219,7 @@ public class SrcGmlR0013520Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0013520.pli:467 (paragraph SKRIV_FEILMELDING): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL467() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0013520", "src/GML/R0013520.pli:467");

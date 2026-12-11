@@ -1872,7 +1872,7 @@
     ]
   },
   "schema": "gitgalaxy-assess/1",
-  "tool_version": "2.4.9.dev334+gacd547e89.d20260901",
+  "tool_version": "2.9.2.dev492+gfaea7488f",
   "totals": {
     "assembler_members": 2,
     "parsed": 5,

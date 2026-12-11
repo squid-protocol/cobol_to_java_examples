@@ -1,0 +1,1192 @@
+[
+ {
+  "name": "det-p2-idiomatic-carddemo",
+  "group": "det-p2-idiomatic",
+  "java_files": 87,
+  "loc": 60836,
+  "runtime_calls_per_100_loc": 58.5,
+  "dispatch_markers_per_100_loc": 1.723,
+  "cobol_style_names_per_100_loc": 0.01,
+  "byte_backed_field_share": 0.75,
+  "methods": 1937,
+  "method_lines_median": 9,
+  "method_lines_p90": 43,
+  "methods_over_60_lines_share": 0.059,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 40,
+   "Parameter Forwarders Files": 27,
+   "Large Core Modules (3)": 4
+  },
+  "fit_z_mean": 0.874,
+  "fit_z_median": 0.951,
+  "within_1_sigma_share": 0.521,
+  "code_files": 71,
+  "code_fit_z_mean": 0.874,
+  "code_fit_z_median": 0.951,
+  "code_within_1_sigma_share": 0.521,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4174,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5826,
+    "tv_distance": 0.5574,
+    "cosine_similarity": 0.7386,
+    "offender_share": 0.9437,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.276,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.724,
+    "tv_distance": 0.7332,
+    "cosine_similarity": 0.4088,
+    "offender_share": 0.9437,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4257,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5743,
+    "tv_distance": 0.5548,
+    "cosine_similarity": 0.6733,
+    "offender_share": 0.5634,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-asynccc",
+  "group": "det-p2-idiomatic",
+  "java_files": 18,
+  "loc": 2605,
+  "runtime_calls_per_100_loc": 47.98,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.774,
+  "methods": 100,
+  "method_lines_median": 5.0,
+  "method_lines_p90": 52,
+  "methods_over_60_lines_share": 0.03,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 10,
+   "Parameter Forwarders Files": 7,
+   "Data / Markup / Trivial": 1
+  },
+  "fit_z_mean": 0.444,
+  "fit_z_median": 0.602,
+  "within_1_sigma_share": 1.0,
+  "code_files": 17,
+  "code_fit_z_mean": 0.47,
+  "code_fit_z_median": 0.613,
+  "code_within_1_sigma_share": 1.0,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.358,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.642,
+    "tv_distance": 0.6137,
+    "cosine_similarity": 0.7097,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2273,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7727,
+    "tv_distance": 0.7895,
+    "cosine_similarity": 0.3841,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3548,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6452,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.635,
+    "offender_share": 0.5882,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-cbsa",
+  "group": "det-p2-idiomatic",
+  "java_files": 60,
+  "loc": 35874,
+  "runtime_calls_per_100_loc": 62.08,
+  "dispatch_markers_per_100_loc": 3.231,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.68,
+  "methods": 1287,
+  "method_lines_median": 5,
+  "method_lines_p90": 64,
+  "methods_over_60_lines_share": 0.11,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 31,
+   "Parameter Forwarders Files": 24
+  },
+  "fit_z_mean": 0.38,
+  "fit_z_median": 0.628,
+  "within_1_sigma_share": 1.0,
+  "code_files": 55,
+  "code_fit_z_mean": 0.38,
+  "code_fit_z_median": 0.628,
+  "code_within_1_sigma_share": 1.0,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3563,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6437,
+    "tv_distance": 0.6137,
+    "cosine_similarity": 0.7029,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2268,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7732,
+    "tv_distance": 0.7895,
+    "cosine_similarity": 0.382,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3571,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6429,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.6442,
+    "offender_share": 0.5636,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-genapp",
+  "group": "det-p2-idiomatic",
+  "java_files": 58,
+  "loc": 28787,
+  "runtime_calls_per_100_loc": 48.54,
+  "dispatch_markers_per_100_loc": 0.403,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.757,
+  "methods": 735,
+  "method_lines_median": 6,
+  "method_lines_p90": 64,
+  "methods_over_60_lines_share": 0.122,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 31,
+   "Parameter Forwarders Files": 23,
+   "Data / Markup / Trivial": 4
+  },
+  "fit_z_mean": 0.438,
+  "fit_z_median": 0.622,
+  "within_1_sigma_share": 0.931,
+  "code_files": 54,
+  "code_fit_z_mean": 0.471,
+  "code_fit_z_median": 0.642,
+  "code_within_1_sigma_share": 0.926,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3571,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6429,
+    "tv_distance": 0.6137,
+    "cosine_similarity": 0.706,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.227,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.773,
+    "tv_distance": 0.7895,
+    "cosine_similarity": 0.383,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3562,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6438,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.6404,
+    "offender_share": 0.5741,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-mortgage",
+  "group": "det-p2-idiomatic",
+  "java_files": 12,
+  "loc": 3582,
+  "runtime_calls_per_100_loc": 62.84,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.939,
+  "methods": 117,
+  "method_lines_median": 9,
+  "method_lines_p90": 33,
+  "methods_over_60_lines_share": 0.077,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 4,
+   "Parameter Forwarders Files": 4,
+   "Data / Markup / Trivial": 2,
+   "Large Core Modules (3)": 2
+  },
+  "fit_z_mean": 0.521,
+  "fit_z_median": 0.5,
+  "within_1_sigma_share": 0.667,
+  "code_files": 10,
+  "code_fit_z_mean": 0.625,
+  "code_fit_z_median": 0.84,
+  "code_within_1_sigma_share": 0.6,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4479,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.5521,
+    "tv_distance": 0.4707,
+    "cosine_similarity": 0.7566,
+    "offender_share": 0.4,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.31,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.69,
+    "tv_distance": 0.6659,
+    "cosine_similarity": 0.4542,
+    "offender_share": 0.8,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.5009,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.4991,
+    "tv_distance": 0.4111,
+    "cosine_similarity": 0.8018,
+    "offender_share": 0.4,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-health",
+  "group": "det-p2-idiomatic",
+  "java_files": 56,
+  "loc": 20104,
+  "runtime_calls_per_100_loc": 51.63,
+  "dispatch_markers_per_100_loc": 0.706,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.849,
+  "methods": 680,
+  "method_lines_median": 8.0,
+  "method_lines_p90": 49,
+  "methods_over_60_lines_share": 0.085,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 27,
+   "Parameter Forwarders Files": 20,
+   "Data / Markup / Trivial": 8,
+   "Large Core Modules (3)": 1
+  },
+  "fit_z_mean": 0.435,
+  "fit_z_median": 0.405,
+  "within_1_sigma_share": 0.839,
+  "code_files": 48,
+  "code_fit_z_mean": 0.507,
+  "code_fit_z_median": 0.538,
+  "code_within_1_sigma_share": 0.812,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3891,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6109,
+    "tv_distance": 0.5929,
+    "cosine_similarity": 0.7164,
+    "offender_share": 0.9792,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2534,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7466,
+    "tv_distance": 0.7687,
+    "cosine_similarity": 0.3921,
+    "offender_share": 0.9792,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3932,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6068,
+    "tv_distance": 0.5903,
+    "cosine_similarity": 0.6559,
+    "offender_share": 0.5625,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-zecs",
+  "group": "det-p2-idiomatic",
+  "java_files": 14,
+  "loc": 8065,
+  "runtime_calls_per_100_loc": 39.23,
+  "dispatch_markers_per_100_loc": 2.604,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.556,
+  "methods": 388,
+  "method_lines_median": 5.0,
+  "method_lines_p90": 32,
+  "methods_over_60_lines_share": 0.057,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 7,
+   "Parameter Forwarders Files": 6,
+   "Data / Markup / Trivial": 1
+  },
+  "fit_z_mean": 0.43,
+  "fit_z_median": 0.365,
+  "within_1_sigma_share": 0.857,
+  "code_files": 13,
+  "code_fit_z_mean": 0.463,
+  "code_fit_z_median": 0.431,
+  "code_within_1_sigma_share": 0.846,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3542,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6458,
+    "tv_distance": 0.6137,
+    "cosine_similarity": 0.6941,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2261,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7739,
+    "tv_distance": 0.7895,
+    "cosine_similarity": 0.379,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.359,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.641,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.6522,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-zopeneditor",
+  "group": "det-p2-idiomatic",
+  "java_files": 4,
+  "loc": 1074,
+  "runtime_calls_per_100_loc": 48.98,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.799,
+  "methods": 45,
+  "method_lines_median": 12,
+  "method_lines_p90": 28,
+  "methods_over_60_lines_share": 0.022,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 1,
+   "Parameter Forwarders Files": 1,
+   "Large Core Modules (3)": 1,
+   "Data / Markup / Trivial": 1
+  },
+  "fit_z_mean": 0.707,
+  "fit_z_median": 0.704,
+  "within_1_sigma_share": 0.5,
+  "code_files": 3,
+  "code_fit_z_mean": 0.943,
+  "code_fit_z_median": 1.408,
+  "code_within_1_sigma_share": 0.333,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4496,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5504,
+    "tv_distance": 0.4707,
+    "cosine_similarity": 0.7576,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3195,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6805,
+    "tv_distance": 0.6659,
+    "cosine_similarity": 0.4826,
+    "offender_share": 1.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.5194,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.4806,
+    "tv_distance": 0.3889,
+    "cosine_similarity": 0.8487,
+    "offender_share": 0.0,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-cbact01c",
+  "group": "matched-cbact01c",
+  "java_files": 2,
+  "loc": 738,
+  "runtime_calls_per_100_loc": 40.65,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.783,
+  "methods": 42,
+  "method_lines_median": 8.0,
+  "method_lines_p90": 24,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 1
+  },
+  "fit_z_mean": 1.872,
+  "fit_z_median": 1.872,
+  "within_1_sigma_share": 0.0,
+  "code_files": 1,
+  "code_fit_z_mean": 1.872,
+  "code_fit_z_median": 1.872,
+  "code_within_1_sigma_share": 0.0,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.2697,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7303,
+    "tv_distance": 0.7365,
+    "cosine_similarity": 0.6533,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.1611,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.8389,
+    "tv_distance": 0.8666,
+    "cosine_similarity": 0.3338,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.1908,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.8092,
+    "tv_distance": 0.8333,
+    "cosine_similarity": 0.4009,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p2-idiomatic-lgacdb01",
+  "group": "matched-lgacdb01",
+  "java_files": 2,
+  "loc": 1299,
+  "runtime_calls_per_100_loc": 34.49,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.605,
+  "methods": 28,
+  "method_lines_median": 7.5,
+  "method_lines_p90": 63,
+  "methods_over_60_lines_share": 0.143,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 1,
+   "Parameter Forwarders Files": 1
+  },
+  "fit_z_mean": 0.45,
+  "fit_z_median": 0.45,
+  "within_1_sigma_share": 1.0,
+  "code_files": 2,
+  "code_fit_z_mean": 0.45,
+  "code_fit_z_median": 0.45,
+  "code_within_1_sigma_share": 1.0,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3503,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6497,
+    "tv_distance": 0.6137,
+    "cosine_similarity": 0.6772,
+    "offender_share": 0.5,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.2247,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.7753,
+    "tv_distance": 0.7895,
+    "cosine_similarity": 0.3724,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.3612,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6388,
+    "tv_distance": 0.6111,
+    "cosine_similarity": 0.6614,
+    "offender_share": 1.0,
+    "low_sample": true,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-carddemo",
+  "group": "det-p3-companions",
+  "java_files": 175,
+  "loc": 63553,
+  "runtime_calls_per_100_loc": 56.49,
+  "dispatch_markers_per_100_loc": 1.649,
+  "cobol_style_names_per_100_loc": 0.01,
+  "byte_backed_field_share": 0.75,
+  "methods": 2421,
+  "method_lines_median": 8,
+  "method_lines_p90": 36,
+  "methods_over_60_lines_share": 0.048,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 73,
+   "State Mutators Files": 34,
+   "Encapsulated Accessors Files": 33,
+   "Data / Markup / Trivial": 7,
+   "Large Core Modules (3)": 4,
+   "Generic / Templated Code Files": 1
+  },
+  "fit_z_mean": 0.655,
+  "fit_z_median": 0.965,
+  "within_1_sigma_share": 0.75,
+  "code_files": 145,
+  "code_fit_z_mean": 0.686,
+  "code_fit_z_median": 0.965,
+  "code_within_1_sigma_share": 0.738,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.469,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.531,
+    "tv_distance": 0.4812,
+    "cosine_similarity": 0.6535,
+    "offender_share": 0.5034,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.4272,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5728,
+    "tv_distance": 0.5205,
+    "cosine_similarity": 0.5994,
+    "offender_share": 0.5034,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.5063,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.4937,
+    "tv_distance": 0.4655,
+    "cosine_similarity": 0.7331,
+    "offender_share": 0.7379,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-asynccc",
+  "group": "det-p3-companions",
+  "java_files": 38,
+  "loc": 3205,
+  "runtime_calls_per_100_loc": 41.19,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.774,
+  "methods": 210,
+  "method_lines_median": 3.0,
+  "method_lines_p90": 17,
+  "methods_over_60_lines_share": 0.014,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 17,
+   "Encapsulated Accessors Files": 10,
+   "State Mutators Files": 10,
+   "Data / Markup / Trivial": 1
+  },
+  "fit_z_mean": 0.667,
+  "fit_z_median": 0.645,
+  "within_1_sigma_share": 0.921,
+  "code_files": 37,
+  "code_fit_z_mean": 0.685,
+  "code_fit_z_median": 0.645,
+  "code_within_1_sigma_share": 0.919,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4242,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5758,
+    "tv_distance": 0.4797,
+    "cosine_similarity": 0.6796,
+    "offender_share": 0.7297,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3907,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6093,
+    "tv_distance": 0.5192,
+    "cosine_similarity": 0.639,
+    "offender_share": 0.7297,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4396,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5604,
+    "tv_distance": 0.5,
+    "cosine_similarity": 0.7131,
+    "offender_share": 0.7297,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-cbsa",
+  "group": "det-p3-companions",
+  "java_files": 122,
+  "loc": 37791,
+  "runtime_calls_per_100_loc": 59.51,
+  "dispatch_markers_per_100_loc": 3.067,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.68,
+  "methods": 1628,
+  "method_lines_median": 5.0,
+  "method_lines_p90": 41,
+  "methods_over_60_lines_share": 0.087,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 55,
+   "State Mutators Files": 31,
+   "Encapsulated Accessors Files": 19
+  },
+  "fit_z_mean": 0.387,
+  "fit_z_median": 0.613,
+  "within_1_sigma_share": 0.99,
+  "code_files": 105,
+  "code_fit_z_mean": 0.387,
+  "code_fit_z_median": 0.613,
+  "code_within_1_sigma_share": 0.99,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3963,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6037,
+    "tv_distance": 0.5623,
+    "cosine_similarity": 0.5984,
+    "offender_share": 0.819,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3823,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6177,
+    "tv_distance": 0.4943,
+    "cosine_similarity": 0.6104,
+    "offender_share": 0.5238,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4284,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5716,
+    "tv_distance": 0.5,
+    "cosine_similarity": 0.6871,
+    "offender_share": 0.819,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-genapp",
+  "group": "det-p3-companions",
+  "java_files": 120,
+  "loc": 30679,
+  "runtime_calls_per_100_loc": 46.26,
+  "dispatch_markers_per_100_loc": 0.378,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.757,
+  "methods": 1076,
+  "method_lines_median": 6.0,
+  "method_lines_p90": 44,
+  "methods_over_60_lines_share": 0.084,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 54,
+   "Encapsulated Accessors Files": 31,
+   "State Mutators Files": 31,
+   "Data / Markup / Trivial": 4
+  },
+  "fit_z_mean": 0.344,
+  "fit_z_median": 0.622,
+  "within_1_sigma_share": 0.967,
+  "code_files": 116,
+  "code_fit_z_mean": 0.356,
+  "code_fit_z_median": 0.642,
+  "code_within_1_sigma_share": 0.966,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.423,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.577,
+    "tv_distance": 0.4797,
+    "cosine_similarity": 0.6755,
+    "offender_share": 0.4655,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3892,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6108,
+    "tv_distance": 0.5222,
+    "cosine_similarity": 0.6334,
+    "offender_share": 0.7328,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4395,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5605,
+    "tv_distance": 0.5,
+    "cosine_similarity": 0.7128,
+    "offender_share": 0.7328,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-mortgage",
+  "group": "det-p3-companions",
+  "java_files": 24,
+  "loc": 3949,
+  "runtime_calls_per_100_loc": 58.07,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.939,
+  "methods": 183,
+  "method_lines_median": 8,
+  "method_lines_p90": 24,
+  "methods_over_60_lines_share": 0.049,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 10,
+   "Encapsulated Accessors Files": 4,
+   "State Mutators Files": 4,
+   "Data / Markup / Trivial": 4,
+   "Large Core Modules (3)": 2
+  },
+  "fit_z_mean": 0.426,
+  "fit_z_median": 0.5,
+  "within_1_sigma_share": 0.833,
+  "code_files": 20,
+  "code_fit_z_mean": 0.511,
+  "code_fit_z_median": 0.965,
+  "code_within_1_sigma_share": 0.8,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4829,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5171,
+    "tv_distance": 0.4432,
+    "cosine_similarity": 0.6598,
+    "offender_share": 0.5,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.4337,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5663,
+    "tv_distance": 0.4895,
+    "cosine_similarity": 0.5906,
+    "offender_share": 0.5,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.5462,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.4538,
+    "tv_distance": 0.4,
+    "cosine_similarity": 0.7792,
+    "offender_share": 0.5,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-health",
+  "group": "det-p3-companions",
+  "java_files": 112,
+  "loc": 21810,
+  "runtime_calls_per_100_loc": 48.49,
+  "dispatch_markers_per_100_loc": 0.651,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.849,
+  "methods": 988,
+  "method_lines_median": 6.0,
+  "method_lines_p90": 36,
+  "methods_over_60_lines_share": 0.059,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 51,
+   "Encapsulated Accessors Files": 27,
+   "State Mutators Files": 25,
+   "Data / Markup / Trivial": 8,
+   "Large Core Modules (3)": 1
+  },
+  "fit_z_mean": 0.374,
+  "fit_z_median": 0.405,
+  "within_1_sigma_share": 0.92,
+  "code_files": 104,
+  "code_fit_z_mean": 0.403,
+  "code_fit_z_median": 0.538,
+  "code_within_1_sigma_share": 0.913,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4388,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.5612,
+    "tv_distance": 0.474,
+    "cosine_similarity": 0.6649,
+    "offender_share": 0.4904,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3976,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6024,
+    "tv_distance": 0.5395,
+    "cosine_similarity": 0.6033,
+    "offender_share": 0.4904,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4632,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5368,
+    "tv_distance": 0.4904,
+    "cosine_similarity": 0.7202,
+    "offender_share": 0.7308,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-zecs",
+  "group": "det-p3-companions",
+  "java_files": 28,
+  "loc": 8489,
+  "runtime_calls_per_100_loc": 37.85,
+  "dispatch_markers_per_100_loc": 2.474,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.556,
+  "methods": 465,
+  "method_lines_median": 5,
+  "method_lines_p90": 28,
+  "methods_over_60_lines_share": 0.047,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 13,
+   "Encapsulated Accessors Files": 7,
+   "State Mutators Files": 7,
+   "Data / Markup / Trivial": 1
+  },
+  "fit_z_mean": 0.476,
+  "fit_z_median": 0.533,
+  "within_1_sigma_share": 0.893,
+  "code_files": 27,
+  "code_fit_z_mean": 0.494,
+  "code_fit_z_median": 0.635,
+  "code_within_1_sigma_share": 0.889,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4198,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.5802,
+    "tv_distance": 0.484,
+    "cosine_similarity": 0.6643,
+    "offender_share": 0.4815,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3851,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6149,
+    "tv_distance": 0.5302,
+    "cosine_similarity": 0.6183,
+    "offender_share": 0.4815,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4391,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5609,
+    "tv_distance": 0.5,
+    "cosine_similarity": 0.7115,
+    "offender_share": 0.7407,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-zopeneditor",
+  "group": "det-p3-companions",
+  "java_files": 8,
+  "loc": 1192,
+  "runtime_calls_per_100_loc": 45.3,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.799,
+  "methods": 67,
+  "method_lines_median": 8,
+  "method_lines_p90": 21,
+  "methods_over_60_lines_share": 0.015,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 3,
+   "Data / Markup / Trivial": 3,
+   "Encapsulated Accessors Files": 1,
+   "Large Core Modules (3)": 1
+  },
+  "fit_z_mean": 0.595,
+  "fit_z_median": 0.482,
+  "within_1_sigma_share": 0.75,
+  "code_files": 5,
+  "code_fit_z_mean": 0.952,
+  "code_fit_z_median": 0.965,
+  "code_within_1_sigma_share": 0.6,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.3952,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6048,
+    "tv_distance": 0.5342,
+    "cosine_similarity": 0.5792,
+    "offender_share": 0.6,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.286,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.714,
+    "tv_distance": 0.6659,
+    "cosine_similarity": 0.3684,
+    "offender_share": 0.6,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4891,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5109,
+    "tv_distance": 0.4111,
+    "cosine_similarity": 0.7655,
+    "offender_share": 0.6,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-cbact01c",
+  "group": "matched-cbact01c",
+  "java_files": 4,
+  "loc": 797,
+  "runtime_calls_per_100_loc": 38.52,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.783,
+  "methods": 53,
+  "method_lines_median": 6,
+  "method_lines_p90": 22,
+  "methods_over_60_lines_share": 0.0,
+  "archetype_mix": {
+   "Encapsulated Accessors Files": 1,
+   "Parameter Forwarders Files": 1,
+   "State Mutators Files": 1
+  },
+  "fit_z_mean": 1.648,
+  "fit_z_median": 1.85,
+  "within_1_sigma_share": 0.333,
+  "code_files": 3,
+  "code_fit_z_mean": 1.648,
+  "code_fit_z_median": 1.85,
+  "code_within_1_sigma_share": 0.333,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4424,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5576,
+    "tv_distance": 0.4797,
+    "cosine_similarity": 0.7447,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.4175,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5825,
+    "tv_distance": 0.4892,
+    "cosine_similarity": 0.7379,
+    "offender_share": 0.6667,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4339,
+    "verdict_tier": "MIXED",
+    "js_distance": 0.5661,
+    "tv_distance": 0.5,
+    "cosine_similarity": 0.6944,
+    "offender_share": 0.3333,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ },
+ {
+  "name": "det-p3-companions-lgacdb01",
+  "group": "matched-lgacdb01",
+  "java_files": 4,
+  "loc": 1360,
+  "runtime_calls_per_100_loc": 33.46,
+  "dispatch_markers_per_100_loc": 0.0,
+  "cobol_style_names_per_100_loc": 0.0,
+  "byte_backed_field_share": 0.605,
+  "methods": 39,
+  "method_lines_median": 6,
+  "method_lines_p90": 55,
+  "methods_over_60_lines_share": 0.103,
+  "archetype_mix": {
+   "Parameter Forwarders Files": 2,
+   "Encapsulated Accessors Files": 1,
+   "State Mutators Files": 1
+  },
+  "fit_z_mean": 0.329,
+  "fit_z_median": 0.419,
+  "within_1_sigma_share": 1.0,
+  "code_files": 4,
+  "code_fit_z_mean": 0.329,
+  "code_fit_z_median": 0.419,
+  "code_within_1_sigma_share": 1.0,
+  "repo_archetype": null,
+  "nativeness": {
+   "java-spring-boot": {
+    "nativeness_score": 0.4159,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5841,
+    "tv_distance": 0.4932,
+    "cosine_similarity": 0.6508,
+    "offender_share": 0.5,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-fineract": {
+    "nativeness_score": 0.3802,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.6198,
+    "tv_distance": 0.5395,
+    "cosine_similarity": 0.6005,
+    "offender_share": 0.5,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   },
+   "java-petclinic": {
+    "nativeness_score": 0.4384,
+    "verdict_tier": "NON-NATIVE",
+    "js_distance": 0.5616,
+    "tv_distance": 0.5,
+    "cosine_similarity": 0.7092,
+    "offender_share": 0.75,
+    "low_sample": false,
+    "repo_archetype_expected": null
+   }
+  }
+ }
+]

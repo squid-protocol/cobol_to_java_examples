@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record INQACC-COMMAREA (src/base/cobol_copy/INQACC.cpy), 103 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Inqacc receives, as passed by LINK at src/base/cobol_src/BNK1DAC.cbl:553.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

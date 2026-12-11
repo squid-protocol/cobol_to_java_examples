@@ -14,6 +14,70 @@
       "program": null,
       "sha256": "1f4efede91c3a5954fcfc1129398fa653ad3ce748901d1f6df173a6e74c39cec"
     },
+    "src/main/java/com/gitgalaxy/modernized/batch/CobolAbend.java": {
+      "calls": [],
+      "classes": [
+        "CobolAbend"
+      ],
+      "endpoints": [],
+      "fields": [
+        "code"
+      ],
+      "kind": "other",
+      "methods": [
+        "CobolAbend",
+        "code",
+        "user"
+      ],
+      "program": null,
+      "sha256": "65b7af5c38ee06e3ba750e4fb5596da0fba3b8e5021f7de913bd6048e5d6509d",
+      "string_fields": [
+        "code"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/MainframeClock.java": {
+      "calls": [],
+      "classes": [
+        "MainframeClock"
+      ],
+      "endpoints": [],
+      "fields": [
+        "pinned",
+        "zone"
+      ],
+      "kind": "other",
+      "methods": [
+        "MainframeClock",
+        "currentDate",
+        "now",
+        "zonedNow"
+      ],
+      "program": null,
+      "sha256": "b6a071445b0d568e756bbd0623523cea1177520f72e37c55c80a4fa4591d2b4c",
+      "string_fields": [
+        "pinned"
+      ]
+    },
+    "src/main/java/com/gitgalaxy/modernized/batch/Sysout.java": {
+      "calls": [],
+      "classes": [
+        "Sysout"
+      ],
+      "endpoints": [],
+      "fields": [],
+      "kind": "other",
+      "methods": [
+        "Sysout",
+        "display",
+        "displayNoAdvancing",
+        "encode",
+        "join",
+        "number",
+        "write"
+      ],
+      "program": null,
+      "sha256": "b36215f2325a1d5f367c8b89c248aaef04c51a44af9b94ebbb86d87bec4b9c62"
+    },
     "src/main/java/com/gitgalaxy/modernized/cics/CicsRegion.java": {
       "calls": [
         "Lgacdb01Service",
@@ -81,7 +145,7 @@
         "resp"
       ],
       "program": null,
-      "sha256": "fb94eabd64529755e12315673f912cb8d7d279e654e696c9d7a961c07f83d835"
+      "sha256": "83ab6ad4b10586ee4f7504187321b1248f746973a7c9d1d789e3751998b31926"
     },
     "src/main/java/com/gitgalaxy/modernized/cics/CicsTask.java": {
       "calls": [],
@@ -637,6 +701,7 @@
         "verifyPassword",
         "waitEvent",
         "waitExternal",
+        "waitedMillis",
         "webClose",
         "webConverse",
         "webEndBrowse",
@@ -714,7 +779,7 @@
         "xctlOfLinkage"
       ],
       "program": null,
-      "sha256": "9247e9df52842e57c6eccdd8008c8fae414be2ed9867d3ca4eb06ac8c1c40729",
+      "sha256": "ec7621719e0c291ed5e1bf7ef4c285a22698a2664e34390cf54dd3f2a846a5f3",
       "string_fields": [
         "abcode",
         "aid",
@@ -847,7 +912,7 @@
         "link"
       ],
       "program": "base/src/lgacdb01.cbl",
-      "sha256": "c8ec28027a06bcda664fa2fead5f528d1d42ff24eb282131697c6a177945d394"
+      "sha256": "c5e902847ee4610e30f3a03e2713037733c74092feccdc1d93105b2bae1bd7de"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgacdb02Controller.java": {
       "calls": [
@@ -867,7 +932,7 @@
         "link"
       ],
       "program": "base/src/lgacdb02.cbl",
-      "sha256": "07df4bdcb94c8bc4f4b67e790a08e477fd8bd89e14c4d0936de9e768aa1b4610"
+      "sha256": "1de4eca6c27ab14748e4f4e9f04137e3eb3399862639d8e85e989ccf2d4ec448"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgacus01Controller.java": {
       "calls": [
@@ -887,7 +952,7 @@
         "link"
       ],
       "program": "base/src/lgacus01.cbl",
-      "sha256": "42cfb7cdc18a230e0da1a8cf3da7343b38341bdfcb6d3832de8f6b8f260bc944"
+      "sha256": "5be42ff4db1b23a62d83ab4b6a027e0cdd65c06991dd7d036613ea6831b0b73b"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgacvs01Controller.java": {
       "calls": [
@@ -907,7 +972,7 @@
         "link"
       ],
       "program": "base/src/lgacvs01.cbl",
-      "sha256": "9a3c0b5e5cfad51e7a041d530217c23c73738a6494a0e4fba09571c70526f659"
+      "sha256": "3b987e2fa91373515b627eda9438e31b136cc3766e3851c992f3e500f4e0e38d"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgapdb01Controller.java": {
       "calls": [
@@ -927,7 +992,7 @@
         "link"
       ],
       "program": "base/src/lgapdb01.cbl",
-      "sha256": "4cd080120bb47d06762ad84bd108333cdec3d67302f8d896b610251f7f9bce64"
+      "sha256": "69e1668548372d9109fc67e0ed982eb8669dfa41fd0ec955602c2e9da351cb3c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgapol01Controller.java": {
       "calls": [
@@ -947,7 +1012,7 @@
         "link"
       ],
       "program": "base/src/lgapol01.cbl",
-      "sha256": "d281a2fee79c1f2972dfcc1a71a3c10fa8fb7af7e95ae4b6776e4c6a4a8a8886"
+      "sha256": "a0f5be311bbaa71766501ebac39709a27478c450b20a7231bc8b1da9c00bbf8b"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgapvs01Controller.java": {
       "calls": [
@@ -967,7 +1032,7 @@
         "link"
       ],
       "program": "base/src/lgapvs01.cbl",
-      "sha256": "791998f22d4b2768ccbecc1f5e930121da1d93d3794079a90966b93a06807cfb"
+      "sha256": "e689f91e04ffa47314b2e69c562a423373593158b08e9832f718f18e855b452b"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgastat1Controller.java": {
       "calls": [
@@ -989,7 +1054,7 @@
         "transactionLGST"
       ],
       "program": "base/src/lgastat1.cbl",
-      "sha256": "4d2a04133f35e01d9e3ebe916306687e1350ad95657d5cd2eb6fe5eb0627b160"
+      "sha256": "db955650e539bab0ddeca8eb1e1d9651c7aa16c84ddce999fabdd7cf15a736ff"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgdpdb01Controller.java": {
       "calls": [
@@ -1009,7 +1074,7 @@
         "link"
       ],
       "program": "base/src/lgdpdb01.cbl",
-      "sha256": "05714c772e5d7226d3451aed4486569b456eb6abf4333c13075f5f0b5dd3a3b7"
+      "sha256": "c59e4796bee24303b363c8bdeadb4b9d51507a51d322302e16fcc9a96c1a7696"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgdpol01Controller.java": {
       "calls": [
@@ -1029,7 +1094,7 @@
         "link"
       ],
       "program": "base/src/lgdpol01.cbl",
-      "sha256": "3292f3683272c6d19e429a89fb6b9ec781494b1402ac08e73b56a4448ac556a4"
+      "sha256": "32e5f588ec16faabe9ea0bf30fe2a1947391fb402416212dda62ceed1c9fe440"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgdpvs01Controller.java": {
       "calls": [
@@ -1049,7 +1114,7 @@
         "link"
       ],
       "program": "base/src/lgdpvs01.cbl",
-      "sha256": "8153fc0337320dd9ce938685cdae1d615be96ad053af793e3c5057904e896859"
+      "sha256": "3379f28189c1ad48f98578a90031328f802b01731f41d989b288810c8ba01813"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgicdb01Controller.java": {
       "calls": [
@@ -1069,7 +1134,7 @@
         "link"
       ],
       "program": "base/src/lgicdb01.cbl",
-      "sha256": "351bd9fc6271a986415552d15ae3964f06df3ceae54ef955a8d980d89d0acabd"
+      "sha256": "eeaf05880f56218e33e4e40bf6f07a9c2d2eed56408ab08eb767660d29bad3af"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgicus01Controller.java": {
       "calls": [
@@ -1089,7 +1154,7 @@
         "link"
       ],
       "program": "base/src/lgicus01.cbl",
-      "sha256": "f106963626cfe08cd26876be6a40a1a8cc792336f6d19cae05ab1ae91b991ce3"
+      "sha256": "aeba60e4b59c288ab42de1b9bf694a08ed54c89d69a5f76c9da5fd882c573d5c"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgicvs01Controller.java": {
       "calls": [
@@ -1109,7 +1174,7 @@
         "transactionLGCF"
       ],
       "program": "base/src/lgicvs01.cbl",
-      "sha256": "a587af8710c045b2fe7256fb9894e045771111aa98729eb29236b8583cec8a70"
+      "sha256": "678d3433a1cf1894e5a26814c0d1c23c31edc2f4a3551767c0fe5c4794e92ed9"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgipdb01Controller.java": {
       "calls": [
@@ -1129,7 +1194,7 @@
         "link"
       ],
       "program": "base/src/lgipdb01.cbl",
-      "sha256": "3fc4c6170fff6a3ea1a6591b346092cfdd08b0d96b3089a0da51e5c2a4eb313e"
+      "sha256": "6c448bd2ea75bfdbef81f641a9206f7ca919f71697dbe34af683a97424ced03e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgipol01Controller.java": {
       "calls": [
@@ -1149,7 +1214,7 @@
         "link"
       ],
       "program": "base/src/lgipol01.cbl",
-      "sha256": "0c7efd8215d3e78257f06f8262dca1ef05e23dbedcb30f1adf10f85f07a06e8c"
+      "sha256": "1b4adf2f624a09617d51ee5a799fb6bf3c553da0f7d3ddce6ffaca849608a075"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgipvs01Controller.java": {
       "calls": [
@@ -1169,7 +1234,7 @@
         "transactionLGPF"
       ],
       "program": "base/src/lgipvs01.cbl",
-      "sha256": "7412fbd7c6f7d3d6b475e7ba0da0228480b5892421694963a6aeef844f2b4132"
+      "sha256": "e2f5debd0d80d8cffc188aa088ebfbc08490f9b51fc91ecffb159ba5b929f792"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/LgsetupController.java": {
       "calls": [
@@ -1189,7 +1254,7 @@
         "transactionLGSE"
       ],
       "program": "base/src/lgsetup.cbl",
-      "sha256": "d6b006a113b13650d1f4721c5ceb6b479698343c13bce9836588b679eda112fb"
+      "sha256": "228359e673ef31867ad8a5d105819bdea29b10ab9664daa450a40a5dfb765019"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/LgstsqController.java": {
       "calls": [
@@ -1209,7 +1274,7 @@
         "link"
       ],
       "program": "base/src/lgstsq.cbl",
-      "sha256": "d576912e005f24b2a6772fdb34717b4d21e5a24cf8812e40f4279ddc1ddfdb97"
+      "sha256": "1d280c43a2540ef02429f2ecd0250121af1a69251a716cb2e816846bc5e72cd3"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgtestc1Controller.java": {
       "calls": [
@@ -1229,7 +1294,7 @@
         "transactionSSC1"
       ],
       "program": "base/src/lgtestc1.cbl",
-      "sha256": "e23ca8aa5de0ebecc87344227ee5603c93b9a6b67cd5c3d73c46dc58a634ca56"
+      "sha256": "4d97c4b1d5f87f9821978a70b8107ee684f1e24f2a98531c639568a33f6001db"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgtestp1Controller.java": {
       "calls": [
@@ -1249,7 +1314,7 @@
         "transactionSSP1"
       ],
       "program": "base/src/lgtestp1.cbl",
-      "sha256": "ad718a3552f891b37decc97173746b2eae399a616a6fcb6e891e65f4ef1fe320"
+      "sha256": "ef553ea33ded1ec83f25a3f8c72e0c798cdddefcd2d9b54596dd348be77d9fd6"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgtestp2Controller.java": {
       "calls": [
@@ -1269,7 +1334,7 @@
         "transactionSSP2"
       ],
       "program": "base/src/lgtestp2.cbl",
-      "sha256": "a03a525e7967545d396ee1b81b93c14c26da8c9e0160e342fab3a62917c8bf5f"
+      "sha256": "cf60832f98dab48666fef2289b2c69cfed3c64554b80b774a913b085a2867fa8"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgtestp3Controller.java": {
       "calls": [
@@ -1289,7 +1354,7 @@
         "transactionSSP3"
       ],
       "program": "base/src/lgtestp3.cbl",
-      "sha256": "59d651d03a49d2bea61e1dc00559dfc641c5671cc211d5b82ac566cd4fadbf15"
+      "sha256": "439fdb681c6af81d5174e5a03b06902466d36261eb2c3332202d170b6ede964e"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgtestp4Controller.java": {
       "calls": [
@@ -1309,7 +1374,7 @@
         "transactionSSP4"
       ],
       "program": "base/src/lgtestp4.cbl",
-      "sha256": "72fee65ddfdee2f323afcc2f3f34a72361f5b9f3765808c32155193417cfaa45"
+      "sha256": "07d951aed4fee683b21c910292a23bc167273fb87fb1fb61520fccdfe5250ff4"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgucdb01Controller.java": {
       "calls": [
@@ -1329,7 +1394,7 @@
         "link"
       ],
       "program": "base/src/lgucdb01.cbl",
-      "sha256": "7483b84855485e47566a580ee39e53150c695da6f5622cf256db56f2b208abd5"
+      "sha256": "c48175c6c0d221bc82875a21d144a3ca8de5445c82976dc5d09ba5408722fea7"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgucus01Controller.java": {
       "calls": [
@@ -1349,7 +1414,7 @@
         "link"
       ],
       "program": "base/src/lgucus01.cbl",
-      "sha256": "64dd50bcea8e74feef8542070c18c3803d8aa78e395751d706087b69e36cd1e4"
+      "sha256": "d2b4fbce25448f8483e37d4b222c503d8bbf61182cbd9037b2740e72b0b216ac"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgucvs01Controller.java": {
       "calls": [
@@ -1369,7 +1434,7 @@
         "link"
       ],
       "program": "base/src/lgucvs01.cbl",
-      "sha256": "ea353a4d75ba5bb5f482a0aaafac9cd98a1cf3e7276469455f4ec3ecdd57770e"
+      "sha256": "c19cd615b4f347ab9728ecb686764b86ec748c7c3402543a2541b9e0919b8102"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgupdb01Controller.java": {
       "calls": [
@@ -1389,7 +1454,7 @@
         "link"
       ],
       "program": "base/src/lgupdb01.cbl",
-      "sha256": "0b523304049e1b5f0d1c340993600fc0f43018856aa6f8764e42084ad70a73ae"
+      "sha256": "0033ec72b9d9d32a170deceaa59c98e2d5ad1fd1ad1c0823eaf3c04aa26b8193"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgupol01Controller.java": {
       "calls": [
@@ -1409,7 +1474,7 @@
         "link"
       ],
       "program": "base/src/lgupol01.cbl",
-      "sha256": "7eb7ae5b6b3b3b482dce9af636307cad826cd5efe10bf7cb3e658d43c873d921"
+      "sha256": "496d1eb6856bda71dc1f469c672342e5536837309f74e8aeb4ca4b2c16035371"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgupvs01Controller.java": {
       "calls": [
@@ -1429,7 +1494,7 @@
         "link"
       ],
       "program": "base/src/lgupvs01.cbl",
-      "sha256": "d6d0bb1784d2939ff7bc40585acd5b93e8ffc04ce0fcea77b517573d1bda8d40"
+      "sha256": "9d1589bade03a1382c39cd3e88eef52e46a8b71d94b5450d0e54e5edc2163cad"
     },
     "src/main/java/com/gitgalaxy/modernized/controller/Lgwebst5Controller.java": {
       "calls": [
@@ -1449,7 +1514,7 @@
         "transactionSSST"
       ],
       "program": "base/src/lgwebst5.cbl",
-      "sha256": "c3412dbf312cfb57a7cfbaf8b0ea5017ccaacb18c125039858e0516c8ba46380"
+      "sha256": "af61f70637e74278140781bab2be5d38b88203e8a4394dc521c0c59ba6861fca"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/Lgacdb01DfhcommareaDto.java": {
       "calls": [],
@@ -2971,7 +3036,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "a74ab5cba06cb71081913107282ad085f00525ddeb80e663ec1bb9b708aa0601",
+      "sha256": "2111888ad75d976fcb45159b9f4edc0bbd1727442feb1a12224742a55f8fe79d",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -2995,7 +3060,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "d6db4aeda9440bf3d90fb958dec55c6ef15afe8ffbf906111aa22f49445d2ce9",
+      "sha256": "c3880a3c3d00749fc74273e360bd62e4890678ac8172f536f67b1c683fef8f4e",
       "string_fields": [
         "d2CustsecrCount",
         "d2CustsecrData",
@@ -3023,7 +3088,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "b1686c383d55195a0f9197a46a20fcd7c8b757c202c237dfdffa427e8d6e150d",
+      "sha256": "6c4021b4450c34ac5105a29d8312517c0c61281c46bb6afb102842b968d1c2d0",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3048,7 +3113,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "62928109f304d48b748a22329f6f11a20a1c5ddd725172afefb4e0f02e796501",
+      "sha256": "81e4a51d99f16a99663c5d99a3fb3830d760c30c3ee9bdbbc7a4166c6bf52625",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3073,7 +3138,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "bfb3676265d26ca4ce366aa8f00c1a0ced35f264b86582b48e65ca9f0c23c1eb",
+      "sha256": "23c80a455b8db5ac6e9b42868a85531da5c0328e836c8307f7b51f60453de996",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3098,7 +3163,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "e893290355352cf27392a0dc68e2852ae585f14e163bc93021c0a8de2788aeb3",
+      "sha256": "4328553eee976ec43e4e4b6b91c8abca9560b746d9f6b7d56c088268f4308382",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3123,7 +3188,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "449a2e28082d36ab21f501cf80f9264929ad25ee86a1c4077768d56b586b3ce1",
+      "sha256": "a9aefd29b14a8eb7ed43a36219b8aa9c9d2785fd737899b02b54d9eebbd30679",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3142,7 +3207,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "288e6375a5cca97559ce432919f6f25e0c2244b113239d9835d3084d0943c139"
+      "sha256": "d4a9e91fd32e409371c41ef050b283a610b913f53194ee94afb284d4fbaf2fef"
     },
     "src/main/java/com/gitgalaxy/modernized/dto/contract/Lgastat1Dfhcommarea.java": {
       "calls": [],
@@ -3159,7 +3224,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "34e4de042c7e3ace531028e0eb8593ee7c5788e3f43cda33dd640074d817a4a2",
+      "sha256": "04eadacb6879f01f5c7d89e89a74f02b4bab08cc352bd1f71daadd98597475f5",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3177,7 +3242,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "8394d599b1aa2bbd0ad16d34591b5d6a60267f0760d2b3134b94555835118bb0",
+      "sha256": "9997962340eac1746398e5e051c3d78c44abc4c4ac9be39311fcb2e12a280895",
       "string_fields": [
         "wsDataRc"
       ]
@@ -3194,7 +3259,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "4b5c576896cace3a4d67d100b6e08c50aafb8dc4c1fce29e7e62a0de3f53367d",
+      "sha256": "907d3b328a11e7f2509a300db0397b2c4a369cbe067183a2793cb4f4e244e84f",
       "string_fields": [
         "wsDataReq"
       ]
@@ -3218,7 +3283,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "117c2a8a46823644ded99fcb540ef5b7eccc066a6de0a93ad4d92860f02cfc04",
+      "sha256": "949eecce1adf4151f9581909fd746614d1d46fcc50c987cdeee01eb554e1aad2",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3243,7 +3308,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "2e6e99c0bcb7da71089cad0289b2ca5f311377f2dc762aecb15667cc7b030ab8",
+      "sha256": "4a6d5a58bb3caa269f050014fc9a5af2c8c220a5a5799a21aceefd912da630b4",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3268,7 +3333,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "574bb4d2c77c03a671c2867dada3a085f21525661bedd2739703da613af159ed",
+      "sha256": "f9c71ec7e4d20d3f60903d7fba44951721579d67760bb47057cbc1131e59503e",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3293,7 +3358,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "bcf51ec36f13ca5f1e1bed71f23cd629fe970d133b9d0f4f5b34542c355dcbf3",
+      "sha256": "53691ff43559250deecf1b52e7dfe9b326be7f583e3174b34c68ea212aebca18",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3318,7 +3383,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "cf6be1b6938f82e2ec37f06bd44aaeea67922f8b4110781c87cd3b474a440f6f",
+      "sha256": "78434a300c55b5161541ba6f02ec24702ac21bf0c2240d3b0402594b9a1caaa9",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3337,7 +3402,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "4469ef2620b6a3ba20a266194c75007f95236588e58f959733d06b277064ebc4",
+      "sha256": "92b2f2aeda01a7b37bf46d4b3be9b274c766fcb43c26f84fc34be7addea375d4",
       "string_fields": [
         "commaDataH"
       ]
@@ -3361,7 +3426,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "a35366c8587209daed79d14118d7a912c92c0862cb28e3dbf3750f2752c0cbdb",
+      "sha256": "bb322cc159f0b0f31651e12ddd7c5f35064b1cbf2cd80c29917516cbf8280023",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3386,7 +3451,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "07072c3366bb693adb0886b06bd1f18f18f6134427fbd858a75b0a7d37179aed",
+      "sha256": "6a025bb29d742141b8ac624dd3583cf7eed9302b64544d905a2fd5bfa0a44427",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3405,7 +3470,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "2670a8b0eff6b2361194a042bf9b8bfb76301b5edd00b2701ca52f0293443688",
+      "sha256": "8a3b89f58c0df429dd585de8b65abbd6809f74cfa6fd85aa2e8ecac8e6eb4e64",
       "string_fields": [
         "commaDataKey",
         "commaDataText"
@@ -3424,7 +3489,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "3f3502924b727f6d3283f3fdea65137875c929640ba03e5c4524e80797a29509",
+      "sha256": "ef0d51a4c336d408da7c07f52b04839384424fc44a86672e7ab1943168dc284b",
       "string_fields": [
         "commaDataH"
       ]
@@ -3441,7 +3506,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "185e09dbd52be6ac62eb52787ec4eaa191d3041670bd5a47ee17486bee94d555",
+      "sha256": "93bcc7a22db122622ee01ecb0aba6aeac648eea127786e5316a654fd7cd7def8",
       "string_fields": [
         "caData"
       ]
@@ -3465,7 +3530,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "dc8a6c5f9b73c5cafe20e6b3496a4f54dc3cdee61b6556754e1a13e5d4fa094f",
+      "sha256": "1b505279d4e3b5c8157d1732c314cc79f62b78cb2497db42092d1b3f447c429f",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3490,7 +3555,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "3b165472936a2bbe97b6ecfb0260828b8d53529f09591821d2e4fd91e51e8e1a",
+      "sha256": "4c37eb9d7a775099c5fc63c34e3c165c4de5d56abdaf3e5b35aa20b0929fdc80",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3515,7 +3580,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "59d4deb61917b9209222b15388e934649341e08e00b5b14fcf8d24a2a64a4d60",
+      "sha256": "c1b26c5776c66f97baf344bcbd5cdba1bdad2ae6796e7dcc5ce75fdc13ef84ba",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3540,7 +3605,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "e68dd3be01941b976660b36b0add3ae66c9e3ac09eda8979663ec5518babd6cf",
+      "sha256": "b18433eb27d3b8ec86e2a277120cbeb1f54040901d51cb4ebdb1207e93c27380",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3565,7 +3630,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "ca5e1c5bc529bca6157c4780de06bcae152b86fee07393e2d22bc3b65d5cefc8",
+      "sha256": "3991af60ca41700099bfc600868630dbc7c3e4341e235a6d9990e104cbc00355",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3590,7 +3655,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "094ee32b2bb4b7ae270758900d141b1da316513c4cfc42bae63b8302d41da1d0",
+      "sha256": "ef5ddbca2ea031d267ab2295379e88e085003976abb3b2d121f7d0635534467a",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3615,7 +3680,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "31d87627b81378286c5ae1072e0677e520eff9d54ad5cd055fddb85f056e510b",
+      "sha256": "b319e8119264ef9ee1833a40bb1033c41c9ec51f94e5c6a4ab2fdb51d8516e46",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3640,7 +3705,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "34ff333eb6ad2aa62f5541dcb9305014171fb6dd2484eeaaab52a6b3a7658282",
+      "sha256": "2b4b7d52b6de28589637da9f8cc4ba8288ce048a6336384d9942d719d74505aa",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3665,7 +3730,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "58789b56026722bd5fc385e2f441b97212521945bacf73e0cc465178a79497cb",
+      "sha256": "8ed1326eab062d6aff30bd5a7b1a28ede359c2a737e6339cab676615eff3d118",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3690,7 +3755,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "dc207bd2e5096909c83d1c112e65c8b5c01e6f3fcef972f7e9ee5cdf4d2d0f60",
+      "sha256": "466b0a948dd15d467b9287486d701ab4455b34c77f7e0e93ab8d1861470f6882",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3715,7 +3780,7 @@
         "unset"
       ],
       "program": null,
-      "sha256": "874c60574e88321d207ed217a3b359ed0f31f4cb1708290c8acf9821ae264faa",
+      "sha256": "1ccfe71d95ae589203908148c8cf5d9689cc63f4b3ddc724bbfb4b422a52e97e",
       "string_fields": [
         "caRequestId",
         "caRequestSpecific"
@@ -3734,7 +3799,7 @@
       "kind": "data",
       "methods": [],
       "program": null,
-      "sha256": "469520b97a8bb7939c3591f55bab96957613404d1884923db89e5c383afb0105",
+      "sha256": "41600463d9d4bba562590f3167280bc43ee9d122a483862b0b6c3adca691bfa6",
       "string_fields": [
         "commaDataH"
       ]
@@ -3840,7 +3905,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "4457aa90ddc28c3df0b57df44ee7d5e2de82f37a642495ed0a4a7a9a5a092715",
+      "sha256": "b86e4d9c92b2ceffec60238a5e932312f5b184023c4ee3735de801cd0059c15a",
       "string_fields": [
         "ent1cno",
         "ent1dob",
@@ -3888,7 +3953,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "055ae6deafec6eacd08f08258e7355d789ea958e2094caa94c59258fcb402558",
+      "sha256": "842359ad745f971e9acb09857bf06c315cf9cff5ea6d16859229a59625180076",
       "string_fields": [
         "enp1acc",
         "enp1cc",
@@ -3937,7 +4002,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "d1ad7fb0cdb5062dcb4d75b4bda40181b4ea952f262d6b377a5cb88b44be3dc6",
+      "sha256": "3fb620e953685a466e0dfdc88a896cbab931baaa4f50a761c734c7fe6eba3dba",
       "string_fields": [
         "enp2cno",
         "enp2eda",
@@ -3983,7 +4048,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "ca788eac5e6565decfc66870c8c4d561cbf1148366ea2078876fd54fd2b2462a",
+      "sha256": "5f8f565d3ed7b343b36abb9d839d45c5b0da1fbaa44167fde73861d4bf0ca695",
       "string_fields": [
         "enp3bed",
         "enp3cno",
@@ -4038,7 +4103,7 @@
         "screenValues"
       ],
       "program": null,
-      "sha256": "f05d4c0105c838efb183fc51f9ef1eb9b7c2a3978d8c07a91513cc11e6d226b1",
+      "sha256": "ff6fc1c0b4ccc1f9667cdb0ea5dd5a97374f36f90a0758dc57b488c85daba56f",
       "string_fields": [
         "enp4add",
         "enp4cno",
@@ -4475,7 +4540,7 @@
         "selectL734Lgipdb01"
       ],
       "program": null,
-      "sha256": "d8eee06bf9ec33bf080d2799db6f6adfa9018a13e7a1f25c80122b2947f90a1d"
+      "sha256": "8af08a54ee0114c278863254c94d8b01baaa4d0036a3b244e62883d311cb91a7"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/CustomerRepository.java": {
       "calls": [],
@@ -4495,7 +4560,7 @@
         "updateL155Lgucdb01"
       ],
       "program": null,
-      "sha256": "f569c57fc8f4483f1406b4ba48b459238d6bbfbc723fa8c946f3325377b4f1e2"
+      "sha256": "53591134d087574c2a453d82ba962243e0508342a07de40251df32a7e67c6afb"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/CustomerSecureRepository.java": {
       "calls": [],
@@ -4512,7 +4577,7 @@
         "insertL166Lgacdb02"
       ],
       "program": null,
-      "sha256": "5e2318e77209fadcd249354432d0bdb42c11e441bb526a4696257a545e983ac2"
+      "sha256": "6c602f92dc51f3ba65bb4b0c6e8611ab543de3df88d86f7985407129be83605a"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/Db2Dates.java": {
       "calls": [],
@@ -4540,6 +4605,32 @@
       "program": null,
       "sha256": "c7af521b9fbd6df94a487152d34bc4b134dfe39da23cad3c72cc4c34a7c9a0cd"
     },
+    "src/main/java/com/gitgalaxy/modernized/repository/db2/Db2Faults.java": {
+      "calls": [],
+      "classes": [
+        "Db2Faults",
+        "Fault"
+      ],
+      "endpoints": [],
+      "fields": [
+        "sqlcode",
+        "sqlerrd3",
+        "sqlstate",
+        "token"
+      ],
+      "kind": "repository",
+      "methods": [
+        "Db2Faults",
+        "at",
+        "withFaults"
+      ],
+      "program": null,
+      "sha256": "3c25a55c4b93388d3ab1dca0a4f69033b194977e97b6fe08e296addf48b6f865",
+      "string_fields": [
+        "sqlstate",
+        "token"
+      ]
+    },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/Db2ValuesRepository.java": {
       "calls": [],
       "classes": [
@@ -4556,7 +4647,7 @@
         "setL308Lgapdb01"
       ],
       "program": null,
-      "sha256": "6c95220ae59cb146eb0979a82e78e95de321fe7b779881464892b963fc4a7d94"
+      "sha256": "faf88b1886858c02e71f523be3fbab5c5dbadcdb4f63da0e96f5b41d551ceaad"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/EndowmentRepository.java": {
       "calls": [],
@@ -4576,7 +4667,7 @@
         "updateL394Lgupdb01"
       ],
       "program": null,
-      "sha256": "e02d020771e6503163b9f2d75c5a0816d0a2434398fdf9ea6793b8c29218d346"
+      "sha256": "078488dce9bf41131a32c09c41454ee025fbbf69dc37d78bfad1fa573ae87aba"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/HouseRepository.java": {
       "calls": [],
@@ -4595,7 +4686,7 @@
         "updateL431Lgupdb01"
       ],
       "program": null,
-      "sha256": "d4b3bb3cc041a5e690d600561b7817b19110cebb76d27f451e01a1623d03c864"
+      "sha256": "1dbbf4bd7ed8806222121f8fadcd37bd593ca57778b0b03cc1cee551a963f721"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/MotorRepository.java": {
       "calls": [],
@@ -4614,7 +4705,7 @@
         "updateL469Lgupdb01"
       ],
       "program": null,
-      "sha256": "079befc6e0828e3a946f893182804de78d01dce6f67c06c8c0b27614a0cc7baa"
+      "sha256": "5c3aaac2bbdc553268acd79d5a8f18badc3ae6f42df427ae7fd27de8695884ba"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/db2/PolicyRepository.java": {
       "calls": [],
@@ -4643,7 +4734,7 @@
         "updateL318Lgupdb01"
       ],
       "program": null,
-      "sha256": "f0151262590b6d72553690a14b37a041de5bb3f5e48c0b3c70056d8b05afdfc9"
+      "sha256": "197f992f8434f0646687348a6c2e29f59a535b1a7585e9d336f3346778bf55ed"
     },
     "src/main/java/com/gitgalaxy/modernized/repository/vsam/CaCustomerNumRepository.java": {
       "calls": [
@@ -4704,7 +4795,7 @@
         "runTask"
       ],
       "program": "base/src/lgacdb01.cbl",
-      "sha256": "d562570cae42613064da031b5d041219419dd687d5a88f22342518d22c699ea9"
+      "sha256": "e9235d7e5b2eb7adaf2df428235654d0c88b1e714b6f4cf86c723945f4f97768"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgacdb02Service.java": {
       "calls": [
@@ -4729,7 +4820,7 @@
         "runTask"
       ],
       "program": "base/src/lgacdb02.cbl",
-      "sha256": "38a77ac241d9de815426b806b2ed562fb79a56abdea62b5cfbf7b64a8a0cf63a"
+      "sha256": "cbe412a898e9d65d086f210bb452bc20f1030a05153328a31961b9a4be67f257"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgacus01Service.java": {
       "calls": [
@@ -4756,7 +4847,7 @@
         "runTask"
       ],
       "program": "base/src/lgacus01.cbl",
-      "sha256": "baf587525999e8eb997eed607b50d85b0313cbe0d5a2c529fd00c10e622fe029"
+      "sha256": "02d5bc071c1e612c2cf44dcfe0fd4cc3d18faf9f998595d6c70ed187176c82eb"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgacvs01Service.java": {
       "calls": [
@@ -4782,7 +4873,7 @@
         "writeKsdscust"
       ],
       "program": "base/src/lgacvs01.cbl",
-      "sha256": "1b361e591b9bf9949b99dcac823b692ebb0b7c0191122ba479ff3f8645b16077"
+      "sha256": "12c981bc2455d0c61859026f0b71d5b56f54a5e03dc774c74053b192baaeddfd"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgapdb01Service.java": {
       "calls": [
@@ -4825,7 +4916,7 @@
         "runTask"
       ],
       "program": "base/src/lgapdb01.cbl",
-      "sha256": "c77a1d9b6b7d9989f6ca28bf5ab9dea4f3dcdfb00a646da744cb730167db08eb"
+      "sha256": "54fc071a9a64be4240425a60b1ce0aea3b55669f4c226867c10b8509259bb4d6"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgapol01Service.java": {
       "calls": [
@@ -4852,7 +4943,7 @@
         "runTask"
       ],
       "program": "base/src/lgapol01.cbl",
-      "sha256": "58b85b827784862980505dcf7b3b14d785f1aa88ec822331af7a315f22f90bcd"
+      "sha256": "5c56abcf87c4de8736af1e95cfe2cc716ec2a23c38fc159c96b13eb8126f69c0"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgapvs01Service.java": {
       "calls": [
@@ -4877,7 +4968,7 @@
         "writeKsdspoly"
       ],
       "program": "base/src/lgapvs01.cbl",
-      "sha256": "93b76a5af4d8141c98fe4312dd9ff3761392de25701cfaeb179644fa8103bcbf"
+      "sha256": "555e0d67d4f1d90d748b209cf5ce8d02bde325b3bf8f122ebd437145239ebad5"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgastat1Service.java": {
       "calls": [],
@@ -4899,7 +4990,7 @@
         "writeqTsGenastrtL115"
       ],
       "program": "base/src/lgastat1.cbl",
-      "sha256": "6b61b40b7a29c1c84d6e9e78d9a0ced2e0269821f75b115a25347eedfa61ea19"
+      "sha256": "1da1a2567a15ee14d3b4dead6357aab39532f3417aed07997144dd5e3fb2379b"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgdpdb01Service.java": {
       "calls": [
@@ -4928,7 +5019,7 @@
         "runTask"
       ],
       "program": "base/src/lgdpdb01.cbl",
-      "sha256": "7a397ec5ebf94097e21c272b911fce661daf9aef8ffeaa057914b2ccdf6db20c"
+      "sha256": "54ef457af60831d7a1031cf841e6835966b3b7c6d81653d40a556a6f4c5dc49a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgdpol01Service.java": {
       "calls": [
@@ -4955,7 +5046,7 @@
         "runTask"
       ],
       "program": "base/src/lgdpol01.cbl",
-      "sha256": "3c309e8c206a81285e958f507252639b53d32ead310a719e71985172237a9de6"
+      "sha256": "328b0ecf386190366aa0039b3a6876b8d5a910c876dc5b3f7f458cd2fb5fa2c3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgdpvs01Service.java": {
       "calls": [
@@ -4980,7 +5071,7 @@
         "runTask"
       ],
       "program": "base/src/lgdpvs01.cbl",
-      "sha256": "3d774e33ce897a83dffdd626a598a53530e81b1292a1d40e0ad59a46baaff02b"
+      "sha256": "d093fb2ce68560897373346788b51b1a4fe1125f486ea801e2f80becd34d9384"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgicdb01Service.java": {
       "calls": [
@@ -5005,7 +5096,7 @@
         "runTask"
       ],
       "program": "base/src/lgicdb01.cbl",
-      "sha256": "6e13307db0c72609266fc99ab21dd6727fffdcb07e2e2a1ee51296db32fcf298"
+      "sha256": "5786b1f8009815fee759b3a449aee5dd2d705431d3abe5cde585046dfaf73dfc"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgicus01Service.java": {
       "calls": [
@@ -5032,7 +5123,7 @@
         "runTask"
       ],
       "program": "base/src/lgicus01.cbl",
-      "sha256": "e7b6d9738cd357118745c1302c35db81fc7448f7eaebc069d2b9ce854175aafa"
+      "sha256": "3e80f2792c259f691882f0ee354a8b4f2867b0fbf648a6402d870256351ba1b8"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgicvs01Service.java": {
       "calls": [
@@ -5060,7 +5151,7 @@
         "writeqTsGenacntlL181"
       ],
       "program": "base/src/lgicvs01.cbl",
-      "sha256": "28073684148f91805a3eb7f995f13ad53b48cd53a73aad5bc327f45cd9f5a29a"
+      "sha256": "5de7bcbfaa689bf6bf08a3f06eef08d96e4894823f6f37d283730ffb680e4524"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgipdb01Service.java": {
       "calls": [
@@ -5093,7 +5184,7 @@
         "runTask"
       ],
       "program": "base/src/lgipdb01.cbl",
-      "sha256": "c2cde028af1026623423d9ae2659ada60583122986b53ceac62591affeafa671"
+      "sha256": "52b657138a78fc70b2eeb4246a3cf5401f421ec529fa5d4bbf6eb84fdace96e3"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgipol01Service.java": {
       "calls": [
@@ -5120,7 +5211,7 @@
         "runTask"
       ],
       "program": "base/src/lgipol01.cbl",
-      "sha256": "f69c725949590cfd133a6dacdce23abb7f513b7e1d39c9c58530ac7098f0f5ee"
+      "sha256": "aeb8cb59a9755dab1f30fd8d9681a8f5e6a7a49a83c15392f62d4c07312f18d0"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgipvs01Service.java": {
       "calls": [
@@ -5142,7 +5233,7 @@
         "runTask"
       ],
       "program": "base/src/lgipvs01.cbl",
-      "sha256": "92a760a4831e0d204917e01a7291aa2ffd9a8566fb2f16b10a135849e42493ec"
+      "sha256": "90f3ed251ad843a79e5de0cab721ff72a88be6f432bae2b5e578e1d209badbb9"
     },
     "src/main/java/com/gitgalaxy/modernized/service/LgsetupService.java": {
       "calls": [],
@@ -5168,7 +5259,7 @@
         "writeqTsGenacntlL171"
       ],
       "program": "base/src/lgsetup.cbl",
-      "sha256": "c58c8cb4f916e9ed1dd4d73152af77f2eb1d8d5586f53c707b8025e6e52a4d7a"
+      "sha256": "040ad504cbb5eae1e34cef4c2c497d0ff7a7471d663ba2c578264ccdd1a0c0f0"
     },
     "src/main/java/com/gitgalaxy/modernized/service/LgstsqService.java": {
       "calls": [],
@@ -5190,7 +5281,7 @@
         "writeqTsGenaerrsL105"
       ],
       "program": "base/src/lgstsq.cbl",
-      "sha256": "5130a262fbe7a3f43389318b3cb7d3e35854bfca2b0c29bff5f5e68b4d0df58c"
+      "sha256": "b4e6380bcd43f0362976f2073abc7f74831d373027d33563ed9c904f0edd8d4a"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgtestc1Service.java": {
       "calls": [
@@ -5224,7 +5315,7 @@
         "writeqTsGenacntlL335"
       ],
       "program": "base/src/lgtestc1.cbl",
-      "sha256": "dd7973cd8d4406e7fd6e3c816de44b10d7e0a130000d62ca844ef6054f6fb480"
+      "sha256": "f22e0047beaba45f85bdbadad0833cdc82d98d81f7292610bea38168287a10ba"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgtestp1Service.java": {
       "calls": [
@@ -5253,7 +5344,7 @@
         "runTask"
       ],
       "program": "base/src/lgtestp1.cbl",
-      "sha256": "5ece09907cfc1e14fba54498240e01eef9aafa5ff1f8a5473972181673280ace"
+      "sha256": "378b19b94811b09c40ab93a21e5b1692350176e487e5f772f8a9d86c4997de30"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgtestp2Service.java": {
       "calls": [
@@ -5282,7 +5373,7 @@
         "runTask"
       ],
       "program": "base/src/lgtestp2.cbl",
-      "sha256": "c3e6618ff0f79123ff6699ba4d027acf990738f9509cd1517ae831796f2acdbc"
+      "sha256": "e43facd0c3e43112a9ec92068a7f6a97758d272c06414193283f3867801eba1c"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgtestp3Service.java": {
       "calls": [
@@ -5311,7 +5402,7 @@
         "runTask"
       ],
       "program": "base/src/lgtestp3.cbl",
-      "sha256": "6229f7a7e8385bb80dffd4ea2b789eef6848dced6c78b06d9d18bdd36b57085d"
+      "sha256": "ca8fc8652ab313eba3df09711ea66b0f935d7ed6377f7be73d02b3f7905c393d"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgtestp4Service.java": {
       "calls": [
@@ -5338,7 +5429,7 @@
         "runTask"
       ],
       "program": "base/src/lgtestp4.cbl",
-      "sha256": "5150db65d5943a6c5a4197ab3c4fe6981ec5147c8d89e050b11408e7a8f4b16d"
+      "sha256": "99c153decf6d6f75d27568ee4d43565db63bd93cb3972ca85aff3e92a379ae62"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgucdb01Service.java": {
       "calls": [
@@ -5367,7 +5458,7 @@
         "runTask"
       ],
       "program": "base/src/lgucdb01.cbl",
-      "sha256": "e9e041cf54064906ed265b22fc18d060f57111f442646c411fd6fdbbe8d7d94d"
+      "sha256": "50c00292bd6809f9457c20dc6d575dc8937d70d8ae65078177d18ad95ee49b33"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgucus01Service.java": {
       "calls": [
@@ -5394,7 +5485,7 @@
         "runTask"
       ],
       "program": "base/src/lgucus01.cbl",
-      "sha256": "f0806b3e7a9329f346776d61538e45cf6b913ba985f092b2bb0e9477726953c1"
+      "sha256": "234e4e7999114193f4d5c5edd7df48753b2cfed663d274d979e64ae9b140e264"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgucvs01Service.java": {
       "calls": [
@@ -5422,7 +5513,7 @@
         "runTask"
       ],
       "program": "base/src/lgucvs01.cbl",
-      "sha256": "57afd5fa34229de4f4f6c7a2c5e7b46af0042a4dc5c19f003dc18cab8b1dcc63"
+      "sha256": "c82c420889687a6bbfba656a24839cfb3365208001e71d060c399f14c2ca18ad"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgupdb01Service.java": {
       "calls": [
@@ -5458,7 +5549,7 @@
         "runTask"
       ],
       "program": "base/src/lgupdb01.cbl",
-      "sha256": "712c07225a41a41bc0c680745bd3027a84c47786cff8542ae1b3a8e90434cd3c"
+      "sha256": "b8cd3feb6807eb0775efb1862c736a7f3dba864260906e18bbe2ba6829be7bc2"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgupol01Service.java": {
       "calls": [
@@ -5485,7 +5576,7 @@
         "runTask"
       ],
       "program": "base/src/lgupol01.cbl",
-      "sha256": "e5a65028d5ea018c2e0b95c999db077ec70591a4132885fa80ff421a34207e2a"
+      "sha256": "7dd54afbb66e9bdb337dd07e32c3279ff912dd2ceb626ec00892590de6db50ee"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgupvs01Service.java": {
       "calls": [
@@ -5513,7 +5604,7 @@
         "runTask"
       ],
       "program": "base/src/lgupvs01.cbl",
-      "sha256": "b5c1de3c112d5b917b2305ffd85082851fa6df460d647850584ee9750db5008b"
+      "sha256": "5ed206dbd865c61533d3ad16e561f9d1716befec5d40981bebaec83469a59320"
     },
     "src/main/java/com/gitgalaxy/modernized/service/Lgwebst5Service.java": {
       "calls": [],
@@ -5541,7 +5632,7 @@
         "writeqTsL796"
       ],
       "program": "base/src/lgwebst5.cbl",
-      "sha256": "aecb3777ab7df215bc9eb4a6fc9c43fc9ed8907320ce0f77fead681a1efbb330"
+      "sha256": "f469b75f5136da5b04a5eb34edc0c2fd7f64c53f129e1dbe6a7ce31880ebd662"
     },
     "src/main/java/com/gitgalaxy/modernized/util/CobolCompare.java": {
       "calls": [],

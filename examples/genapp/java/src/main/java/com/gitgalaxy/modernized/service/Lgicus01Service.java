@@ -71,7 +71,7 @@ public class Lgicus01Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGICDB01) at 122: the CSD routes it to region DOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgicdb01Dfhcommarea remoteLgicdb01L122(Lgicdb01Dfhcommarea request) {
         return dor1RemoteClient.linkLgicdb01(request);
     }
@@ -87,14 +87,14 @@ public class Lgicus01Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchLgicdb01L122(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS ABEND ABCODE(LGCA) at base/src/lgicus01.cbl:90 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgcaL90() {

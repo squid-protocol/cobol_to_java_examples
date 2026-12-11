@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Lgacdb02Service;
  * CICS program LGACDB02 (base/src/lgacdb02.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: CDB2AREA (base/src/lgacdb01.cbl, 32500 bytes) -> Lgacdb02Dfhcommarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/lgacdb02")

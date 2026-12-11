@@ -58,7 +58,7 @@
       "category": "queue-name",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "item": "WRITEQ TD @tdq@",
           "ledger_field": "CICS resources",
           "section": "cics_resources",
@@ -80,7 +80,7 @@
       "category": "queue-name",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "item": "WRITEQ TD @tdq@",
           "ledger_field": "CICS resources",
           "section": "cics_resources",
@@ -102,7 +102,7 @@
       "category": "queue-name",
       "facts": [
         {
-          "field_testing": "open (5 public / 0 private estates)",
+          "field_testing": "open (8 public / 0 private estates)",
           "item": "WRITEQ TD @tdq@",
           "ledger_field": "CICS resources",
           "section": "cics_resources",
@@ -124,7 +124,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ECS001.cbl:243"
@@ -145,7 +145,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ECS001.cbl:411"
@@ -166,7 +166,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:257"
@@ -187,7 +187,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:269"
@@ -208,7 +208,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:333"
@@ -229,7 +229,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:368"
@@ -250,7 +250,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:389"
@@ -271,7 +271,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:498"
@@ -292,7 +292,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:504"
@@ -313,7 +313,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:525"
@@ -334,7 +334,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:546"
@@ -355,7 +355,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:560"
@@ -376,7 +376,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:563"
@@ -397,7 +397,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:625"
@@ -418,7 +418,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:651"
@@ -439,7 +439,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:672"
@@ -460,7 +460,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:696"
@@ -481,7 +481,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:713"
@@ -502,7 +502,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:732"
@@ -523,7 +523,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:771"
@@ -544,7 +544,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:780"
@@ -565,7 +565,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:793"
@@ -586,7 +586,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:810"
@@ -607,7 +607,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS000.cbl:827"
@@ -628,7 +628,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:467"
@@ -649,7 +649,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:530"
@@ -670,7 +670,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:652"
@@ -691,7 +691,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:731"
@@ -712,7 +712,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:753"
@@ -733,7 +733,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:795"
@@ -754,7 +754,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1011"
@@ -775,7 +775,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1023"
@@ -796,7 +796,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1104"
@@ -817,7 +817,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1180"
@@ -838,7 +838,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1214"
@@ -859,7 +859,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1730"
@@ -880,7 +880,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2150"
@@ -901,7 +901,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1572"
@@ -922,7 +922,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1614"
@@ -943,7 +943,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1631"
@@ -964,7 +964,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2081"
@@ -985,7 +985,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2128"
@@ -1006,7 +1006,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1246"
@@ -1027,7 +1027,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1444"
@@ -1048,7 +1048,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2160"
@@ -1069,7 +1069,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1225"
@@ -1090,7 +1090,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1659"
@@ -1111,7 +1111,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1759"
@@ -1132,7 +1132,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1830"
@@ -1153,7 +1153,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1861"
@@ -1174,7 +1174,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1882"
@@ -1195,7 +1195,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1903"
@@ -1216,7 +1216,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1927"
@@ -1237,7 +1237,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:1951"
@@ -1258,7 +1258,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2017"
@@ -1279,7 +1279,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2040"
@@ -1300,7 +1300,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2062"
@@ -1321,7 +1321,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2087"
@@ -1342,7 +1342,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2108"
@@ -1363,7 +1363,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS001.cbl:2137"
@@ -1384,7 +1384,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:196"
@@ -1405,7 +1405,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:272"
@@ -1426,7 +1426,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:279"
@@ -1447,7 +1447,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:355"
@@ -1468,7 +1468,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:378"
@@ -1489,7 +1489,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:400"
@@ -1510,7 +1510,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:426"
@@ -1531,7 +1531,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECS003.cbl:440"
@@ -1552,7 +1552,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECSPLT.cbl:77"
@@ -1573,7 +1573,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECSPLT.cbl:126"
@@ -1594,7 +1594,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECSPLT.cbl:135"
@@ -1615,7 +1615,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECSPLT.cbl:141"
@@ -1636,7 +1636,7 @@
       "category": "unchecked-resp",
       "facts": [
         {
-          "field_testing": "field-tested (6 public / 0 private estates)",
+          "field_testing": "field-tested (9 public / 0 private estates)",
           "ledger_field": "units of work and handlers",
           "section": "unchecked_responses",
           "source": "Source/ZECSPLT.cbl:153"

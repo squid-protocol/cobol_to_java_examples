@@ -63,7 +63,7 @@ public class SrcGmlR001i902Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I902.pli:93 (paragraph R001I92) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL93(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 93", e);
@@ -72,7 +72,7 @@ public class SrcGmlR001i902Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I902.pli:109 (paragraph R001I92) routes NOTFND to IKKEFUNNET.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL109(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL IKKEFUNNET at line 109", e);

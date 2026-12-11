@@ -14,13 +14,14 @@ import org.slf4j.LoggerFactory;
 import com.gitgalaxy.modernized.cics.CicsTask;
 import com.gitgalaxy.modernized.dto.contract.CotrtlicCommarea;
 import com.gitgalaxy.modernized.dto.screen.CtrtliaScreen;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.Sysdummy1Repository;
 import com.gitgalaxy.modernized.repository.db2.TransactionTypeRepository;
 import java.util.Locale;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of RECEIVE at line 931 (paragraph 1100-RECEIVE-SCREEN) is never tested
  * TODO: the RESP of SEND at line 1588 (paragraph 2600-SEND-SCREEN) is never tested
  * Screens (#3619): CtrtliaScreen.
@@ -137,7 +138,7 @@ public class CotrtlicService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchCdemoToProgramL620(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -146,13 +147,13 @@ public class CotrtlicService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchLitAddtpgmL648(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
 
     /** CALL LIT-DSNTIAC at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:57: the target is data-driven. Candidates: DSNTIAC (value).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public Object dispatchLitDsntiacL57(String program, Object... args) {
         switch (program.trim().toUpperCase(Locale.ROOT)) {
             case "DSNTIAC":
@@ -164,7 +165,7 @@ public class CotrtlicService {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:616 (paragraph 0000-MAIN).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL616() {
@@ -174,7 +175,7 @@ public class CotrtlicService {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1856 (paragraph 9200-UPDATE-RECORD).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL1856() {
@@ -184,7 +185,7 @@ public class CotrtlicService {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-transaction-type-db2/cbl/COTRTLIC.cbl:1909 (paragraph 9300-DELETE-RECORD).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL1909() {

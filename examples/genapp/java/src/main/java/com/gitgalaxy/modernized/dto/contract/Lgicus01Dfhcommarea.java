@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record COMM-AREA (base/src/lgtestc1.cbl), 32500 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Lgicus01 receives, as passed by LINK at base/src/lgtestc1.cbl:89, LINK at base/src/lgtestc1.cbl:151.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

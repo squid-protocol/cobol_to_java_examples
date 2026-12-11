@@ -106,7 +106,7 @@ public class SrcGmlR0019f01Service {
 
     /**
      * EXEC CICS SYNCPOINT at src/GML/R0019F01.pli:687 (paragraph R0019F).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL687() {
@@ -116,7 +116,7 @@ public class SrcGmlR0019f01Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R0019F01.pli:974 (paragraph GN_PÅ_ROT): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL974() {
         throw new UnitOfWorkRollbackException("SRC__GML__R0019F01", "src/GML/R0019F01.pli:974");
@@ -124,7 +124,7 @@ public class SrcGmlR0019f01Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R0019F01.pli:398 (paragraph R0019F) routes ERROR to CICS_ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL398(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL CICS_ABEND at line 398", e);

@@ -19,15 +19,16 @@ import org.springframework.transaction.PlatformTransactionManager;
 
 /** JCL job WAITSTEP (app/jcl/WAITSTEP.jcl) as a Spring Batch job (#3622): its steps in JCL order,
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class WaitstepJobConfig {
 
-    static final List<Dd> DDS_WAIT = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null));
+    static final List<Dd> DDS_WAIT = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), Dd.spool("SYSOUT", "*", null), Dd.instream("SYSIN", "00003600      VALUE IN CENTISECONDS                                     00080000"));
 
     @Bean
     public Job waitstepJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, CobswaitService cobswaitService) {
         return new JobBuilder("WAITSTEP", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("WAIT", jobRepository)
                         .tasklet(steps.program("WAIT", "WAIT", null, null, null, () -> cobswaitService.runBatch(DDS_WAIT, null)), tx).build())
                 .build();

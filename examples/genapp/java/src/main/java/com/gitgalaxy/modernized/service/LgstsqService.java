@@ -18,7 +18,7 @@ import com.gitgalaxy.modernized.messaging.TransientData;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * TODO: the RESP of ASSIGN at line 60 (paragraph MAINLINE) is never tested
  * TODO: the RESP of ASSIGN at line 64 (paragraph MAINLINE) is never tested
  * TODO: the RESP of RECEIVE at line 73 (paragraph MAINLINE) is never tested
@@ -76,14 +76,14 @@ public class LgstsqService {
     }
 
     /** EXEC CICS WRITEQ TS QUEUE(STSQ-NAME) FROM(WRITE-MSG) at base/src/lgstsq.cbl:105 (#3620).
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected int writeqTsGenaerrsL105(String record) {
         return tempStorage.writeItem("GENAERRS", record);
     }
 
     /** EXEC CICS WRITEQ TD QUEUE(STDQ-NAME) FROM(WRITE-MSG) at base/src/lgstsq.cbl:94 (#3620).
      *  Route: log -- a CICS-supplied log destination.
-     *  CICS resources field testing: open (5 public / 0 private estates). */
+     *  CICS resources field testing: open (8 public / 0 private estates). */
     protected void writeqTdCsmtL94(String record) {
         transientData.write("CSMT", record);
     }

@@ -21,7 +21,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * RETRIEVE at line 191 tests NORMAL
  * READ at line 396 tests NORMAL,NOTFND
  */
@@ -79,7 +79,7 @@ public class Coacct01Service {
 
     /**
      * EXEC CICS SYNCPOINT at app/app-vsam-mq/cbl/COACCT01.cbl:326 (paragraph 4000-MAIN-PROCESS).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL326() {

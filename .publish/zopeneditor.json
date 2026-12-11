@@ -52,7 +52,7 @@
       "functions_complexity_over_10": 7,
       "risk_cognitive_load": 24.8,
       "risk_tech_debt": 5.2,
-      "risk_safety_score": 34.9,
+      "risk_safety_score": 34.7,
       "risk_verification": 12.5,
       "risk_documentation": 56.5,
       "risk_api_exposure": 0.7,
@@ -71,25 +71,25 @@
       }
     },
     "java": {
-      "files": 37,
-      "total_loc": 2991,
-      "coding_loc": 1887,
-      "functions": 128,
-      "avg_complexity": 2.03,
-      "max_complexity": 82,
-      "avg_function_loc": 8.6,
-      "functions_complexity_over_10": 2,
-      "risk_cognitive_load": 7.4,
-      "risk_tech_debt": 41.1,
-      "risk_safety_score": 34.5,
-      "risk_verification": 10.8,
-      "risk_documentation": 33.3,
-      "risk_api_exposure": 7.8,
-      "risk_state_flux": 17.6,
+      "files": 40,
+      "total_loc": 3976,
+      "coding_loc": 2638,
+      "functions": 190,
+      "avg_complexity": 2.91,
+      "max_complexity": 107,
+      "avg_function_loc": 9.6,
+      "functions_complexity_over_10": 9,
+      "risk_cognitive_load": 7.3,
+      "risk_tech_debt": 40.0,
+      "risk_safety_score": 40.8,
+      "risk_verification": 14.0,
+      "risk_documentation": 36.2,
+      "risk_api_exposure": 8.9,
+      "risk_state_flux": 20.0,
       "languages": {
-        "java": 37,
+        "java": 40,
         "markdown": 10,
-        "json": 9,
+        "json": 8,
         "yaml": 1,
         "xml": 1,
         "plaintext": 1
@@ -103,7 +103,7 @@
     "readiness.json": true,
     "readiness_redacted.json": true
   },
-  "java_files": 37,
+  "java_files": 41,
   "services": 9,
   "controllers": 0,
   "entities": 7,
@@ -114,10 +114,11 @@
     "application": 2
   },
   "worklist": {
-    "batch-utility": 7,
+    "batch-utility": 4,
     "interface-call": 3,
     "business-logic": 8,
-    "configuration": 1
+    "configuration": 1,
+    "uncategorised": 5
   },
-  "traced_artifacts": 67
+  "traced_artifacts": 79
 }

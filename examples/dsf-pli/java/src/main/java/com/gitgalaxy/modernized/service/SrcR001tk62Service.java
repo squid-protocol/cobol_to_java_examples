@@ -57,14 +57,14 @@ public class SrcR001tk62Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchProgramIdL204(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001TK62.pli:231 (paragraph R001T62): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL231() {
         throw new UnitOfWorkRollbackException("SRC__R001TK62", "src/R001TK62.pli:231");
@@ -72,7 +72,7 @@ public class SrcR001tk62Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK62.pli:113 (paragraph R001T62) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL113(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 113", e);
@@ -81,7 +81,7 @@ public class SrcR001tk62Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001TK62.pli:115 (paragraph R001T62) routes ENDFILE to SLUTT_FIL.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL115(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SLUTT_FIL at line 115", e);

@@ -28,7 +28,7 @@ public class Db2ValuesRepository {
 
     /** EXEC SQL SET at base/src/lgacdb01.cbl:280 (LGACDB01, no access).
      *  The SET's host variables are the columns of the returned row, in order.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public Map<String, Object> setL280Lgacdb01(Map<String, ?> params) {
         return jdbc.queryForMap("""
             VALUES (IDENTITY_VAL_LOCAL())
@@ -37,7 +37,7 @@ public class Db2ValuesRepository {
 
     /** EXEC SQL SET at base/src/lgapdb01.cbl:308 (LGAPDB01, no access).
      *  The SET's host variables are the columns of the returned row, in order.
-     *  DB2 table access field testing: open (3 public / 0 private estates). */
+     *  DB2 table access field testing: open (5 public / 0 private estates). */
     public Map<String, Object> setL308Lgapdb01(Map<String, ?> params) {
         return jdbc.queryForMap("""
             VALUES (IDENTITY_VAL_LOCAL())

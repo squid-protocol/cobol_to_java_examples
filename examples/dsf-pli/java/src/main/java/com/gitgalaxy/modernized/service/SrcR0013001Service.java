@@ -151,7 +151,7 @@ public class SrcR0013001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0013001.pli:864 (paragraph OPPDATER_TRANSLISTE): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL864() {
         throw new UnitOfWorkRollbackException("SRC__R0013001", "src/R0013001.pli:864");
@@ -159,7 +159,7 @@ public class SrcR0013001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0013001.pli:870 (paragraph OPPDATER_TRANSLISTE): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL870() {
         throw new UnitOfWorkRollbackException("SRC__R0013001", "src/R0013001.pli:870");
@@ -167,7 +167,7 @@ public class SrcR0013001Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R0013001.pli:918 (paragraph OPPDATER_TRANSLISTE): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL918() {
         throw new UnitOfWorkRollbackException("SRC__R0013001", "src/R0013001.pli:918");
@@ -175,7 +175,7 @@ public class SrcR0013001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0013001.pli:134 (paragraph R00130) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL134(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 134", e);
@@ -184,7 +184,7 @@ public class SrcR0013001Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0013001.pli:841 (paragraph OPPDATER_TRANSLISTE) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL841(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 841", e);
@@ -193,7 +193,7 @@ public class SrcR0013001Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R0013001.pli:925 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL925() {

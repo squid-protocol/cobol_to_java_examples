@@ -19,17 +19,18 @@ import org.springframework.transaction.PlatformTransactionManager;
 
 /** JCL job CBPAUP0J (app/app-authorization-ims-db2-mq/jcl/CBPAUP0J.jcl) as a Spring Batch job (#3622): its steps in JCL order,
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class Cbpaup0jJobConfig {
 
-    static final List<Dd> DDS_STEP01 = List.of(new Dd("STEPLIB", "IMS.SDFSRESL", "SHR", null, null), new Dd("STEPLIB", "XXXXXXXX.PROD.LOADLIB", "SHR", null, null), new Dd("DFSRESLB", "IMS.SDFSRESL", "SHR", null, null), new Dd("PROCLIB", "IMS.PROCLIB", "SHR", null, null), new Dd("DFSSEL", "IMS.SDFSRESL", "SHR", null, null), new Dd("IMS", "IMS.PSBLIB", "SHR", null, null), new Dd("IMS", "IMS.DBDLIB", "SHR", null, null));
+    static final List<Dd> DDS_STEP01 = List.of(new Dd("STEPLIB", "IMS.SDFSRESL", "SHR", null, null), new Dd("STEPLIB", "XXXXXXXX.PROD.LOADLIB", "SHR", null, null), new Dd("DFSRESLB", "IMS.SDFSRESL", "SHR", null, null), new Dd("PROCLIB", "IMS.PROCLIB", "SHR", null, null), new Dd("DFSSEL", "IMS.SDFSRESL", "SHR", null, null), new Dd("IMS", "IMS.PSBLIB", "SHR", null, null), new Dd("IMS", "IMS.DBDLIB", "SHR", null, null), Dd.spool("SYSOUX", "*", null), Dd.spool("SYSOUT", "*", null), Dd.spool("SYSABOUT", "*", null), Dd.spool("ABENDAID", "*", null), Dd.dummy("IEFRDER"), Dd.dummy("IMSLOGR"), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSUDUMP", "*", null), Dd.spool("IMSERR", "*", null));
 
     @Bean
     public Job cbpaup0jJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, Cbpaup0cService cbpaup0cService) {
         return new JobBuilder("CBPAUP0J", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("STEP01", jobRepository)
-                        .tasklet(steps.program("STEP01", "STEP01", null, null, null, () -> cbpaup0cService.runBatch(DDS_STEP01, null)), tx).build())
+                        .tasklet(steps.program("STEP01", "STEP01", null, null, null, () -> cbpaup0cService.runBatch(steps.bind(DDS_STEP01), null)), tx).build())
                 .build();
     }
 }

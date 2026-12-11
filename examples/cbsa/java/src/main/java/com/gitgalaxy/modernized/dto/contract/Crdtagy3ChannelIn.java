@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 import java.math.BigDecimal;
 
 /**
- * The containers Crdtagy3 reads (CICS resources field testing: open (5 public / 0 private estates)).
+ * The containers Crdtagy3 reads (CICS resources field testing: open (8 public / 0 private estates)).
  */
 @Data
 @NoArgsConstructor

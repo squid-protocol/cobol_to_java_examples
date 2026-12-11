@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * COBOL record CARDDEMO-COMMAREA (app/cpy/COCOM01Y.cpy), 380 bytes, from GitGalaxy's verified skeleton.
  * Bytes 0-379 of the COMMAREA Copaus0c reads: MOVE DFHCOMMAREA(1:EIBCALEN) at app/app-authorization-ims-db2-mq/cbl/COPAUS0C.cbl:200.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

@@ -15,11 +15,12 @@ import com.gitgalaxy.modernized.cics.CicsTask;
 import com.gitgalaxy.modernized.dto.contract.DbcrfunDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.AccountRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.ProctranRepository;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * SYNCPOINT at line 564 tests NORMAL
  * SYNCPOINT at line 750 tests NORMAL
  */
@@ -77,7 +78,7 @@ public class DbcrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL620(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -86,14 +87,14 @@ public class DbcrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL807(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/DBCRFUN.cbl:564 (paragraph WTPD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL564() {
         throw new UnitOfWorkRollbackException("DBCRFUN", "src/base/cobol_src/DBCRFUN.cbl:564");
@@ -101,7 +102,7 @@ public class DbcrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/DBCRFUN.cbl:750 (paragraph AH010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL750() {
         throw new UnitOfWorkRollbackException("DBCRFUN", "src/base/cobol_src/DBCRFUN.cbl:750");
@@ -109,7 +110,7 @@ public class DbcrfunService {
 
     /**
      * EXEC CICS HANDLE ABEND at src/base/cobol_src/DBCRFUN.cbl:207 (paragraph A010) routes abends to ABEND-HANDLING.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL207(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL ABEND-HANDLING at line 207", e);
@@ -118,7 +119,7 @@ public class DbcrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/DBCRFUN.cbl:630 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL630() {
@@ -127,7 +128,7 @@ public class DbcrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/DBCRFUN.cbl:818 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL818() {
@@ -136,7 +137,7 @@ public class DbcrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(MY-ABEND-CODE) at src/base/cobol_src/DBCRFUN.cbl:834 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendMyabendcodeL834() {

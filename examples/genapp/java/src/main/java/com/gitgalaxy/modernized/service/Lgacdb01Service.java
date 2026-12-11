@@ -19,12 +19,13 @@ import com.gitgalaxy.modernized.dto.contract.Lgacvs01Dfhcommarea;
 import com.gitgalaxy.modernized.dto.contract.LgstsqDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.CustomerRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.Db2ValuesRepository;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * GET at line 201 tests NORMAL
  */
 @Service
@@ -80,13 +81,13 @@ public class Lgacdb01Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGACVS01) at 174: the CSD routes it to region DOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgacvs01Dfhcommarea remoteLgacvs01L174(Lgacvs01Dfhcommarea request) {
         return dor1RemoteClient.linkLgacvs01(request);
     }
 
     /** EXEC CICS LINK PROGRAM(LGACDB02) at 186: the CSD routes it to region DOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgacdb02Dfhcommarea remoteLgacdb02L186(Lgacdb02Dfhcommarea request) {
         return dor1RemoteClient.linkLgacdb02(request);
     }
@@ -102,7 +103,7 @@ public class Lgacdb01Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchLgacvs01L174(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -111,14 +112,14 @@ public class Lgacdb01Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchLgacdb02L186(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS ABEND ABCODE(LGCA) at base/src/lgacdb01.cbl:152 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgcaL152() {

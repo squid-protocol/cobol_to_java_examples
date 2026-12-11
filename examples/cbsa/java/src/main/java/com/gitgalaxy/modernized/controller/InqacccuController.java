@@ -19,8 +19,8 @@ import com.gitgalaxy.modernized.service.InqacccuService;
  * COMMAREA: INQACCCU-COMMAREA (src/base/cobol_src/BNK1CCA.cbl, 1981 bytes) -> InqacccuDfhcommarea.
  * TODO: callers also pass INQACCCU-COMMAREA (src/base/cobol_src/CREACC.cbl, 1981 bytes) at src/base/cobol_src/CREACC.cbl:1088.
  * TODO: callers also pass INQACCCU-COMMAREA (src/base/cobol_src/DELCUS.cbl, 1981 bytes) at src/base/cobol_src/DELCUS.cbl:334.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/inqacccu")

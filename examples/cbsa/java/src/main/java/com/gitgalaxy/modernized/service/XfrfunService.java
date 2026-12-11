@@ -15,11 +15,12 @@ import com.gitgalaxy.modernized.cics.CicsTask;
 import com.gitgalaxy.modernized.dto.contract.XfrfunDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.AccountRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import com.gitgalaxy.modernized.repository.db2.ProctranRepository;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * SYNCPOINT at line 407 tests NORMAL
  * SYNCPOINT at line 503 tests NORMAL
  * SYNCPOINT at line 679 tests NORMAL
@@ -83,7 +84,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL364(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -92,7 +93,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL463(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -101,7 +102,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL573(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -110,7 +111,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL664(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -119,7 +120,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL737(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -128,7 +129,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL813(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -137,7 +138,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL881(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -146,7 +147,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1165(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -155,7 +156,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1262(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -164,7 +165,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1341(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -173,7 +174,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1459(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -182,7 +183,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1541(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -191,7 +192,7 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1701(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
@@ -200,14 +201,14 @@ public class XfrfunService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchWsAbendPgmL1873(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:407 (paragraph UAD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL407() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:407");
@@ -215,7 +216,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:503 (paragraph UAD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL503() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:503");
@@ -223,7 +224,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:679 (paragraph UAD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL679() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:679");
@@ -231,7 +232,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:826 (paragraph UAD010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL826() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:826");
@@ -239,7 +240,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:1111 (paragraph UADT010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1111() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:1111");
@@ -247,7 +248,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:1204 (paragraph UADT010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1204() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:1204");
@@ -255,7 +256,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:1403 (paragraph UADT010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1403() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:1403");
@@ -263,7 +264,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/base/cobol_src/XFRFUN.cbl:1815 (paragraph AH010): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL1815() {
         throw new UnitOfWorkRollbackException("XFRFUN", "src/base/cobol_src/XFRFUN.cbl:1815");
@@ -271,7 +272,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS HANDLE ABEND at src/base/cobol_src/XFRFUN.cbl:272 (paragraph A010) routes abends to ABEND-HANDLING.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL272(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL ABEND-HANDLING at line 272", e);
@@ -280,7 +281,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(SAME) at src/base/cobol_src/XFRFUN.cbl:370 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendSameL370() {
@@ -289,7 +290,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:472 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL472() {
@@ -298,7 +299,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(TO) at src/base/cobol_src/XFRFUN.cbl:488 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendToL488() {
@@ -307,7 +308,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:519 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL519() {
@@ -316,7 +317,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(FROM) at src/base/cobol_src/XFRFUN.cbl:579 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFromL579() {
@@ -325,7 +326,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(FROM) at src/base/cobol_src/XFRFUN.cbl:669 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFromL669() {
@@ -334,7 +335,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:747 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL747() {
@@ -343,7 +344,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(TO) at src/base/cobol_src/XFRFUN.cbl:819 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendToL819() {
@@ -352,7 +353,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:890 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL890() {
@@ -361,7 +362,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:1174 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL1174() {
@@ -370,7 +371,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:1271 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL1271() {
@@ -379,7 +380,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(RUF2) at src/base/cobol_src/XFRFUN.cbl:1345 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendRuf2L1345() {
@@ -388,7 +389,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:1468 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL1468() {
@@ -397,7 +398,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(RUF3) at src/base/cobol_src/XFRFUN.cbl:1545 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendRuf3L1545() {
@@ -406,7 +407,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(WPCD) at src/base/cobol_src/XFRFUN.cbl:1716 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendWpcdL1716() {
@@ -415,7 +416,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(HROL) at src/base/cobol_src/XFRFUN.cbl:1882 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendHrolL1882() {
@@ -424,7 +425,7 @@ public class XfrfunService {
 
     /**
      * EXEC CICS ABEND ABCODE(MY-ABEND-CODE) at src/base/cobol_src/XFRFUN.cbl:1899 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendMyabendcodeL1899() {

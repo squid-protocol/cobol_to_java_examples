@@ -71,7 +71,7 @@ public class Lgdpol01Service {
     }
 
     /** EXEC CICS LINK PROGRAM(LGDPDB01) at 141: the CSD routes it to region DOR1 (distributed program link).
-     *  Remote calls field testing: open (5 public / 0 private estates). */
+     *  Remote calls field testing: open (8 public / 0 private estates). */
     public Lgdpdb01Dfhcommarea remoteLgdpdb01L141(Lgdpdb01Dfhcommarea request) {
         return dor1RemoteClient.linkLgdpdb01(request);
     }
@@ -87,14 +87,14 @@ public class Lgdpol01Service {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchLgdpdb01L141(CicsTask task, String program, Object commarea, int length) {
         return task.link(program.stripTrailing(), commarea, length);
     }
 
     /**
      * EXEC CICS ABEND ABCODE(LGCA) at base/src/lgdpol01.cbl:98 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgcaL98() {

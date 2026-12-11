@@ -17,7 +17,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 136: PF1 -> PF1
  *   HANDLE AID at line 136: PF2 -> PF2
  *
@@ -100,7 +100,7 @@ public class SrcGmlR001u801Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R001U801.pli:588 (paragraph UTGANG): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL588() {
         throw new UnitOfWorkRollbackException("SRC__GML__R001U801", "src/GML/R001U801.pli:588");
@@ -108,7 +108,7 @@ public class SrcGmlR001u801Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001U801.pli:135 (paragraph R001U8) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL135(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 135", e);
@@ -117,7 +117,7 @@ public class SrcGmlR001u801Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001U801.pli:556 (paragraph UTGANG) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL556(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 556", e);
@@ -126,7 +126,7 @@ public class SrcGmlR001u801Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001U801.pli:598 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL598() {

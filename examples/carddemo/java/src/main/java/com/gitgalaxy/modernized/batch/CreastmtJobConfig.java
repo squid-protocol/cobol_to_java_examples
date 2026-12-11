@@ -21,23 +21,24 @@ import org.springframework.transaction.PlatformTransactionManager;
  *  each bypassed when its COND= (or the job's) is satisfied, as JCL does.
  *  Dataset flow: produces AWS.M2.CARDDEMO.STATEMNT.PS (step STEP030), read by app/jcl/TXT2PDF1.JCL step TXT2PDF.
  *  Dataset flow: produces AWS.M2.CARDDEMO.STATEMNT.PS (step STEP040), read by app/jcl/TXT2PDF1.JCL step TXT2PDF.
- *  JCL job flow field testing: open (5 public / 0 private estates). */
+ *  JCL job flow field testing: open (7 public / 0 private estates). */
 @Configuration
 public class CreastmtJobConfig {
 
-    static final List<Dd> DDS_DELDEF01 = List.of();
-    static final List<Dd> DDS_STEP010 = List.of(new Dd("SORTIN", "AWS.M2.CARDDEMO.TRANSACT.VSAM.KSDS", "SHR", null, null), new Dd("SORTOUT", "AWS.M2.CARDDEMO.TRXFL.SEQ", "NEW", "CATLG", null));
-    static final List<Dd> DDS_STEP020 = List.of(new Dd("INFILE", "AWS.M2.CARDDEMO.TRXFL.SEQ", "SHR", null, null), new Dd("OUTFILE", "AWS.M2.CARDDEMO.TRXFL.VSAM.KSDS", "SHR", null, null));
-    static final List<Dd> DDS_STEP030 = List.of(new Dd("HTMLFILE", "AWS.M2.CARDDEMO.STATEMNT.HTML", "MOD", "DELETE", null), new Dd("STMTFILE", "AWS.M2.CARDDEMO.STATEMNT.PS", "MOD", "DELETE", null));
-    static final List<Dd> DDS_STEP040 = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), new Dd("TRNXFILE", "AWS.M2.CARDDEMO.TRXFL.VSAM.KSDS", "SHR", null, null), new Dd("XREFFILE", "AWS.M2.CARDDEMO.CARDXREF.VSAM.KSDS", "SHR", null, null), new Dd("ACCTFILE", "AWS.M2.CARDDEMO.ACCTDATA.VSAM.KSDS", "SHR", null, null), new Dd("CUSTFILE", "AWS.M2.CARDDEMO.CUSTDATA.VSAM.KSDS", "SHR", null, null), new Dd("STMTFILE", "AWS.M2.CARDDEMO.STATEMNT.PS", "NEW", "CATLG", null), new Dd("HTMLFILE", "AWS.M2.CARDDEMO.STATEMNT.HTML", "NEW", "CATLG", null));
+    static final List<Dd> DDS_DELDEF01 = List.of(Dd.spool("SYSPRINT", "*", null));
+    static final List<Dd> DDS_STEP010 = List.of(new Dd("SORTIN", "AWS.M2.CARDDEMO.TRANSACT.VSAM.KSDS", "SHR", null, null), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSOUT", "*", null), new Dd("SORTOUT", "AWS.M2.CARDDEMO.TRXFL.SEQ", "NEW", "CATLG", null).onAbend("DELETE"));
+    static final List<Dd> DDS_STEP020 = List.of(Dd.spool("SYSPRINT", "*", null), new Dd("INFILE", "AWS.M2.CARDDEMO.TRXFL.SEQ", "SHR", null, null), new Dd("OUTFILE", "AWS.M2.CARDDEMO.TRXFL.VSAM.KSDS", "SHR", null, null));
+    static final List<Dd> DDS_STEP030 = List.of(new Dd("HTMLFILE", "AWS.M2.CARDDEMO.STATEMNT.HTML", "MOD", "DELETE", null).onAbend("DELETE"), new Dd("STMTFILE", "AWS.M2.CARDDEMO.STATEMNT.PS", "MOD", "DELETE", null).onAbend("DELETE"));
+    static final List<Dd> DDS_STEP040 = List.of(new Dd("STEPLIB", "AWS.M2.CARDDEMO.LOADLIB", "SHR", null, null), Dd.spool("SYSPRINT", "*", null), Dd.spool("SYSOUT", "*", null), new Dd("TRNXFILE", "AWS.M2.CARDDEMO.TRXFL.VSAM.KSDS", "SHR", null, null), new Dd("XREFFILE", "AWS.M2.CARDDEMO.CARDXREF.VSAM.KSDS", "SHR", null, null), new Dd("ACCTFILE", "AWS.M2.CARDDEMO.ACCTDATA.VSAM.KSDS", "SHR", null, null), new Dd("CUSTFILE", "AWS.M2.CARDDEMO.CUSTDATA.VSAM.KSDS", "SHR", null, null), new Dd("STMTFILE", "AWS.M2.CARDDEMO.STATEMNT.PS", "NEW", "CATLG", null).onAbend("DELETE"), new Dd("HTMLFILE", "AWS.M2.CARDDEMO.STATEMNT.HTML", "NEW", "CATLG", null).onAbend("DELETE"));
 
     @Bean
     public Job creastmtJob(JobRepository jobRepository, PlatformTransactionManager tx, JclSteps steps, Cbstm03aService cbstm03aService) {
         return new JobBuilder("CREASTMT", jobRepository)
+                .listener(steps.abends())
                 .start(new StepBuilder("DELDEF01", jobRepository)
-                        .tasklet(steps.utility("DELDEF01", "DELDEF01", null, null, null, "IDCAMS", "DELDEF01 runs IDCAMS, which uses more than one IDCAMS command, which the IDCAMS model refuses -- not run as a record copy: a utility step to port"), tx).build())
+                        .tasklet(steps.idcams("DELDEF01", "DELDEF01", null, null, null, DDS_DELDEF01, "  DELETE    AWS.M2.CARDDEMO.TRXFL.SEQ\n  DELETE    AWS.M2.CARDDEMO.TRXFL.VSAM.KSDS                     -\n            CLUSTER\n  SET       MAXCC = 0\n  DEFINE    CLUSTER  (NAME(AWS.M2.CARDDEMO.TRXFL.VSAM.KSDS)     -\n                      KEYS(32 0)                                -\n                      VOLUMES(TSU023)                           -\n                      RECORDSIZE(350 350)                       -\n                      SHAREOPTIONS(2 3)                         -\n                      ERASE                                     -\n                      INDEXED                                   -\n                      CYL(1 5))                                 -\n            DATA      (NAME(AWS.M2.CARDDEMO.TRXFL.DATA)         -\n                      CISZ(4096))                               -\n            INDEX     (NAME(AWS.M2.CARDDEMO.TRXFL.INDEX))"), tx).build())
                 .next(new StepBuilder("STEP010", jobRepository)
-                        .tasklet(steps.utility("STEP010", "STEP010", null, null, null, "SORT", "STEP010 runs SORT, which is a DFSORT SORT the model lowers, but the job facts carry no record length (LRECL) to lower it -- not run: a utility step to port"), tx).build())
+                        .tasklet(steps.ended("STEP010", "STEP010", null, null, null, 16, "SORT: ICE043A reason 9: OUTREC builds 328 bytes under SORTOUT's fixed LRECL=350 (IBM ends the step, RC=16; no pad is guessed)"), tx).build())
                 .next(new StepBuilder("STEP020", jobRepository)
                         .tasklet(steps.copy("STEP020", "STEP020", null, "(0,NE)", null, DDS_STEP020, "INFILE", "OUTFILE"), tx).build())
                 .next(new StepBuilder("STEP030", jobRepository)

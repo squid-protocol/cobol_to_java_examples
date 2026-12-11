@@ -88,7 +88,7 @@ public class SrcR0010301Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R0010301.pli:148 (paragraph R00103) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL148(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 148", e);

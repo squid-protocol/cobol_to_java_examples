@@ -21,7 +21,7 @@
     "job": "COMPALL",
     "file": "etc/install/base/buildjcl/COMPALL.jcl",
     "kind": "build",
-    "reason": "tooling (&ASMBLR, IEBGENER, IEWL, IGYCRCTL)",
+    "reason": "tooling (ASMA90, IEBGENER, IEWL, IGYCRCTL)",
     "generated": null,
     "spring_job": null,
     "steps": [
@@ -55,7 +55,7 @@
       },
       {
         "step": "BNK1MAI.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1MAI.LINKMAP",
@@ -63,7 +63,7 @@
       },
       {
         "step": "BNK1MAI.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNKMENU.COBOL",
@@ -299,7 +299,7 @@
       },
       {
         "step": "BNK1ACC.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1ACC.LINKMAP",
@@ -307,7 +307,7 @@
       },
       {
         "step": "BNK1ACC.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CAM.COPY",
@@ -315,7 +315,7 @@
       },
       {
         "step": "BNK1CAM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CAM.LINKMAP",
@@ -323,7 +323,7 @@
       },
       {
         "step": "BNK1CAM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CAC.COBOL",
@@ -355,7 +355,7 @@
       },
       {
         "step": "BNK1CCM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCM.LINKMAP",
@@ -363,7 +363,7 @@
       },
       {
         "step": "BNK1CCM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCS.COBOL",
@@ -383,7 +383,7 @@
       },
       {
         "step": "BNK1CDM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CDM.LINKMAP",
@@ -391,7 +391,7 @@
       },
       {
         "step": "BNK1CDM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CRA.COBOL",
@@ -411,7 +411,7 @@
       },
       {
         "step": "BNK1DAM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1DAM.LINKMAP",
@@ -419,7 +419,7 @@
       },
       {
         "step": "BNK1DAM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1DAC.COBOL",
@@ -439,7 +439,7 @@
       },
       {
         "step": "BNK1DCM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1DCM.LINKMAP",
@@ -447,7 +447,7 @@
       },
       {
         "step": "BNK1DCM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1DCS.COBOL",
@@ -467,7 +467,7 @@
       },
       {
         "step": "BNK1TFM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1TFM.LINKMAP",
@@ -475,7 +475,7 @@
       },
       {
         "step": "BNK1TFM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1TFN.COBOL",
@@ -495,7 +495,7 @@
       },
       {
         "step": "BNK1UAM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1UAM.LINKMAP",
@@ -503,7 +503,7 @@
       },
       {
         "step": "BNK1UAM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1UAC.COBOL",
@@ -629,7 +629,7 @@
     "job": "TEST",
     "file": "etc/install/base/buildjcl/TEST.jcl",
     "kind": "build",
-    "reason": "tooling (&ASMBLR, IEBGENER, IEWL, IGYCRCTL)",
+    "reason": "tooling (ASMA90, IEBGENER, IEWL, IGYCRCTL)",
     "generated": null,
     "spring_job": null,
     "steps": [
@@ -963,7 +963,7 @@
       },
       {
         "step": "BNK1ACC.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1ACC.LINKMAP",
@@ -971,7 +971,7 @@
       },
       {
         "step": "BNK1ACC.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "None.COBOL",
@@ -991,7 +991,7 @@
       },
       {
         "step": "BNK1CCM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCM.LINKMAP",
@@ -999,7 +999,7 @@
       },
       {
         "step": "BNK1CCM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "None.COBOL",
@@ -1019,7 +1019,7 @@
       },
       {
         "step": "BNK1CCM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCM.LINKMAP",
@@ -1027,7 +1027,7 @@
       },
       {
         "step": "BNK1CCM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "None.COBOL",
@@ -1047,7 +1047,7 @@
       },
       {
         "step": "BNK1CCM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCM.LINKMAP",
@@ -1055,7 +1055,7 @@
       },
       {
         "step": "BNK1CCM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "None.COBOL",
@@ -1087,7 +1087,7 @@
       },
       {
         "step": "BNK1CCM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCM.LINKMAP",
@@ -1095,7 +1095,7 @@
       },
       {
         "step": "BNK1CCM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCM.COPY",
@@ -1103,7 +1103,7 @@
       },
       {
         "step": "BNK1CCM.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1CCM.LINKMAP",
@@ -1111,7 +1111,7 @@
       },
       {
         "step": "BNK1CCM.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "None.COBOL",
@@ -1131,7 +1131,7 @@
       },
       {
         "step": "BNK1MAI.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1MAI.LINKMAP",
@@ -1139,7 +1139,7 @@
       },
       {
         "step": "BNK1MAI.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1MAI.COPY",
@@ -1147,7 +1147,7 @@
       },
       {
         "step": "BNK1MAI.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1MAI.LINKMAP",
@@ -1155,7 +1155,7 @@
       },
       {
         "step": "BNK1MAI.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "None.COBOL",
@@ -1187,7 +1187,7 @@
       },
       {
         "step": "BNK1MAI.ASMMAP",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       },
       {
         "step": "BNK1MAI.LINKMAP",
@@ -1195,7 +1195,7 @@
       },
       {
         "step": "BNK1MAI.ASMDSECT",
-        "program": "&ASMBLR"
+        "program": "ASMA90"
       }
     ]
   },
@@ -1672,11 +1672,27 @@
     "file": "etc/install/base/installjcl/CRELIBS.jcl",
     "kind": "utility",
     "reason": "data utilities only (IEFBR14)",
-    "generated": null,
-    "spring_job": null,
+    "generated": "CrelibsJobConfig",
+    "spring_job": "CRELIBS",
     "steps": [
       {
         "step": "IEFBR14",
+        "program": "IEFBR14"
+      },
+      {
+        "step": "STEP10",
+        "program": "IEFBR14"
+      },
+      {
+        "step": "STEP10",
+        "program": "IEFBR14"
+      },
+      {
+        "step": "STEP10",
+        "program": "IEFBR14"
+      },
+      {
+        "step": "STEP10",
         "program": "IEFBR14"
       }
     ]

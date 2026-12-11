@@ -39,8 +39,8 @@ import com.gitgalaxy.modernized.service.SrcGmlR0019921Service;
  * TODO: callers also pass FEIL_STRUC (src/GML/R001O301.pli, 85 bytes) at src/GML/R001O301.pli:2003.
  * TODO: callers also pass FEIL_STRUC (src/GML/R001TK44.pli, 85 bytes) at src/GML/R001TK44.pli:38.
  * TODO: callers also pass FEIL_STRUC (src/GML/R001TK46.pli, 85 bytes) at src/GML/R001TK46.pli:38.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/src-gml-r0019921")

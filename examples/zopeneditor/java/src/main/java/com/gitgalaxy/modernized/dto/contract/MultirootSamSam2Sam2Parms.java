@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record SAM2-PARMS (multiroot/copybooks/trans/SAM2PARM.cpy), 33 bytes, from GitGalaxy's verified skeleton.
  * USING parameter 5 of MultirootSamSam2.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

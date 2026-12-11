@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.CrecustService;
  * CICS program CRECUST (src/base/cobol_src/CRECUST.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: SUBPGM-PARMS (src/base/cobol_src/BNK1CCS.cbl, 261 bytes) -> CrecustDfhcommarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/crecust")

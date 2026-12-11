@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 /**
  * DB2 table ACCOUNT, as DECLAREd at src/base/cobol_copy/ACCDB2.cpy:7.
  * No primary key is declared, so this is a row, not a JPA entity.
- * DB2 table access field testing: open (3 public / 0 private estates).
+ * DB2 table access field testing: open (5 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

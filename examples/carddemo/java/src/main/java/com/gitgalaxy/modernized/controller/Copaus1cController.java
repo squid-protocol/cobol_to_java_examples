@@ -18,8 +18,8 @@ import com.gitgalaxy.modernized.service.Copaus1cService;
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: DFHCOMMAREA (app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl, 480 bytes) -> Copaus1cCarddemoCommarea.
  * TODO: callers also pass CARDDEMO-COMMAREA (app/cpy/COCOM01Y.cpy, 480 bytes) at app/app-authorization-ims-db2-mq/cbl/COPAUS1C.cbl:202.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/copaus1c")

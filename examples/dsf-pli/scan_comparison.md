@@ -4,21 +4,21 @@ Both trees scanned by the same GitGalaxy engine. Source side: the program code (
 
 | metric | source | generated Java |
 |---|---|---|
-| Source files | 1480 | 1045 |
-| Total lines | 583406 | 64708 |
-| Code lines | 495513 | 30166 |
-| Functions (paragraphs / methods) | 4431 | 3503 |
-| Mean function complexity | 14.8 | 0.24 |
+| Source files | 1480 | 1046 |
+| Total lines | 583406 | 65491 |
+| Code lines | 495513 | 30756 |
+| Functions (paragraphs / methods) | 4431 | 3555 |
+| Mean function complexity | 14.8 | 0.32 |
 | Max function complexity | 616 | 223 |
-| Mean function length (lines) | 114.0 | 4.4 |
-| Functions with complexity > 10 | 1390 | 6 |
+| Mean function length (lines) | 113.9 | 4.5 |
+| Functions with complexity > 10 | 1390 | 12 |
 | Cognitive-load exposure (mean, 0-100) | 41.8 | 0.6 |
-| Tech-debt exposure | 4.3 | 69.9 |
-| Safety exposure | 61.5 | 21.3 |
-| Verification exposure | 33.7 | 3.0 |
-| Documentation exposure | 99.9 | 5.3 |
+| Tech-debt exposure | 4.3 | 69.8 |
+| Safety exposure | 61.5 | 21.4 |
+| Verification exposure | 33.7 | 3.1 |
+| Documentation exposure | 99.9 | 5.2 |
 | API-exposure | 14.6 | 21.7 |
-| State-flux exposure | 88.5 | 1.1 |
+| State-flux exposure | 88.5 | 1.2 |
 
 Source estate by language: pli 1473, cobol 7, markdown 2, plaintext 1.
 

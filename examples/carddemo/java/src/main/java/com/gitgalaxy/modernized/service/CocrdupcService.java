@@ -23,7 +23,7 @@ import java.util.Optional;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * Response handling (field testing: field-tested (6 public / 0 private estates)):
+ * Response handling (field testing: field-tested (9 public / 0 private estates)):
  * READ at line 1382 tests NORMAL,NOTFND
  * READ at line 1427 tests NORMAL
  * REWRITE at line 1477 tests NORMAL
@@ -143,7 +143,7 @@ public class CocrdupcService {
      *  CICS resolves the name when the command runs (#4342): `program` is the PROGRAM field as the
      *  COBOL holds it, its trailing blanks the name's padding. Returns the command's condition
      *  (NORMAL, PGMIDERR, ...).
-     *  Dynamic call targets field testing: open (5 public / 0 private estates). */
+     *  Dynamic call targets field testing: open (8 public / 0 private estates). */
     public String dispatchCdemoToProgramL473(CicsTask task, String program, Object commarea) {
         return task.xctl(program.stripTrailing(), commarea);
     }
@@ -159,7 +159,7 @@ public class CocrdupcService {
 
     /**
      * EXEC CICS SYNCPOINT at app/cbl/COCRDUPC.cbl:469 (paragraph 0000-MAIN).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * commits the work so far and starts a new unit of work; in Spring, split the work at this point into separate @Transactional calls (TransactionTemplate).
      */
     public void commitPointL469() {
@@ -169,7 +169,7 @@ public class CocrdupcService {
 
     /**
      * EXEC CICS HANDLE ABEND at app/cbl/COCRDUPC.cbl:370 (paragraph 0000-MAIN) routes abends to ABEND-ROUTINE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onAbendL370(CicsAbendException e) {
         log.info("HANDLE ABEND LABEL ABEND-ROUTINE at line 370", e);
@@ -178,7 +178,7 @@ public class CocrdupcService {
 
     /**
      * EXEC CICS ABEND ABCODE(9999) at app/cbl/COCRDUPC.cbl:1550 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLegacy9999L1550() {

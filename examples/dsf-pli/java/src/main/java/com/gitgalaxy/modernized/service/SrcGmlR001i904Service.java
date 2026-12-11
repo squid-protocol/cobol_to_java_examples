@@ -83,7 +83,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/GML/R001I904.pli:413 (paragraph R001I94): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL413() {
         throw new UnitOfWorkRollbackException("SRC__GML__R001I904", "src/GML/R001I904.pli:413");
@@ -91,7 +91,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:210 (paragraph R001I94) routes ERROR to FEILBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL210(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL FEILBEH at line 210", e);
@@ -100,7 +100,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:245 (paragraph R001I94) routes ENDFILE to SLUTT_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL245(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SLUTT_FILE at line 245", e);
@@ -109,7 +109,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:390 (paragraph R001I94) routes ERROR to ABEND.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL390(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ABEND at line 390", e);
@@ -118,7 +118,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/GML/R001I904.pli:420 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL420() {
@@ -127,7 +127,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:444 (paragraph BLA_FRAMOVER) routes ENDFILE to SL_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL444(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SL_FILE at line 444", e);
@@ -136,7 +136,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:444 (paragraph BLA_FRAMOVER) routes NOTFND to SL_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL444(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL SL_FILE at line 444", e);
@@ -145,7 +145,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:532 (paragraph BLA_BAKOVER) routes ENDFILE to ST_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL532(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL ST_FILE at line 532", e);
@@ -154,7 +154,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:532 (paragraph BLA_BAKOVER) routes NOTFND to ST_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL532(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL ST_FILE at line 532", e);
@@ -163,7 +163,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:553 (paragraph BLA_BAKOVER) routes ENDFILE to SL_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL553(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SL_FILE at line 553", e);
@@ -172,7 +172,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:553 (paragraph BLA_BAKOVER) routes NOTFND to SL_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL553(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL SL_FILE at line 553", e);
@@ -181,7 +181,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:576 (paragraph BLA_BAKOVER) routes ENDFILE to ST_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL576(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL ST_FILE at line 576", e);
@@ -190,7 +190,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:576 (paragraph BLA_BAKOVER) routes NOTFND to ST_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL576(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL ST_FILE at line 576", e);
@@ -199,7 +199,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:602 (paragraph BLA_BAKOVER) routes ENDFILE to SL_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL602(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SL_FILE at line 602", e);
@@ -208,7 +208,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:602 (paragraph BLA_BAKOVER) routes NOTFND to SL_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL602(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL SL_FILE at line 602", e);
@@ -217,7 +217,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:648 (paragraph P10_LES_FILE) routes ENDFILE to SLUTT_PÅ_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL648(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SLUTT_PÅ_FILE at line 648", e);
@@ -226,7 +226,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:648 (paragraph P10_LES_FILE) routes NOTFND to SLUTT_PÅ_FILE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL648(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL SLUTT_PÅ_FILE at line 648", e);
@@ -235,7 +235,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:819 (paragraph P30_FJERN_RECORD) routes ENDFILE to FINNES_IKKE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL819(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL FINNES_IKKE at line 819", e);
@@ -244,7 +244,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:819 (paragraph P30_FJERN_RECORD) routes NOTFND to FINNES_IKKE.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL819(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL FINNES_IKKE at line 819", e);
@@ -253,7 +253,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:941 (paragraph P50_FINN_FNR) routes ENDFILE to SLFIL.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionEndfileL941(CicsConditionException e) {
         log.info("HANDLE CONDITION ENDFILE LABEL SLFIL at line 941", e);
@@ -262,7 +262,7 @@ public class SrcGmlR001i904Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/GML/R001I904.pli:941 (paragraph P50_FINN_FNR) routes NOTFND to IKKEFUNNET.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionNotfndL941(CicsConditionException e) {
         log.info("HANDLE CONDITION NOTFND LABEL IKKEFUNNET at line 941", e);

@@ -17,8 +17,8 @@ import com.gitgalaxy.modernized.service.Zecs003Service;
  * CICS program ZECS003 (Source/ZECS003.cbl), generated from GitGalaxy's
  * verified skeleton (06_skeleton). Each endpoint names the fact it came from.
  * COMMAREA: ZECS003-COMM-AREA (Source/ZECS001.cbl, 13 bytes) -> Zecs003Dfhcommarea.
- * Field testing: entry transactions open (4 public / 0 private estates);
- * record fields open (6 public / 0 private estates).
+ * Field testing: entry transactions open (5 public / 0 private estates);
+ * record fields field-tested (9 public / 0 private estates).
  */
 @RestController
 @RequestMapping("/api/v1/zecs003")

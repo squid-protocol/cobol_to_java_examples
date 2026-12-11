@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * COBOL record ZECS003-COMM-AREA (Source/ZECS001.cbl), 13 bytes, from GitGalaxy's verified skeleton.
  * The COMMAREA Zecs003 receives, as passed by XCTL at Source/ZECS001.cbl:753.
- * Record fields field testing: open (6 public / 0 private estates).
+ * Record fields field testing: field-tested (9 public / 0 private estates).
  */
 @Data
 @NoArgsConstructor

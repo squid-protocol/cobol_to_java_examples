@@ -16,6 +16,7 @@ import com.gitgalaxy.modernized.dto.contract.Lgicdb01Dfhcommarea;
 import com.gitgalaxy.modernized.dto.contract.LgstsqDfhcommarea;
 import com.gitgalaxy.modernized.exception.*;
 import com.gitgalaxy.modernized.repository.db2.CustomerRepository;
+import com.gitgalaxy.modernized.repository.db2.Db2Faults;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -78,7 +79,7 @@ public class Lgicdb01Service {
 
     /**
      * EXEC CICS ABEND ABCODE(LGCA) at base/src/lgicdb01.cbl:122 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendLgcaL122() {

@@ -19,7 +19,7 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.transaction.annotation.Transactional;
 
 /**
- * HANDLE AID mapping (field testing: field-tested (6 public / 0 private estates)):
+ * HANDLE AID mapping (field testing: field-tested (9 public / 0 private estates)):
  *   HANDLE AID at line 148: PF1 -> PF2
  *   HANDLE AID at line 149: PF2 -> PF2
  *
@@ -111,7 +111,7 @@ public class SrcR001i801Service {
 
     /**
      * EXEC CICS SYNCPOINT ROLLBACK at src/R001I801.pli:250 (paragraph R001I80): rolls the unit of work back.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void rollbackL250() {
         throw new UnitOfWorkRollbackException("SRC__R001I801", "src/R001I801.pli:250");
@@ -119,7 +119,7 @@ public class SrcR001i801Service {
 
     /**
      * EXEC CICS ABEND ABCODE(ONK) at src/R001I801.pli:144 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendOnkL144() {
@@ -128,7 +128,7 @@ public class SrcR001i801Service {
 
     /**
      * EXEC CICS HANDLE CONDITION at src/R001I801.pli:147 (paragraph R001I80) routes ERROR to ERRBEH.
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      */
     public void onConditionErrorL147(CicsConditionException e) {
         log.info("HANDLE CONDITION ERROR LABEL ERRBEH at line 147", e);
@@ -137,7 +137,7 @@ public class SrcR001i801Service {
 
     /**
      * EXEC CICS ABEND ABCODE(FEIL) at src/R001I801.pli:499 (paragraph paragraph).
-     * Units of work and handlers field testing: field-tested (6 public / 0 private estates).
+     * Units of work and handlers field testing: field-tested (9 public / 0 private estates).
      * Note: resolved at run time if an identifier.
      */
     public void abendFeilL499() {
